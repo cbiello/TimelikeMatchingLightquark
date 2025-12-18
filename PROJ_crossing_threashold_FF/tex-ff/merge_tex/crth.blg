@@ -1,0 +1,22 @@
+[0] Config.pm:304> INFO - This is Biber 2.14
+[0] Config.pm:307> INFO - Logfile is 'crth.blg'
+[50] biber-darwin:322> INFO - === Thu Aug 31, 2023, 16:31:02
+[60] Biber.pm:415> INFO - Reading 'crth.bcf'
+[128] Biber.pm:943> INFO - Found 27 citekeys in bib section 0
+[138] Biber.pm:4256> INFO - Processing section 0
+[139] Utils.pm:75> INFO - Globbing data source 'crth.bib'
+[139] Utils.pm:91> INFO - Globbed data source 'crth.bib' to crth.bib
+[146] Biber.pm:4455> INFO - Looking for bibtex format file 'crth.bib' for section 0
+[148] bibtex.pm:1653> INFO - LaTeX decoding ...
+[211] bibtex.pm:1471> INFO - Found BibTeX data source 'crth.bib'
+[259] Utils.pm:304> WARN - month field 'apr' in entry 'Anastasiou_2004' is not an integer - this will probably not sort properly.
+[262] Utils.pm:304> WARN - month field 'mar' in entry 'Gehrmann_De_Ridder_2004' is not an integer - this will probably not sort properly.
+[265] Utils.pm:304> WARN - month field 'dec' in entry 'Asatrian_2012' is not an integer - this will probably not sort properly.
+[307] Utils.pm:304> WARN - month field 'Nov' in entry 'PhysRevD.24.2724' is not an integer - this will probably not sort properly.
+[329] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[329] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[329] Biber.pm:4084> INFO - Sorting list 'none/global//global/global' of type 'entry' with template 'none' and locale 'en-US'
+[329] Biber.pm:4090> INFO - No sort tailoring available for locale 'en-US'
+[343] bbl.pm:652> INFO - Writing 'crth.bbl' with encoding 'UTF-8'
+[355] bbl.pm:755> INFO - Output to crth.bbl
+[355] Biber.pm:128> INFO - WARNINGS: 4

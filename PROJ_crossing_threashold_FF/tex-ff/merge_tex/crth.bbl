@@ -1,0 +1,1202 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.1 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{Cacciari_2005}{article}{}
+      \name{author}{3}{}{%
+        {{hash=d38166452f9df43fc09b4da37680b482}{%
+           family={Cacciari},
+           familyi={C\bibinitperiod},
+           given={Matteo},
+           giveni={M\bibinitperiod}}}%
+        {{hash=08565706058718b454be32b190e67d73}{%
+           family={Nason},
+           familyi={N\bibinitperiod},
+           given={Paolo},
+           giveni={P\bibinitperiod}}}%
+        {{hash=72698ca93b5d232340312b35d62b6362}{%
+           family={Oleari},
+           familyi={O\bibinitperiod},
+           given={Carlo},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Springer Science}%
+        {Business Media {LLC}}%
+      }
+      \strng{namehash}{26bba5ff9a7955e3bf2291d8f9bf5876}
+      \strng{fullhash}{26bba5ff9a7955e3bf2291d8f9bf5876}
+      \strng{bibnamehash}{26bba5ff9a7955e3bf2291d8f9bf5876}
+      \strng{authorbibnamehash}{26bba5ff9a7955e3bf2291d8f9bf5876}
+      \strng{authornamehash}{26bba5ff9a7955e3bf2291d8f9bf5876}
+      \strng{authorfullhash}{26bba5ff9a7955e3bf2291d8f9bf5876}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of High Energy Physics}
+      \field{month}{10}
+      \field{number}{10}
+      \field{title}{Crossing heavy-flavour thresholds in fragmentation functions}
+      \field{volume}{2005}
+      \field{year}{2005}
+      \field{pages}{034\bibrangedash 034}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1126-6708/2005/10/034
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1088%2F1126-6708%2F2005%2F10%2F034
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1088%2F1126-6708%2F2005%2F10%2F034
+      \endverb
+    \endentry
+    \entry{Collins:1986mp}{article}{}
+      \name{author}{2}{}{%
+        {{hash=3b1f1fb59b9a5a362522e467b318810d}{%
+           family={Collins},
+           familyi={C\bibinitperiod},
+           given={John\bibnamedelima C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=bd1f071cbe7348778973352ad2223043}{%
+           family={Tung},
+           familyi={T\bibinitperiod},
+           given={Wu-Ki},
+           giveni={W\bibinithyphendelim K\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=c7d84cc3d785f655d1be18a157d63ab3}{%
+           family={Loken},
+           familyi={L\bibinitperiod},
+           given={S.\bibnamedelimi C.},
+           giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \strng{namehash}{ab2c60e138c94de5c2fe0aa868f87906}
+      \strng{fullhash}{ab2c60e138c94de5c2fe0aa868f87906}
+      \strng{bibnamehash}{ab2c60e138c94de5c2fe0aa868f87906}
+      \strng{authorbibnamehash}{ab2c60e138c94de5c2fe0aa868f87906}
+      \strng{authornamehash}{ab2c60e138c94de5c2fe0aa868f87906}
+      \strng{authorfullhash}{ab2c60e138c94de5c2fe0aa868f87906}
+      \strng{editorbibnamehash}{c7d84cc3d785f655d1be18a157d63ab3}
+      \strng{editornamehash}{c7d84cc3d785f655d1be18a157d63ab3}
+      \strng{editorfullhash}{c7d84cc3d785f655d1be18a157d63ab3}
+      \field{sortinit}{2}
+      \field{sortinithash}{ed39bb39cf854d5250e95b1c1f94f4ed}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nucl. Phys. B}
+      \field{title}{{Calculating Heavy Quark Distributions}}
+      \field{volume}{278}
+      \field{year}{1986}
+      \field{pages}{934}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/0550-3213(86)90425-6
+      \endverb
+    \endentry
+    \entry{xFitterDevelopersTeam:2017fzy}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=38eb43d5229a505f6b8e81c20c88f98a}{%
+           family={Bertone},
+           familyi={B\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{7bae7c01f769a7defbe0536f13829f40}
+      \strng{fullhash}{7bae7c01f769a7defbe0536f13829f40}
+      \strng{bibnamehash}{7bae7c01f769a7defbe0536f13829f40}
+      \strng{authorbibnamehash}{7bae7c01f769a7defbe0536f13829f40}
+      \strng{authornamehash}{7bae7c01f769a7defbe0536f13829f40}
+      \strng{authorfullhash}{7bae7c01f769a7defbe0536f13829f40}
+      \field{sortinit}{3}
+      \field{sortinithash}{a37a8ef248a93c322189792c34fc68c9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-ph}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Eur. Phys. J. C}
+      \field{number}{12}
+      \field{title}{{Impact of the heavy quark matching scales in PDF fits}}
+      \field{volume}{77}
+      \field{year}{2017}
+      \field{pages}{837}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1140/epjc/s10052-017-5407-3
+      \endverb
+      \verb{eprint}
+      \verb 1707.05343
+      \endverb
+    \endentry
+    \entry{Buza:1995ie}{article}{}
+      \name{author}{5}{}{%
+        {{hash=d186e78ccc8370d8b335ff434f0082b3}{%
+           family={Buza},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=2f58a31441bd92d9007ba7b3bad13c14}{%
+           family={Matiounine},
+           familyi={M\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=b18f02a97cf23823923df8c18784f5df}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=dd8abe8df48474005d3ebedf6dd50041}{%
+           family={Migneron},
+           familyi={M\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=dc8845211cab510d527fc675e4e19472}{%
+           family={Neerven},
+           familyi={N\bibinitperiod},
+           given={W.\bibnamedelimi L.},
+           giveni={W\bibinitperiod\bibinitdelim L\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \strng{namehash}{053fee4ae076e9d4e01a3a5f54a48025}
+      \strng{fullhash}{89239962c89eb9849a44e9fc80a64e1a}
+      \strng{bibnamehash}{053fee4ae076e9d4e01a3a5f54a48025}
+      \strng{authorbibnamehash}{053fee4ae076e9d4e01a3a5f54a48025}
+      \strng{authornamehash}{053fee4ae076e9d4e01a3a5f54a48025}
+      \strng{authorfullhash}{89239962c89eb9849a44e9fc80a64e1a}
+      \field{extraname}{1}
+      \field{sortinit}{4}
+      \field{sortinithash}{e071e0bcb44634fab398d68ad04e69f4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Nucl. Phys. B}
+      \field{title}{{Heavy quark coefficient functions at asymptotic values Q**2 \ensuremath{>}\ensuremath{>} m**2}}
+      \field{volume}{472}
+      \field{year}{1996}
+      \field{pages}{611\bibrangedash 658}
+      \range{pages}{48}
+      \verb{doi}
+      \verb 10.1016/0550-3213(96)00228-3
+      \endverb
+      \verb{eprint}
+      \verb hep-ph/9601302
+      \endverb
+    \endentry
+    \entry{Buza:1996wv}{article}{}
+      \name{author}{4}{}{%
+        {{hash=d186e78ccc8370d8b335ff434f0082b3}{%
+           family={Buza},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=2f58a31441bd92d9007ba7b3bad13c14}{%
+           family={Matiounine},
+           familyi={M\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=b18f02a97cf23823923df8c18784f5df}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=dc8845211cab510d527fc675e4e19472}{%
+           family={Neerven},
+           familyi={N\bibinitperiod},
+           given={W.\bibnamedelimi L.},
+           giveni={W\bibinitperiod\bibinitdelim L\bibinitperiod},
+           prefix={van},
+           prefixi={v\bibinitperiod}}}%
+      }
+      \strng{namehash}{053fee4ae076e9d4e01a3a5f54a48025}
+      \strng{fullhash}{d8962879c2ea0d930de0efd5c4f837e6}
+      \strng{bibnamehash}{053fee4ae076e9d4e01a3a5f54a48025}
+      \strng{authorbibnamehash}{053fee4ae076e9d4e01a3a5f54a48025}
+      \strng{authornamehash}{053fee4ae076e9d4e01a3a5f54a48025}
+      \strng{authorfullhash}{d8962879c2ea0d930de0efd5c4f837e6}
+      \field{extraname}{2}
+      \field{sortinit}{5}
+      \field{sortinithash}{5dd416adbafacc8226114bc0202d5fdd}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Eur. Phys. J. C}
+      \field{title}{{Charm electroproduction viewed in the variable flavor number scheme versus fixed order perturbation theory}}
+      \field{volume}{1}
+      \field{year}{1998}
+      \field{pages}{301\bibrangedash 320}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1007/BF01245820
+      \endverb
+      \verb{eprint}
+      \verb hep-ph/9612398
+      \endverb
+    \endentry
+    \entry{Bernreuther:2004ih}{article}{}
+      \name{author}{7}{}{%
+        {{hash=73239aacbac121781355efd6b0c3929b}{%
+           family={Bernreuther},
+           familyi={B\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod}}}%
+        {{hash=2f99c6a2f60f813b57b7d133ae850dd5}{%
+           family={Bonciani},
+           familyi={B\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=27680809a3b924b4d40dc16a470b2667}{%
+           family={Gehrmann},
+           familyi={G\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=c3af8ba3bac4c10722800a848569aa45}{%
+           family={Heinesch},
+           familyi={H\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=31ecc7db06fc204c2747889eb2b908fc}{%
+           family={Leineweber},
+           familyi={L\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=7504b962e4a6a88875b5e266ea3c5366}{%
+           family={Mastrolia},
+           familyi={M\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=e21e27b0673e6618e21dff36cada4c06}{%
+           family={Remiddi},
+           familyi={R\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{307d6e261be273a0271b0bb0943aa834}
+      \strng{fullhash}{9279606148474c594295c3da2002eb94}
+      \strng{bibnamehash}{307d6e261be273a0271b0bb0943aa834}
+      \strng{authorbibnamehash}{307d6e261be273a0271b0bb0943aa834}
+      \strng{authornamehash}{307d6e261be273a0271b0bb0943aa834}
+      \strng{authorfullhash}{9279606148474c594295c3da2002eb94}
+      \field{sortinit}{6}
+      \field{sortinithash}{7851c86048328b027313775d8fbd2131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Nucl. Phys. B}
+      \field{title}{{Two-loop QCD corrections to the heavy quark form-factors: The Vector contributions}}
+      \field{volume}{706}
+      \field{year}{2005}
+      \field{pages}{245\bibrangedash 324}
+      \range{pages}{80}
+      \verb{doi}
+      \verb 10.1016/j.nuclphysb.2004.10.059
+      \endverb
+      \verb{eprint}
+      \verb hep-ph/0406046
+      \endverb
+    \endentry
+    \entry{Nason:1993xx}{article}{}
+      \name{author}{2}{}{%
+        {{hash=2b42eabebad0aff1abe8b647edde9226}{%
+           family={Nason},
+           familyi={N\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=fab4c5289b2146af0bcda20af58ba567}{%
+           family={Webber},
+           familyi={W\bibinitperiod},
+           given={B.\bibnamedelimi R.},
+           giveni={B\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{4943ff4185b41962006c3a5c61cd960f}
+      \strng{fullhash}{4943ff4185b41962006c3a5c61cd960f}
+      \strng{bibnamehash}{4943ff4185b41962006c3a5c61cd960f}
+      \strng{authorbibnamehash}{4943ff4185b41962006c3a5c61cd960f}
+      \strng{authornamehash}{4943ff4185b41962006c3a5c61cd960f}
+      \strng{authorfullhash}{4943ff4185b41962006c3a5c61cd960f}
+      \field{sortinit}{7}
+      \field{sortinithash}{f615fb9c6fba11c6f962fb3fd599810e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nucl. Phys. B}
+      \field{note}{[Erratum: Nucl.Phys.B 480, 755 (1996)]}
+      \field{title}{{Scaling violation in e+ e- fragmentation functions: QCD evolution, hadronization and heavy quark mass effects}}
+      \field{volume}{421}
+      \field{year}{1994}
+      \field{pages}{473\bibrangedash 517}
+      \range{pages}{45}
+      \verb{doi}
+      \verb 10.1016/0550-3213(94)90513-4
+      \endverb
+    \endentry
+    \entry{Mertig:1990an}{article}{}
+      \name{author}{3}{}{%
+        {{hash=42b1ab1b23a6fe6f67ac14a2026d4000}{%
+           family={Mertig},
+           familyi={M\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=a91c51dceaf03dbec52a6d863fbe2044}{%
+           family={Bohm},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=7ae89435eb9d6807c583ea23f58c42c6}{%
+           family={Denner},
+           familyi={D\bibinitperiod},
+           given={Ansgar},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{cdc411a9a6c1884d39734c8be8f23ef2}
+      \strng{fullhash}{cdc411a9a6c1884d39734c8be8f23ef2}
+      \strng{bibnamehash}{cdc411a9a6c1884d39734c8be8f23ef2}
+      \strng{authorbibnamehash}{cdc411a9a6c1884d39734c8be8f23ef2}
+      \strng{authornamehash}{cdc411a9a6c1884d39734c8be8f23ef2}
+      \strng{authorfullhash}{cdc411a9a6c1884d39734c8be8f23ef2}
+      \field{sortinit}{8}
+      \field{sortinithash}{1b24cab5087933ef0826a7cd3b99e994}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Comput. Phys. Commun.}
+      \field{title}{{FEYN CALC: Computer algebraic calculation of Feynman amplitudes}}
+      \field{volume}{64}
+      \field{year}{1991}
+      \field{pages}{345\bibrangedash 359}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1016/0010-4655(91)90130-D
+      \endverb
+    \endentry
+    \entry{Hoschele:2013pvt}{article}{}
+      \name{author}{5}{}{%
+        {{hash=a50f674295e6a8660e19cf68bc7a859f}{%
+           family={Höschele},
+           familyi={H\bibinitperiod},
+           given={Maik},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6b2c391b5bd1141277b1d39ed4f63e35}{%
+           family={Hoff},
+           familyi={H\bibinitperiod},
+           given={Jens},
+           giveni={J\bibinitperiod}}}%
+        {{hash=325beadec3976e25882bbb95dea30e9f}{%
+           family={Pak},
+           familyi={P\bibinitperiod},
+           given={Alexey},
+           giveni={A\bibinitperiod}}}%
+        {{hash=5394f6b19772f03e04ed2664fbb41d43}{%
+           family={Steinhauser},
+           familyi={S\bibinitperiod},
+           given={Matthias},
+           giveni={M\bibinitperiod}}}%
+        {{hash=a1d8482f06f727eb9ad9c28aa966f5f5}{%
+           family={Ueda},
+           familyi={U\bibinitperiod},
+           given={Takahiro},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{f39204ad8533496dee4de62ae474caef}
+      \strng{fullhash}{cf3419c5b56b5327d2d7855501a5ab4a}
+      \strng{bibnamehash}{f39204ad8533496dee4de62ae474caef}
+      \strng{authorbibnamehash}{f39204ad8533496dee4de62ae474caef}
+      \strng{authornamehash}{f39204ad8533496dee4de62ae474caef}
+      \strng{authorfullhash}{cf3419c5b56b5327d2d7855501a5ab4a}
+      \field{sortinit}{9}
+      \field{sortinithash}{54047ffb55bdefa0694bbd554c1b11a0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-ph}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Comput. Phys. Commun.}
+      \field{title}{{MT: A Mathematica package to compute convolutions}}
+      \field{volume}{185}
+      \field{year}{2014}
+      \field{pages}{528\bibrangedash 539}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1016/j.cpc.2013.10.007
+      \endverb
+      \verb{eprint}
+      \verb 1307.6925
+      \endverb
+    \endentry
+    \entry{Anastasiou_2004}{article}{}
+      \name{author}{3}{}{%
+        {{hash=fc1623a1a59606db9a5f3194a85a2bab}{%
+           family={Anastasiou},
+           familyi={A\bibinitperiod},
+           given={Charalampos},
+           giveni={C\bibinitperiod}}}%
+        {{hash=415b55859fd8bb4a7ad3888c6ad296b8}{%
+           family={Melnikov},
+           familyi={M\bibinitperiod},
+           given={Kirill},
+           giveni={K\bibinitperiod}}}%
+        {{hash=1af62d4c1da87e57479a5d9d3bb91cd2}{%
+           family={Petriello},
+           familyi={P\bibinitperiod},
+           given={Frank},
+           giveni={F\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {American Physical Society ({APS})}%
+      }
+      \strng{namehash}{fb70d0e46444072ef5b948cb3090e23b}
+      \strng{fullhash}{fb70d0e46444072ef5b948cb3090e23b}
+      \strng{bibnamehash}{fb70d0e46444072ef5b948cb3090e23b}
+      \strng{authorbibnamehash}{fb70d0e46444072ef5b948cb3090e23b}
+      \strng{authornamehash}{fb70d0e46444072ef5b948cb3090e23b}
+      \strng{authorfullhash}{fb70d0e46444072ef5b948cb3090e23b}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review D}
+      \field{month}{4}
+      \field{number}{7}
+      \field{title}{A new method for real radiation at next-to-next-to-leading order}
+      \field{volume}{69}
+      \field{year}{2004}
+      \verb{doi}
+      \verb 10.1103/physrevd.69.076010
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1103%2Fphysrevd.69.076010
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1103%2Fphysrevd.69.076010
+      \endverb
+    \endentry
+    \entry{Gehrmann_De_Ridder_2004}{article}{}
+      \name{author}{3}{}{%
+        {{hash=c6254ae56b191e35386a6f6f77ee2c3d}{%
+           family={Ridder},
+           familyi={R\bibinitperiod},
+           given={A.\bibnamedelimi Gehrmann-De},
+           giveni={A\bibinitperiod\bibinitdelim G\bibinithyphendelim D\bibinitperiod}}}%
+        {{hash=27680809a3b924b4d40dc16a470b2667}{%
+           family={Gehrmann},
+           familyi={G\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=ac4a3d76d48a3329d547582d9c00e3f3}{%
+           family={Heinrich},
+           familyi={H\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier {BV}}%
+      }
+      \strng{namehash}{3b0c7b7aab5c902ca718c5332307bb3c}
+      \strng{fullhash}{3b0c7b7aab5c902ca718c5332307bb3c}
+      \strng{bibnamehash}{3b0c7b7aab5c902ca718c5332307bb3c}
+      \strng{authorbibnamehash}{3b0c7b7aab5c902ca718c5332307bb3c}
+      \strng{authornamehash}{3b0c7b7aab5c902ca718c5332307bb3c}
+      \strng{authorfullhash}{3b0c7b7aab5c902ca718c5332307bb3c}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nuclear Physics B}
+      \field{month}{3}
+      \field{number}{1-2}
+      \field{title}{Four-particle phase space integrals in massless {QCD}}
+      \field{volume}{682}
+      \field{year}{2004}
+      \field{pages}{265\bibrangedash 288}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1016/j.nuclphysb.2004.01.023
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1016%2Fj.nuclphysb.2004.01.023
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1016%2Fj.nuclphysb.2004.01.023
+      \endverb
+    \endentry
+    \entry{Asatrian_2012}{article}{}
+      \name{author}{3}{}{%
+        {{hash=74d6df56adcfcef582047c91e62e1101}{%
+           family={Asatrian},
+           familyi={A\bibinitperiod},
+           given={H.\bibnamedelimi M.},
+           giveni={H\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=ac08f9a146022caab52be22e8095e63c}{%
+           family={Hovhannisyan},
+           familyi={H\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=02248ac5e493d907e2dcf55b9f32bc18}{%
+           family={Yeghiazaryan},
+           familyi={Y\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {American Physical Society ({APS})}%
+      }
+      \strng{namehash}{7ec59f701835e78a52f9b20798c03cbd}
+      \strng{fullhash}{7ec59f701835e78a52f9b20798c03cbd}
+      \strng{bibnamehash}{7ec59f701835e78a52f9b20798c03cbd}
+      \strng{authorbibnamehash}{7ec59f701835e78a52f9b20798c03cbd}
+      \strng{authornamehash}{7ec59f701835e78a52f9b20798c03cbd}
+      \strng{authorfullhash}{7ec59f701835e78a52f9b20798c03cbd}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review D}
+      \field{month}{12}
+      \field{number}{11}
+      \field{title}{Phase space analysis for three and four massive particles in final states}
+      \field{volume}{86}
+      \field{year}{2012}
+      \verb{doi}
+      \verb 10.1103/physrevd.86.114023
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1103%2Fphysrevd.86.114023
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1103%2Fphysrevd.86.114023
+      \endverb
+    \endentry
+    \entry{Gehrmann:2005pd}{article}{}
+      \name{author}{3}{}{%
+        {{hash=27680809a3b924b4d40dc16a470b2667}{%
+           family={Gehrmann},
+           familyi={G\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=f2d907d8c452adfa5e65e96acf33fae9}{%
+           family={Huber},
+           familyi={H\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=8c595244b5ae2c05b3eaf8fb63c3d17b}{%
+           family={Maitre},
+           familyi={M\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{cb19db13081a171732c21bb1c9bf8607}
+      \strng{fullhash}{cb19db13081a171732c21bb1c9bf8607}
+      \strng{bibnamehash}{cb19db13081a171732c21bb1c9bf8607}
+      \strng{authorbibnamehash}{cb19db13081a171732c21bb1c9bf8607}
+      \strng{authornamehash}{cb19db13081a171732c21bb1c9bf8607}
+      \strng{authorfullhash}{cb19db13081a171732c21bb1c9bf8607}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Lett. B}
+      \field{title}{{Two-loop quark and gluon form-factors in dimensional regularisation}}
+      \field{volume}{622}
+      \field{year}{2005}
+      \field{pages}{295\bibrangedash 302}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1016/j.physletb.2005.07.019
+      \endverb
+      \verb{eprint}
+      \verb hep-ph/0507061
+      \endverb
+    \endentry
+    \entry{Bernreuther:2013uma}{article}{}
+      \name{author}{3}{}{%
+        {{hash=74d46bba3967a755044b8dfa26196192}{%
+           family={Bernreuther},
+           familyi={B\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod}}}%
+        {{hash=082b177b822384c781af88f3e886b043}{%
+           family={Bogner},
+           familyi={B\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+        {{hash=066055e15b4621412ef1db29d673527a}{%
+           family={Dekkers},
+           familyi={D\bibinitperiod},
+           given={Oliver},
+           giveni={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{13aa6665e35bc9d192067aad470cb3a2}
+      \strng{fullhash}{13aa6665e35bc9d192067aad470cb3a2}
+      \strng{bibnamehash}{13aa6665e35bc9d192067aad470cb3a2}
+      \strng{authorbibnamehash}{13aa6665e35bc9d192067aad470cb3a2}
+      \strng{authornamehash}{13aa6665e35bc9d192067aad470cb3a2}
+      \strng{authorfullhash}{13aa6665e35bc9d192067aad470cb3a2}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-ph}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{The real radiation antenna functions for $S\rightarrow Q\bar{Q}gg$ at NNLO QCD}}
+      \field{volume}{10}
+      \field{year}{2013}
+      \field{pages}{161}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP10(2013)161
+      \endverb
+      \verb{eprint}
+      \verb 1309.6887
+      \endverb
+    \endentry
+    \entry{Bernreuther:2011jt}{article}{}
+      \name{author}{3}{}{%
+        {{hash=74d46bba3967a755044b8dfa26196192}{%
+           family={Bernreuther},
+           familyi={B\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod}}}%
+        {{hash=082b177b822384c781af88f3e886b043}{%
+           family={Bogner},
+           familyi={B\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+        {{hash=066055e15b4621412ef1db29d673527a}{%
+           family={Dekkers},
+           familyi={D\bibinitperiod},
+           given={Oliver},
+           giveni={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{13aa6665e35bc9d192067aad470cb3a2}
+      \strng{fullhash}{13aa6665e35bc9d192067aad470cb3a2}
+      \strng{bibnamehash}{13aa6665e35bc9d192067aad470cb3a2}
+      \strng{authorbibnamehash}{13aa6665e35bc9d192067aad470cb3a2}
+      \strng{authornamehash}{13aa6665e35bc9d192067aad470cb3a2}
+      \strng{authorfullhash}{13aa6665e35bc9d192067aad470cb3a2}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-ph}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{The real radiation antenna function for $S \to Q {\bar Q} q {\bar q}$ at NNLO QCD}}
+      \field{volume}{06}
+      \field{year}{2011}
+      \field{pages}{032}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP06(2011)032
+      \endverb
+      \verb{eprint}
+      \verb 1105.0530
+      \endverb
+    \endentry
+    \entry{Dekkers:2014hna}{article}{}
+      \name{author}{2}{}{%
+        {{hash=066055e15b4621412ef1db29d673527a}{%
+           family={Dekkers},
+           familyi={D\bibinitperiod},
+           given={Oliver},
+           giveni={O\bibinitperiod}}}%
+        {{hash=74d46bba3967a755044b8dfa26196192}{%
+           family={Bernreuther},
+           familyi={B\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{7996d3e273e27fae25d0551c59fa557a}
+      \strng{fullhash}{7996d3e273e27fae25d0551c59fa557a}
+      \strng{bibnamehash}{7996d3e273e27fae25d0551c59fa557a}
+      \strng{authorbibnamehash}{7996d3e273e27fae25d0551c59fa557a}
+      \strng{authornamehash}{7996d3e273e27fae25d0551c59fa557a}
+      \strng{authorfullhash}{7996d3e273e27fae25d0551c59fa557a}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-ph}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Lett. B}
+      \field{title}{{The real-virtual antenna functions for $S \to Q\bar{Q} X$ at NNLO QCD}}
+      \field{volume}{738}
+      \field{year}{2014}
+      \field{pages}{325\bibrangedash 333}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1016/j.physletb.2014.09.060
+      \endverb
+      \verb{eprint}
+      \verb 1409.3124
+      \endverb
+    \endentry
+    \entry{Chen:2016zbz}{article}{}
+      \name{author}{5}{}{%
+        {{hash=2b01d303567b99056235e81bd74fd50e}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Long},
+           giveni={L\bibinitperiod}}}%
+        {{hash=066055e15b4621412ef1db29d673527a}{%
+           family={Dekkers},
+           familyi={D\bibinitperiod},
+           given={Oliver},
+           giveni={O\bibinitperiod}}}%
+        {{hash=df83762a198b0021de32bd06a7f69481}{%
+           family={Heisler},
+           familyi={H\bibinitperiod},
+           given={Dennis},
+           giveni={D\bibinitperiod}}}%
+        {{hash=74d46bba3967a755044b8dfa26196192}{%
+           family={Bernreuther},
+           familyi={B\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod}}}%
+        {{hash=3443a36d34477df1e5043f03d03d86cf}{%
+           family={Si},
+           familyi={S\bibinitperiod},
+           given={Zong-Guo},
+           giveni={Z\bibinithyphendelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{033628cb8b06fe92a11b1f42d6f59398}
+      \strng{fullhash}{90b06740e6984d35a3071cf9b7aac11e}
+      \strng{bibnamehash}{033628cb8b06fe92a11b1f42d6f59398}
+      \strng{authorbibnamehash}{033628cb8b06fe92a11b1f42d6f59398}
+      \strng{authornamehash}{033628cb8b06fe92a11b1f42d6f59398}
+      \strng{authorfullhash}{90b06740e6984d35a3071cf9b7aac11e}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-ph}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Top-quark pair production at next-to-next-to-leading order QCD in electron positron collisions}}
+      \field{volume}{12}
+      \field{year}{2016}
+      \field{pages}{098}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP12(2016)098
+      \endverb
+      \verb{eprint}
+      \verb 1610.07897
+      \endverb
+    \endentry
+    \entry{Mitov:2006ic}{article}{}
+      \name{author}{3}{}{%
+        {{hash=8e94849c6f3ab9cfba32a3e5605cd2ee}{%
+           family={Mitov},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=5ca9e1c281ad578ab1d614cf081559eb}{%
+           family={Moch},
+           familyi={M\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=b1eebc0e63dd53478f4ee5acb35d3f94}{%
+           family={Vogt},
+           familyi={V\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{6e9d07de5cdaa1da69da534c0e16974b}
+      \strng{fullhash}{6e9d07de5cdaa1da69da534c0e16974b}
+      \strng{bibnamehash}{6e9d07de5cdaa1da69da534c0e16974b}
+      \strng{authorbibnamehash}{6e9d07de5cdaa1da69da534c0e16974b}
+      \strng{authornamehash}{6e9d07de5cdaa1da69da534c0e16974b}
+      \strng{authorfullhash}{6e9d07de5cdaa1da69da534c0e16974b}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Lett. B}
+      \field{title}{{Next-to-Next-to-Leading Order Evolution of Non-Singlet Fragmentation Functions}}
+      \field{volume}{638}
+      \field{year}{2006}
+      \field{pages}{61\bibrangedash 67}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1016/j.physletb.2006.05.005
+      \endverb
+      \verb{eprint}
+      \verb hep-ph/0604053
+      \endverb
+    \endentry
+    \entry{Melnikov:2004bm}{article}{}
+      \name{author}{2}{}{%
+        {{hash=415b55859fd8bb4a7ad3888c6ad296b8}{%
+           family={Melnikov},
+           familyi={M\bibinitperiod},
+           given={Kirill},
+           giveni={K\bibinitperiod}}}%
+        {{hash=9d6255119770b838c0558add8ff1a9ad}{%
+           family={Mitov},
+           familyi={M\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{c9c4fa6bd192d8ae2f8ee686c7424ff9}
+      \strng{fullhash}{c9c4fa6bd192d8ae2f8ee686c7424ff9}
+      \strng{bibnamehash}{c9c4fa6bd192d8ae2f8ee686c7424ff9}
+      \strng{authorbibnamehash}{c9c4fa6bd192d8ae2f8ee686c7424ff9}
+      \strng{authornamehash}{c9c4fa6bd192d8ae2f8ee686c7424ff9}
+      \strng{authorfullhash}{c9c4fa6bd192d8ae2f8ee686c7424ff9}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{title}{{Perturbative heavy quark fragmentation function through $\mathcal{O}(\alpha^2_s)$}}
+      \field{volume}{70}
+      \field{year}{2004}
+      \field{pages}{034027}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.70.034027
+      \endverb
+      \verb{eprint}
+      \verb hep-ph/0404143
+      \endverb
+    \endentry
+    \entry{Mitov:2004du}{article}{}
+      \name{author}{1}{}{%
+        {{hash=9d6255119770b838c0558add8ff1a9ad}{%
+           family={Mitov},
+           familyi={M\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{9d6255119770b838c0558add8ff1a9ad}
+      \strng{fullhash}{9d6255119770b838c0558add8ff1a9ad}
+      \strng{bibnamehash}{9d6255119770b838c0558add8ff1a9ad}
+      \strng{authorbibnamehash}{9d6255119770b838c0558add8ff1a9ad}
+      \strng{authornamehash}{9d6255119770b838c0558add8ff1a9ad}
+      \strng{authorfullhash}{9d6255119770b838c0558add8ff1a9ad}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{title}{{Perturbative heavy quark fragmentation function through $\mathcal{O}(\alpha^2_s)$: Gluon initiated contribution}}
+      \field{volume}{71}
+      \field{year}{2005}
+      \field{pages}{054021}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.71.054021
+      \endverb
+      \verb{eprint}
+      \verb hep-ph/0410205
+      \endverb
+    \endentry
+    \entry{Nason:1997nu}{article}{}
+      \name{author}{2}{}{%
+        {{hash=08565706058718b454be32b190e67d73}{%
+           family={Nason},
+           familyi={N\bibinitperiod},
+           given={Paolo},
+           giveni={P\bibinitperiod}}}%
+        {{hash=72698ca93b5d232340312b35d62b6362}{%
+           family={Oleari},
+           familyi={O\bibinitperiod},
+           given={Carlo},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \strng{fullhash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \strng{bibnamehash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \strng{authorbibnamehash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \strng{authornamehash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \strng{authorfullhash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{50c6687d7fc80f50136d75228e3c59ba}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Phys. Lett. B}
+      \field{title}{{On the fragmentation function for heavy quarks in e+ e- collisions}}
+      \field{volume}{418}
+      \field{year}{1998}
+      \field{pages}{199\bibrangedash 208}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1016/S0370-2693(97)01414-7
+      \endverb
+      \verb{eprint}
+      \verb hep-ph/9709358
+      \endverb
+    \endentry
+    \entry{Nason:1997nw}{article}{}
+      \name{author}{2}{}{%
+        {{hash=08565706058718b454be32b190e67d73}{%
+           family={Nason},
+           familyi={N\bibinitperiod},
+           given={Paolo},
+           giveni={P\bibinitperiod}}}%
+        {{hash=72698ca93b5d232340312b35d62b6362}{%
+           family={Oleari},
+           familyi={O\bibinitperiod},
+           given={Carlo},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \strng{fullhash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \strng{bibnamehash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \strng{authorbibnamehash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \strng{authornamehash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \strng{authorfullhash}{7a5ab5e5cc59cf3bdafbcc9bda15a9d0}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{ed39bb39cf854d5250e95b1c1f94f4ed}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Nucl. Phys. B}
+      \field{title}{{Next-to-leading order corrections to the production of heavy flavor jets in e+ e- collisions}}
+      \field{volume}{521}
+      \field{year}{1998}
+      \field{pages}{237\bibrangedash 273}
+      \range{pages}{37}
+      \verb{doi}
+      \verb 10.1016/S0550-3213(98)00125-4
+      \endverb
+      \verb{eprint}
+      \verb hep-ph/9709360
+      \endverb
+    \endentry
+    \entry{Gehrmann:2022pzd}{article}{}
+      \name{author}{2}{}{%
+        {{hash=44fcf09480a1b38c618d044c135d07a2}{%
+           family={Gehrmann},
+           familyi={G\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=64226562ba35e2967ee87aeb8a5378b4}{%
+           family={Stagnitto},
+           familyi={S\bibinitperiod},
+           given={Giovanni},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{4e92dcfcedc0cc795936760c1cbccd78}
+      \strng{fullhash}{4e92dcfcedc0cc795936760c1cbccd78}
+      \strng{bibnamehash}{4e92dcfcedc0cc795936760c1cbccd78}
+      \strng{authorbibnamehash}{4e92dcfcedc0cc795936760c1cbccd78}
+      \strng{authornamehash}{4e92dcfcedc0cc795936760c1cbccd78}
+      \strng{authorfullhash}{4e92dcfcedc0cc795936760c1cbccd78}
+      \field{sortinit}{2}
+      \field{sortinithash}{ed39bb39cf854d5250e95b1c1f94f4ed}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-ph}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Antenna subtraction at NNLO with identified hadrons}}
+      \field{volume}{10}
+      \field{year}{2022}
+      \field{pages}{136}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP10(2022)136
+      \endverb
+      \verb{eprint}
+      \verb 2208.02650
+      \endverb
+    \endentry
+    \entry{Abelof:2012rv}{article}{}
+      \name{author}{2}{}{%
+        {{hash=1e0c688b883bfcd2a59cd0407d083dab}{%
+           family={Abelof},
+           familyi={A\bibinitperiod},
+           given={Gabriel},
+           giveni={G\bibinitperiod}}}%
+        {{hash=18c70088af39b14cbd9fd06918af6e79}{%
+           family={Gehrmann-De\bibnamedelima Ridder},
+           familyi={G\bibinithyphendelim D\bibinitperiod\bibinitdelim R\bibinitperiod},
+           given={Aude},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{c835648a6ba439d3f8c0c7c4e5cd5cba}
+      \strng{fullhash}{c835648a6ba439d3f8c0c7c4e5cd5cba}
+      \strng{bibnamehash}{c835648a6ba439d3f8c0c7c4e5cd5cba}
+      \strng{authorbibnamehash}{c835648a6ba439d3f8c0c7c4e5cd5cba}
+      \strng{authornamehash}{c835648a6ba439d3f8c0c7c4e5cd5cba}
+      \strng{authorfullhash}{c835648a6ba439d3f8c0c7c4e5cd5cba}
+      \field{sortinit}{2}
+      \field{sortinithash}{ed39bb39cf854d5250e95b1c1f94f4ed}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-ph}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{Double real radiation corrections to $t\bar{t}$ production at the LHC: the $gg\rightarrow t\bar{t}q\bar{q}$ channel}}
+      \field{volume}{11}
+      \field{year}{2012}
+      \field{pages}{074}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/JHEP11(2012)074
+      \endverb
+      \verb{eprint}
+      \verb 1207.6546
+      \endverb
+    \endentry
+    \entry{Gehrmann-DeRidder:2009lyc}{article}{}
+      \name{author}{2}{}{%
+        {{hash=7daa5cd703f5ab0af831b9aa2e7afbcf}{%
+           family={Gehrmann-De\bibnamedelima Ridder},
+           familyi={G\bibinithyphendelim D\bibinitperiod\bibinitdelim R\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=4e594b7ec6de0c8043c82217ce903d96}{%
+           family={Ritzmann},
+           familyi={R\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{ff3d2ca4f7a9c3338a907d0340c20a61}
+      \strng{fullhash}{ff3d2ca4f7a9c3338a907d0340c20a61}
+      \strng{bibnamehash}{ff3d2ca4f7a9c3338a907d0340c20a61}
+      \strng{authorbibnamehash}{ff3d2ca4f7a9c3338a907d0340c20a61}
+      \strng{authornamehash}{ff3d2ca4f7a9c3338a907d0340c20a61}
+      \strng{authorfullhash}{ff3d2ca4f7a9c3338a907d0340c20a61}
+      \field{sortinit}{3}
+      \field{sortinithash}{a37a8ef248a93c322189792c34fc68c9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{hep-ph}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{JHEP}
+      \field{title}{{NLO Antenna Subtraction with Massive Fermions}}
+      \field{volume}{07}
+      \field{year}{2009}
+      \field{pages}{041}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1126-6708/2009/07/041
+      \endverb
+      \verb{eprint}
+      \verb 0904.3297
+      \endverb
+    \endentry
+    \entry{PhysRevD.24.2724}{article}{}
+      \name{author}{2}{}{%
+        {{hash=fd28396804f35b21a88c2b2098a24319}{%
+           family={Wetzel},
+           familyi={W\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod}}}%
+        {{hash=74d46bba3967a755044b8dfa26196192}{%
+           family={Bernreuther},
+           familyi={B\bibinitperiod},
+           given={Werner},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {American Physical Society}%
+      }
+      \strng{namehash}{758a692621bc96000445d6d5dec4bcc0}
+      \strng{fullhash}{758a692621bc96000445d6d5dec4bcc0}
+      \strng{bibnamehash}{758a692621bc96000445d6d5dec4bcc0}
+      \strng{authorbibnamehash}{758a692621bc96000445d6d5dec4bcc0}
+      \strng{authornamehash}{758a692621bc96000445d6d5dec4bcc0}
+      \strng{authorfullhash}{758a692621bc96000445d6d5dec4bcc0}
+      \field{sortinit}{4}
+      \field{sortinithash}{e071e0bcb44634fab398d68ad04e69f4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issue}{10}
+      \field{journaltitle}{Phys. Rev. D}
+      \field{month}{11}
+      \field{title}{Effect of massive quarks on the vacuum polarization of chiral currents}
+      \field{volume}{24}
+      \field{year}{1981}
+      \field{pages}{2724\bibrangedash 2729}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1103/PhysRevD.24.2724
+      \endverb
+      \verb{urlraw}
+      \verb https://link.aps.org/doi/10.1103/PhysRevD.24.2724
+      \endverb
+      \verb{url}
+      \verb https://link.aps.org/doi/10.1103/PhysRevD.24.2724
+      \endverb
+    \endentry
+    \entry{BALLESTRERO1994265}{article}{}
+      \name{author}{3}{}{%
+        {{hash=27f9ba5fb0d6c95122b1af01b0d75343}{%
+           family={Ballestrero},
+           familyi={B\bibinitperiod},
+           given={Alessandro},
+           giveni={A\bibinitperiod}}}%
+        {{hash=e9ae4ed4cdd1d908d34536cafb5f171f}{%
+           family={Maina},
+           familyi={M\bibinitperiod},
+           given={Ezio},
+           giveni={E\bibinitperiod}}}%
+        {{hash=e239d43295747c418c0ae7d3fe560665}{%
+           family={Moretti},
+           familyi={M\bibinitperiod},
+           given={Stefano},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{750bcd442f9ac6433ca945180c154e57}
+      \strng{fullhash}{750bcd442f9ac6433ca945180c154e57}
+      \strng{bibnamehash}{750bcd442f9ac6433ca945180c154e57}
+      \strng{authorbibnamehash}{750bcd442f9ac6433ca945180c154e57}
+      \strng{authornamehash}{750bcd442f9ac6433ca945180c154e57}
+      \strng{authorfullhash}{750bcd442f9ac6433ca945180c154e57}
+      \field{sortinit}{4}
+      \field{sortinithash}{e071e0bcb44634fab398d68ad04e69f4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The production of massive quarks and leptons in e+e− collisions is studied using exact helicity amplitudes. Total cross sections as a function of ycut, in both the JADE and the kT algorithms, are presented and compared with massless results. Some invariant-mass distributions are examined in relation to Higgs detection. Compact expressions for the helicity amplitudes are given.}
+      \field{issn}{0550-3213}
+      \field{journaltitle}{Nuclear Physics B}
+      \field{number}{2}
+      \field{title}{Heavy quarks and leptons at e+e− colliders}
+      \field{volume}{415}
+      \field{year}{1994}
+      \field{pages}{265\bibrangedash 292}
+      \range{pages}{28}
+      \verb{doi}
+      \verb https://doi.org/10.1016/0550-3213(94)90112-0
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/0550321394901120
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/0550321394901120
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

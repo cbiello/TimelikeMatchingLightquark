@@ -1,0 +1,594 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 13.1' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     18978,        586]
+NotebookOptionsPosition[     18631,        572]
+NotebookOutlinePosition[     19022,        588]
+CellTagsIndexPosition[     18979,        585]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"A40BBDpaper", "=", 
+   RowBox[{
+    RowBox[{"1", "/", 
+     RowBox[{"(", 
+      RowBox[{"s1234", "+", 
+       RowBox[{"4", "*", 
+        RowBox[{"mQ", "^", "2"}]}]}], ")"}]}], "*", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"-", "2"}], "/", "s13"}], "-", 
+      RowBox[{"2", "/", "s24"}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{"s12", "/", 
+        RowBox[{"s134", "^", "2"}]}]}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{"s12", "/", 
+        RowBox[{"s234", "^", "2"}]}]}], "+", 
+      RowBox[{"5", "/", "s134"}], "+", 
+      RowBox[{"5", "/", "s234"}], "-", 
+      RowBox[{"6", "*", 
+       RowBox[{
+        RowBox[{"s12", "/", "s13"}], "/", "s134"}]}], "-", 
+      RowBox[{"6", "*", 
+       RowBox[{
+        RowBox[{"s12", "/", "s234"}], "/", "s24"}]}], "-", 
+      RowBox[{"6", "*", 
+       RowBox[{
+        RowBox[{"s12", "/", "s134"}], "/", "s24"}]}], "-", 
+      RowBox[{"6", "*", 
+       RowBox[{
+        RowBox[{"s12", "/", "s13"}], "/", "s234"}]}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{"s23", "/", 
+        RowBox[{"s134", "^", "2"}]}]}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{"s14", "/", 
+        RowBox[{"s234", "^", "2"}]}]}], "-", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{"s23", "/", "s13"}], "/", "s134"}]}], "-", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{"s14", "/", "s234"}], "/", "s24"}]}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{"s13", "/", 
+        RowBox[{"s234", "^", "2"}]}]}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{"s24", "/", 
+        RowBox[{"s134", "^", "2"}]}]}], "-", 
+      RowBox[{"4", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s12", "^", "2"}], "/", "s13"}], "/", "s134"}], "/", 
+        "s234"}]}], "-", 
+      RowBox[{"4", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s12", "^", "2"}], "/", "s134"}], "/", "s234"}], "/", 
+        "s24"}]}], "-", 
+      RowBox[{"7", "*", 
+       RowBox[{
+        RowBox[{"s13", "/", "s134"}], "/", "s234"}]}], "-", 
+      RowBox[{"7", "*", 
+       RowBox[{
+        RowBox[{"s24", "/", "s134"}], "/", "s234"}]}], "-", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{"s14", "/", "s13"}], "/", "s234"}]}], "-", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{"s23", "/", "s134"}], "/", "s24"}]}], "+", 
+      RowBox[{"6", "*", 
+       RowBox[{
+        RowBox[{"s12", "/", "s13"}], "/", "s24"}]}], "+", 
+      RowBox[{"4", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s12", "^", "2"}], "/", "s13"}], "/", "s134"}], "/", 
+        "s24"}]}], "+", 
+      RowBox[{"4", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s12", "^", "2"}], "/", "s13"}], "/", "s234"}], "/", 
+        "s24"}]}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{"s13", "/", "s134"}], "/", "s24"}]}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{"s24", "/", "s13"}], "/", "s234"}]}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{"s14", "/", "s13"}], "/", "s24"}]}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{"s23", "/", "s13"}], "/", "s24"}]}], "+", 
+      RowBox[{"10", "*", 
+       RowBox[{
+        RowBox[{"s12", "/", "s134"}], "/", "s234"}]}], "+", 
+      RowBox[{"3", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s23", "/", "s13"}], "/", "s134"}], "/", "s24"}]}], "+", 
+      RowBox[{"3", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s14", "/", "s13"}], "/", "s234"}], "/", "s24"}]}], "+", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s23", "^", "2"}], "/", "s13"}], "/", "s134"}], "/", "s24"}],
+       "+", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s14", "^", "2"}], "/", "s13"}], "/", "s234"}], "/", "s24"}],
+       "-", 
+      RowBox[{
+       RowBox[{"s13", "/", "s234"}], "/", "s24"}], "-", 
+      RowBox[{
+       RowBox[{"s24", "/", "s13"}], "/", "s134"}], "+", 
+      RowBox[{"2", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{
+           RowBox[{"s12", "^", "3"}], "/", "s13"}], "/", "s134"}], "/", 
+         "s234"}], "/", "s24"}]}], "+", 
+      RowBox[{"3", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s13", "/", "s134"}], "/", "s234"}], "/", "s24"}]}], "+", 
+      RowBox[{"3", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "/", "s13"}], "/", "s134"}], "/", "s234"}]}], "-", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s13", "^", "2"}], "/", "s134"}], "/", "s234"}], "/", 
+       "s24"}], "-", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "^", "2"}], "/", "s13"}], "/", "s134"}], "/", 
+       "s234"}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{"s12", "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "-", 
+      RowBox[{"2", "*", 
+       RowBox[{"s13", "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "-", 
+      RowBox[{"2", "*", 
+       RowBox[{"s24", "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{"s14", "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "+", 
+      RowBox[{"s23", "/", 
+       RowBox[{"s34", "^", "2"}]}], "+", 
+      RowBox[{"s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s13", "^", "2"}], "/", 
+         RowBox[{"s134", "^", "2"}]}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "+", 
+      RowBox[{"2", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "^", "2"}], "/", 
+         RowBox[{"s234", "^", "2"}]}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "-", 
+      RowBox[{"4", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{"s13", "/", "s134"}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "-", 
+      RowBox[{"4", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{"s24", "/", "s234"}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s13", "^", "2"}], "/", "s134"}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "^", "2"}], "/", "s234"}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{"s13", "^", "2"}], "*", 
+       RowBox[{
+        RowBox[{"s23", "/", 
+         RowBox[{"s134", "^", "2"}]}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "+", 
+      RowBox[{"2", "*", "s14", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "^", "2"}], "/", 
+         RowBox[{"s234", "^", "2"}]}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "-", 
+      RowBox[{"4", "*", "s13", "*", 
+       RowBox[{
+        RowBox[{"s23", "/", "s134"}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "-", 
+      RowBox[{"4", "*", "s14", "*", 
+       RowBox[{
+        RowBox[{"s24", "/", "s234"}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "+", 
+      RowBox[{"4", "*", "s12", "*", "s13", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "/", "s134"}], "/", "s234"}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s13", "^", "2"}], "/", "s24"}], "/", 
+         RowBox[{"s134", "^", "2"}]}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "+", 
+      RowBox[{"2", "*", "s13", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "^", "2"}], "/", 
+         RowBox[{"s234", "^", "2"}]}], "/", 
+        RowBox[{"s34", "^", "2"}]}]}], "+", 
+      RowBox[{"6", "*", 
+       RowBox[{
+        RowBox[{"s12", "/", "s13"}], "/", "s34"}]}], "+", 
+      RowBox[{"6", "*", 
+       RowBox[{
+        RowBox[{"s12", "/", "s24"}], "/", "s34"}]}], "+", 
+      RowBox[{"4", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{"s13", "/", 
+         RowBox[{"s134", "^", "2"}]}], "/", "s34"}]}], "+", 
+      RowBox[{"4", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{"s24", "/", 
+         RowBox[{"s234", "^", "2"}]}], "/", "s34"}]}], "-", 
+      RowBox[{"6", "/", "s34"}], "-", 
+      RowBox[{"12", "*", 
+       RowBox[{
+        RowBox[{"s12", "/", "s134"}], "/", "s34"}]}], "-", 
+      RowBox[{"12", "*", 
+       RowBox[{
+        RowBox[{"s12", "/", "s234"}], "/", "s34"}]}], "+", 
+      RowBox[{"6", "*", 
+       RowBox[{
+        RowBox[{"s13", "/", "s134"}], "/", "s34"}]}], "+", 
+      RowBox[{"6", "*", 
+       RowBox[{
+        RowBox[{"s24", "/", "s234"}], "/", "s34"}]}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{"s14", "/", "s13"}], "/", "s34"}]}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{"s23", "/", "s24"}], "/", "s34"}]}], "+", 
+      RowBox[{"4", "*", 
+       RowBox[{
+        RowBox[{"s14", "/", "s24"}], "/", "s34"}]}], "+", 
+      RowBox[{"4", "*", "s13", "*", 
+       RowBox[{
+        RowBox[{"s23", "/", 
+         RowBox[{"s134", "^", "2"}]}], "/", "s34"}]}], "+", 
+      RowBox[{"4", "*", "s14", "*", 
+       RowBox[{
+        RowBox[{"s24", "/", 
+         RowBox[{"s234", "^", "2"}]}], "/", "s34"}]}], "-", 
+      RowBox[{"7", "*", 
+       RowBox[{
+        RowBox[{"s23", "/", "s134"}], "/", "s34"}]}], "-", 
+      RowBox[{"7", "*", 
+       RowBox[{
+        RowBox[{"s14", "/", "s234"}], "/", "s34"}]}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s12", "^", "2"}], "/", "s13"}], "/", "s234"}], "/", 
+        "s34"}]}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s12", "^", "2"}], "/", "s134"}], "/", "s24"}], "/", 
+        "s34"}]}], "-", 
+      RowBox[{
+       RowBox[{"s13", "/", "s234"}], "/", "s34"}], "-", 
+      RowBox[{
+       RowBox[{"s24", "/", "s134"}], "/", "s34"}], "+", 
+      RowBox[{"4", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s13", "/", "s134"}], "/", "s234"}], "/", "s34"}]}], "+", 
+      RowBox[{"4", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "/", "s134"}], "/", "s234"}], "/", "s34"}]}], "-", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s13", "^", "2"}], "/", "s134"}], "/", "s234"}], "/", 
+        "s34"}]}], "-", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s24", "^", "2"}], "/", "s134"}], "/", "s234"}], "/", 
+        "s34"}]}], "+", 
+      RowBox[{"2", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s14", "/", "s13"}], "/", "s234"}], "/", "s34"}]}], "+", 
+      RowBox[{"2", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s23", "/", "s134"}], "/", "s24"}], "/", "s34"}]}], "+", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s14", "^", "2"}], "/", "s13"}], "/", "s234"}], "/", "s34"}],
+       "+", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s23", "^", "2"}], "/", "s134"}], "/", "s24"}], "/", "s34"}],
+       "+", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s12", "^", "2"}], "/", "s13"}], "/", "s24"}], "/", 
+        "s34"}]}], "-", 
+      RowBox[{"8", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s12", "^", "2"}], "/", "s134"}], "/", "s234"}], "/", 
+        "s34"}]}], "+", 
+      RowBox[{
+       RowBox[{"s13", "/", "s24"}], "/", "s34"}], "+", 
+      RowBox[{
+       RowBox[{"s24", "/", "s13"}], "/", "s34"}], "-", 
+      RowBox[{"2", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s13", "/", "s134"}], "/", "s24"}], "/", "s34"}]}], "-", 
+      RowBox[{"2", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "/", "s13"}], "/", "s234"}], "/", "s34"}]}], "+", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s13", "^", "2"}], "/", "s134"}], "/", "s24"}], "/", "s34"}],
+       "+", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "^", "2"}], "/", "s13"}], "/", "s234"}], "/", "s34"}],
+       "+", 
+      RowBox[{"2", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s14", "/", "s13"}], "/", "s24"}], "/", "s34"}]}], "+", 
+      RowBox[{"2", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s23", "/", "s13"}], "/", "s24"}], "/", "s34"}]}], "+", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s14", "^", "2"}], "/", "s13"}], "/", "s24"}], "/", "s34"}], 
+      "+", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s23", "^", "2"}], "/", "s13"}], "/", "s24"}], "/", "s34"}], 
+      "+", 
+      RowBox[{"4", "*", "s13", "*", 
+       RowBox[{
+        RowBox[{"s24", "/", 
+         RowBox[{"s134", "^", "2"}]}], "/", "s34"}]}], "+", 
+      RowBox[{"4", "*", "s13", "*", 
+       RowBox[{
+        RowBox[{"s24", "/", 
+         RowBox[{"s234", "^", "2"}]}], "/", "s34"}]}], "-", 
+      RowBox[{"2", "*", "s13", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s23", "/", "s134"}], "/", "s24"}], "/", "s34"}]}], "-", 
+      RowBox[{"2", "*", "s14", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "/", "s13"}], "/", "s234"}], "/", "s34"}]}], "+", 
+      RowBox[{"s12", "*", 
+       RowBox[{
+        RowBox[{"s34", "/", "s13"}], "/", 
+        RowBox[{"s134", "^", "2"}]}]}], "+", 
+      RowBox[{"s12", "*", 
+       RowBox[{
+        RowBox[{"s34", "/", 
+         RowBox[{"s234", "^", "2"}]}], "/", "s24"}]}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{"s34", "/", "s13"}], "/", "s134"}]}], "+", 
+      RowBox[{"2", "*", 
+       RowBox[{
+        RowBox[{"s34", "/", "s234"}], "/", "s24"}]}], "-", 
+      RowBox[{"4", "*", "s13", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s24", "/", "s134"}], "/", "s234"}], "/", "s34"}]}], "+", 
+      RowBox[{"s23", "*", 
+       RowBox[{
+        RowBox[{"s34", "/", "s13"}], "/", 
+        RowBox[{"s134", "^", "2"}]}]}], "+", 
+      RowBox[{"s14", "*", 
+       RowBox[{
+        RowBox[{"s34", "/", 
+         RowBox[{"s234", "^", "2"}]}], "/", "s24"}]}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{"s34", "/", "s13"}], "/", "s234"}]}], "+", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{"s34", "/", "s134"}], "/", "s24"}]}], "+", 
+      RowBox[{"6", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s34", "/", "s13"}], "/", "s134"}], "/", "s234"}]}], "+", 
+      RowBox[{"6", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s34", "/", "s134"}], "/", "s234"}], "/", "s24"}]}], "-", 
+      RowBox[{"8", "*", 
+       RowBox[{
+        RowBox[{"s34", "/", "s134"}], "/", "s234"}]}], "-", 
+      RowBox[{"3", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s34", "/", "s13"}], "/", "s134"}], "/", "s24"}]}], "-", 
+      RowBox[{"3", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s34", "/", "s13"}], "/", "s234"}], "/", "s24"}]}], "-", 
+      RowBox[{"s23", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s34", "/", "s13"}], "/", "s134"}], "/", "s24"}]}], "-", 
+      RowBox[{"s14", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s34", "/", "s13"}], "/", "s234"}], "/", "s24"}]}], "+", 
+      RowBox[{"s13", "*", 
+       RowBox[{
+        RowBox[{"s34", "/", 
+         RowBox[{"s234", "^", "2"}]}], "/", "s24"}]}], "+", 
+      RowBox[{"s24", "*", 
+       RowBox[{
+        RowBox[{"s34", "/", "s13"}], "/", 
+        RowBox[{"s134", "^", "2"}]}]}], "-", 
+      RowBox[{"3", "*", "s13", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s34", "/", "s134"}], "/", "s234"}], "/", "s24"}]}], "-", 
+      RowBox[{"3", "*", "s24", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"s34", "/", "s13"}], "/", "s134"}], "/", "s234"}]}], "-", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s34", "^", "2"}], "/", "s13"}], "/", "s134"}], "/", 
+        "s234"}]}], "-", 
+      RowBox[{"3", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s34", "^", "2"}], "/", "s134"}], "/", "s234"}], "/", 
+        "s24"}]}], "+", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s34", "^", "2"}], "/", "s13"}], "/", "s134"}], "/", "s24"}],
+       "+", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"s34", "^", "2"}], "/", "s13"}], "/", "s234"}], "/", "s24"}],
+       "+", 
+      RowBox[{"3", "*", "s12", "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{
+           RowBox[{"s34", "^", "2"}], "/", "s13"}], "/", "s134"}], "/", 
+         "s234"}], "/", "s24"}]}], "-", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s34", "^", "3"}], "/", "s13"}], "/", "s134"}], "/", 
+        "s234"}], "/", "s24"}], "-", 
+      RowBox[{"4", "*", 
+       RowBox[{"s12", "^", "2"}], "*", 
+       RowBox[{
+        RowBox[{
+         RowBox[{
+          RowBox[{"s34", "/", "s13"}], "/", "s134"}], "/", "s234"}], "/", 
+        "s24"}]}], "+", 
+      RowBox[{
+       RowBox[{"mQ", "^", "6"}], "*", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"16", "/", 
+           RowBox[{"s13", "^", "2"}]}], "/", 
+          RowBox[{"s134", "^", "2"}]}], "+", 
+         RowBox[{
+          RowBox[{"16", "/", 
+           RowBox[{"s13", "^", "2"}]}], "/", 
+          RowBox[{"s24", "^", "2"}]}], "+", 
+         RowBox[{
+          RowBox[{"16", "/", 
+           RowBox[{"s24", "^", "2"}]}], "/", 
+          RowBox[{"s234", "^", "2"}]}]}], ")"}]}]}], ")"}]}]}], 
+  ";"}]], "Input",
+ CellChangeTimes->CompressedData["
+1:eJxTTMoPSmViYGAQBWIQfU3qC2u02FvHBX67TUD0ko9PvED0m22vwXSow/dg
+ED2P50cciK6bZ5AGohf1/M0H0QHq6VUgOm39qTYQfVwg5SKIDqp1fQBWr37+
+BdicKTM+g2i5uEymGCDtIKDEC6JDX3GKgOhtp14ogehr6gLaIJpl7z5jEB1X
+ym0Noj/4nHAB0ffuBPmAaB3X4mAQHdwWHwui71i+zQHR9m7yhSC65+meGhC9
+STuwDUS/yrw1AWyOWvJMEJ1mVb4IRB8+8X4ViE5JX70VREtbB+0G0Rs+sR4C
+0Vv+L2aKBdJruL6C6SDXz8YgWufbYUsQHfbu6/lqIH3jcfRFEA0Ai4KaXA==
+
+  "],
+ CellLabel->"In[98]:=",ExpressionUUID->"7d39c5fc-0f52-4ee9-927c-8fc2b7e730d9"]
+},
+WindowSize->{756, 846},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+FrontEndVersion->"13.1 for Mac OS X ARM (64-bit) (June 16, 2022)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"d9102119-f098-438c-9e22-48720f0485a8"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[558, 20, 18069, 550, 1010, "Input",ExpressionUUID->"7d39c5fc-0f52-4ee9-927c-8fc2b7e730d9"]
+}
+]
+*)
+

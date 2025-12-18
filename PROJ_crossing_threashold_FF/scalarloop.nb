@@ -1,0 +1,607 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 12.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     22869,        597]
+NotebookOptionsPosition[     20851,        552]
+NotebookOutlinePosition[     21247,        568]
+CellTagsIndexPosition[     21204,        565]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["Scalar loops", "Section",
+ CellChangeTimes->{{3.916829221717329*^9, 
+  3.9168292386464*^9}},ExpressionUUID->"3ba5c6ee-2a8a-4824-b961-b5e2ae50b04c"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"<<", "X`"}]], "Input",
+ CellLabel->"In[53]:=",ExpressionUUID->"b395ac23-2e21-4e2b-9fa9-dc2ad2a4e9d7"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["\<\"Package-X v2.0.3 already initialized.\"\>"], "Print",
+ CellChangeTimes->{3.91682954388697*^9},
+ CellLabel->
+  "During evaluation of \
+In[53]:=",ExpressionUUID->"d00831c3-2ed3-413f-a7b3-1cd6ae4a7033"],
+
+Cell[BoxData["\<\"\\!\\(\\*TemplateBox[List[\\\"\\\\\\\"For more information, \
+see the \\\\\\\"\\\", TemplateBox[List[\\\"\\\\\\\"guide\\\\\\\"\\\", \
+\\\"paclet:X/guide/PackageX\\\"], \\\"HyperlinkPaclet\\\"]], \\\"RowDefault\\\
+\"]\\)\"\>"], "Print",
+ CellChangeTimes->{3.9168295438886538`*^9},
+ CellLabel->
+  "During evaluation of \
+In[53]:=",ExpressionUUID->"79c4ada5-bc3a-42ef-87f3-d34d162ae3f0"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"<<", "HypExp`"}]], "Input",
+ CellLabel->"In[54]:=",ExpressionUUID->"21854082-b9c6-4a3b-aab1-570f75ccf66e"],
+
+Cell[BoxData["\<\"The package HypExp is already loaded...\"\>"], "Print",
+ CellChangeTimes->{3.916829544965753*^9},
+ CellLabel->
+  "During evaluation of \
+In[54]:=",ExpressionUUID->"cb2f0de6-5c13-4b88-b71b-cfeb7e806f70"],
+
+Cell[BoxData["$Aborted"], "Output",
+ CellChangeTimes->{3.916829544967334*^9},
+ CellLabel->"Out[54]=",ExpressionUUID->"48a30139-d34b-4507-8c6b-1b5f1059b755"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Tadpoles", "Subsection",
+ CellChangeTimes->{{3.916829270025313*^9, 3.91682927095969*^9}, {
+  3.91682932397246*^9, 
+  3.916829324989045*^9}},ExpressionUUID->"3d160f31-ccb9-4594-a228-\
+e889da6071dc"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"LoopRefine", "[", 
+  RowBox[{"LoopIntegrate", "[", 
+   RowBox[{"1", ",", "k", ",", 
+    RowBox[{"{", 
+     RowBox[{"k", ",", "m"}], "}"}]}], "]"}], "]"}]], "Input",
+ CellChangeTimes->{{3.916829241519158*^9, 3.9168292618653297`*^9}, {
+   3.916829328122489*^9, 3.916829348065537*^9}, {3.916829395823236*^9, 
+   3.9168294218787003`*^9}, 3.916829550554139*^9},
+ CellLabel->"In[56]:=",ExpressionUUID->"dc6eec09-875f-4879-bdb5-b0a96d4d7393"],
+
+Cell[BoxData[
+ RowBox[{
+  SuperscriptBox["m", "2"], "+", 
+  RowBox[{
+   SuperscriptBox["m", "2"], " ", 
+   RowBox[{"(", 
+    RowBox[{
+     FractionBox["1", "\[Epsilon]"], "+", 
+     RowBox[{"Log", "[", 
+      FractionBox[
+       SuperscriptBox["\[Micro]", "2"], 
+       SuperscriptBox["m", "2"]], "]"}]}], ")"}]}]}]], "Output",
+ CellChangeTimes->{{3.916829334307701*^9, 3.916829348341041*^9}, {
+  3.916829404876437*^9, 3.916829422358326*^9}, {3.9168295476513*^9, 
+  3.916829551068618*^9}},
+ CellLabel->"Out[56]=",ExpressionUUID->"3c619272-b3b5-4ace-ad8e-5dfc630958d0"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"LoopIntegrate", "[", 
+  RowBox[{"1", ",", "k", ",", 
+   RowBox[{"{", 
+    RowBox[{"k", ",", "m"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"k", "-", "p1", "-", "p2"}], ",", "m"}], "}"}]}], 
+  "]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"DiscExpand", "[", 
+   RowBox[{"LoopRefine", "[", "%", "]"}], "]"}], "/.", 
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"p1", ".", "p1"}], ":>", "m"}], ",", 
+    RowBox[{
+     RowBox[{"p1", ".", "p2"}], ":>", 
+     RowBox[{"s12", "/", "2"}]}], ",", 
+    RowBox[{
+     RowBox[{"p2", ".", "p2"}], ":>", "m"}]}], "}"}]}]}], "Input",
+ CellChangeTimes->{{3.916829567880801*^9, 3.916829581643867*^9}, {
+  3.916829638905343*^9, 3.916829711404118*^9}},
+ CellLabel->"In[80]:=",ExpressionUUID->"bf9a7be9-32d6-4bc4-a7ba-1b7e511cc2ee"],
+
+Cell[BoxData[
+ RowBox[{"PVB", "[", 
+  RowBox[{"0", ",", "0", ",", 
+   RowBox[{
+    RowBox[{"p1", ".", "p1"}], "+", 
+    RowBox[{"2", " ", 
+     RowBox[{"p1", ".", "p2"}]}], "+", 
+    RowBox[{"p2", ".", "p2"}]}], ",", "m", ",", "m"}], "]"}]], "Output",
+ CellChangeTimes->{
+  3.9168295818703327`*^9, {3.916829641712043*^9, 3.916829711759695*^9}},
+ CellLabel->"Out[80]=",ExpressionUUID->"a6af916e-9b02-49fe-8c78-f91073125213"],
+
+Cell[BoxData[
+ RowBox[{"2", "+", 
+  FractionBox["1", "\[Epsilon]"], "+", 
+  FractionBox[
+   RowBox[{
+    SqrtBox[
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"2", " ", "m"}], "+", "s12"}], ")"}], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"2", " ", "m"}], "-", 
+        RowBox[{"4", " ", 
+         SuperscriptBox["m", "2"]}], "+", "s12"}], ")"}]}]], " ", 
+    RowBox[{"Log", "[", 
+     FractionBox[
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", "2"}], " ", "m"}], "+", 
+       RowBox[{"2", " ", 
+        SuperscriptBox["m", "2"]}], "-", "s12", "+", 
+       SqrtBox[
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"2", " ", "m"}], "+", "s12"}], ")"}], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"2", " ", "m"}], "-", 
+           RowBox[{"4", " ", 
+            SuperscriptBox["m", "2"]}], "+", "s12"}], ")"}]}]]}], 
+      RowBox[{"2", " ", 
+       SuperscriptBox["m", "2"]}]], "]"}]}], 
+   RowBox[{
+    RowBox[{"2", " ", "m"}], "+", "s12"}]], "+", 
+  RowBox[{"Log", "[", 
+   FractionBox[
+    SuperscriptBox["\[Micro]", "2"], 
+    SuperscriptBox["m", "2"]], "]"}]}]], "Output",
+ CellChangeTimes->{
+  3.9168295818703327`*^9, {3.916829641712043*^9, 3.916829711761446*^9}},
+ CellLabel->"Out[81]=",ExpressionUUID->"92db06d9-7abf-489a-946c-14c792e24d03"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"?", "DiscB"}]], "Input",
+ CellChangeTimes->{{3.916829655350019*^9, 3.916829657140221*^9}},
+ CellLabel->"In[75]:=",ExpressionUUID->"96d8feb9-32ec-4150-a6f0-dd575134d7e3"],
+
+Cell[BoxData[
+ InterpretationBox[
+  StyleBox[
+   FrameBox[
+    DynamicModuleBox[{System`InformationDump`open$$ = False, 
+     System`InformationDump`mouseOver$$ = False}, 
+     PaneSelectorBox[{True->
+      TagBox[GridBox[{
+         {
+          ItemBox[
+           PaneBox[
+            StyleBox["\<\" Symbol\"\>", "InformationTitleText",
+             StripOnInput->False,
+             BaseStyle -> None],
+            FrameMargins->{{4, 0}, {-1, 1}}],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False], 
+          ItemBox[
+           PaneBox[
+            TooltipBox[
+             ButtonBox[
+              PaneSelectorBox[{False->
+               
+               DynamicBox[FEPrivate`FrontEndResource[
+                "FEBitmaps", "InformationHelpIcon"]], True->
+               
+               DynamicBox[FEPrivate`FrontEndResource[
+                "FEBitmaps", "InformationHelpIconHot"]]}, Dynamic[
+                CurrentValue["MouseOver"]]],
+              Appearance->None,
+              BaseStyle->"Link",
+              ButtonData->"paclet:X/ref/DiscB",
+              ButtonNote->"paclet:X/ref/DiscB"],
+             "\"paclet:X/ref/DiscB\""],
+            FrameMargins->{{0, 4}, {0, 2}}],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False]},
+         {
+          ItemBox[
+           PaneBox[
+            
+            StyleBox["\<\"\\!\\(DiscB[\\*StyleBox[\\\"s\\\", \
+\\\"TI\\\"],\\*SubscriptBox[\\(\\*StyleBox[\\\"m\\\",\\\"TI\\\"]\\),0],\\*\
+SubscriptBox[\\(\\*StyleBox[\\\"m\\\",\\\"TI\\\"]\\),1]]\\) gives the part of \
+the \\!\\(\\\"Passarino\[Hyphen]Veltman\\\"\\) \
+\\*SubscriptBox[\\(\\*StyleBox[\\\"B\\\",\\\"TI\\\"]\\),0] function \
+containing the \\*StyleBox[\\\"s\\\",\\\"TI\\\"]\[Hyphen]plane branch cut, \
+\\*StyleBox[\\\"\[CapitalLambda]\\\",\\\"TI\\\"](\\*StyleBox[\\\"s\\\",\\\"TI\
+\\\"]; \\*SubscriptBox[\\(\\*StyleBox[\\\"m\\\",\\\"TI\\\"]\\),0], \
+\\*SubscriptBox[\\(\\*StyleBox[\\\"m\\\",\\\"TI\\\"]\\),1]).\"\>", 
+             "InformationUsageText",
+             StripOnInput->False,
+             LineSpacing->{1.5, 1.5, 3.}],
+            FrameMargins->{{10, 10}, {8, 10}}],
+           BaseStyle->"InformationUsageSubtitleBackground",
+           StripOnInput->False], 
+          ItemBox["\<\"\"\>",
+           BaseStyle->"InformationUsageSubtitleBackground",
+           StripOnInput->False]},
+         {
+          PaneBox[GridBox[{
+             {
+              
+              DynamicModuleBox[{System`InformationDump`open$$ = {
+               False, False, False, False, False, False}}, 
+               StyleBox[GridBox[{
+                  {
+                   TagBox[
+                    TooltipBox[
+                    StyleBox["\<\" Documentation\"\>", "InformationRowLabel",
+                    StripOnInput->False],
+                    "\"Documentation\"",
+                    TooltipStyle->"TextStyling"],
+                    Annotation[#, "Documentation", "Tooltip"]& ], 
+                   TemplateBox[{
+                    
+                    TemplateBox[{
+                    "\"Local \[RightGuillemet]\"", "paclet:X/ref/DiscB", 
+                    "paclet:X/ref/DiscB", "Link", {
+                    RGBColor[0.9686274509803922, 0.4666666666666667, 0.]}, 
+                    BaseStyle -> {
+                    RGBColor[0.0784313725490196, 0.1568627450980392, 0.6]}}, 
+                    "HyperlinkTemplate"]},
+                    "RowDefault"]},
+                  {
+                   TagBox[
+                    TooltipBox[
+                    
+                    StyleBox["\<\" Default Definitions\"\>", 
+                    "InformationRowLabel",
+                    StripOnInput->False],
+                    "\"DefaultValues\"",
+                    TooltipStyle->"TextStyling"],
+                    Annotation[#, "DefaultValues", "Tooltip"]& ], 
+                   InterpretationBox[GridBox[{
+                    {
+                    RowBox[{
+                    RowBox[{"SyntaxInformation", "[", "DiscB", "]"}], "=", 
+                    RowBox[{"{", 
+                    RowBox[{"\<\"ArgumentsPattern\"\>", "\[Rule]", 
+                    RowBox[{"{", 
+                    RowBox[{"_", ",", "_", ",", "_"}], "}"}]}], "}"}]}]},
+                    {" "}
+                    },
+                    BaselinePosition->{Baseline, {1, 1}},
+                    
+                    GridBoxAlignment->{
+                    "Columns" -> {{Left}}, "Rows" -> {{Baseline}}}],
+                    
+                    ColumnForm[{
+                    SyntaxInformation[X`DiscB] = {"ArgumentsPattern" -> {
+                    Blank[], 
+                    Blank[], 
+                    Blank[]}}, 
+                    SpaceForm[1]}],
+                    Editable->False]},
+                  {
+                   TagBox[
+                    TooltipBox[
+                    StyleBox["\<\" Attributes\"\>", "InformationRowLabel",
+                    StripOnInput->False],
+                    "\"Attributes\"",
+                    TooltipStyle->"TextStyling"],
+                    Annotation[#, "Attributes", "Tooltip"]& ], 
+                   RowBox[{"{", 
+                    RowBox[{
+                    "Locked", ",", "NumericFunction", ",", "Protected", ",", 
+                    "ReadProtected"}], "}"}]},
+                  {
+                   TagBox[
+                    TooltipBox[
+                    StyleBox["\<\" Full Name\"\>", "InformationRowLabel",
+                    StripOnInput->False],
+                    "\"FullName\"",
+                    TooltipStyle->"TextStyling"],
+                    Annotation[#, "FullName", "Tooltip"]& ], "\<\"X`DiscB\"\>"}
+                 },
+                 AutoDelete->False,
+                 GridBoxAlignment->{"Columns" -> {Right, Left}},
+                 GridBoxDividers->None,
+                 GridBoxItemSize->{"Columns" -> {Automatic, Automatic}},
+                 GridBoxSpacings->{"Columns" -> {
+                    Offset[0.27999999999999997`], {
+                    Offset[0.5599999999999999]}, 
+                    Offset[0.27999999999999997`]}, "Rows" -> {
+                    Offset[0.2], {
+                    Offset[0.8]}, 
+                    Offset[0.2]}}], "DialogStyle",
+                StripOnInput->False],
+               DynamicModuleValues:>{}]}
+            },
+            DefaultBaseStyle->"Column",
+            GridBoxAlignment->{"Columns" -> {{Left}}},
+            GridBoxDividers->{"Columns" -> {{False}}, "Rows" -> {{False}}},
+            
+            GridBoxItemSize->{
+             "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}},
+            GridBoxSpacings->{"Columns" -> {
+                Offset[0.27999999999999997`], {
+                 Offset[0.5599999999999999]}, 
+                Offset[0.27999999999999997`]}, "Rows" -> {
+                Offset[0.2], {
+                 Offset[3.6]}, 
+                Offset[0.2]}}],
+           FrameMargins->{{6, 6}, {6, 3}}], ""},
+         {
+          ItemBox[
+           TagBox[
+            ButtonBox[
+             PaneSelectorBox[{False->
+              
+              DynamicBox[FEPrivate`FrontEndResource[
+               "FEBitmaps", "UpPointerOpener"]], True->
+              
+              DynamicBox[FEPrivate`FrontEndResource[
+               "FEBitmaps", "UpPointerOpenerHot"]]}, Dynamic[
+              System`InformationDump`mouseOver$$]],
+             Alignment->Left,
+             Appearance->{"Default" -> None},
+             
+             ButtonFunction:>FEPrivate`Set[
+              System`InformationDump`open$$, False],
+             Evaluator->Automatic,
+             FrameMargins->{{9, 0}, {0, 0}},
+             ImageMargins->0,
+             ImageSize->Full,
+             Method->"Preemptive"],
+            
+            EventHandlerTag[{
+             "MouseEntered" :> 
+              FEPrivate`Set[System`InformationDump`mouseOver$$, True], 
+              "MouseExited" :> 
+              FEPrivate`Set[System`InformationDump`mouseOver$$, False], 
+              Method -> "Preemptive", PassEventsDown -> Automatic, 
+              PassEventsUp -> True}]],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False], "\[SpanFromLeft]"}
+        },
+        AutoDelete->False,
+        FrameStyle->Directive[
+          GrayLevel[0.8], 
+          Thickness[Tiny]],
+        GridBoxAlignment->{"Columns" -> {Left, Right}, "Rows" -> {{Center}}},
+        GridBoxDividers->{
+         "Columns" -> {{None}}, "Rows" -> {False, {True}, False}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Grid"], False->
+      TagBox[GridBox[{
+         {
+          ItemBox[
+           PaneBox[
+            StyleBox["\<\" Symbol\"\>", "InformationTitleText",
+             StripOnInput->False],
+            FrameMargins->{{4, 0}, {-1, 1}}],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False], 
+          ItemBox[
+           PaneBox[
+            TooltipBox[
+             ButtonBox[
+              PaneSelectorBox[{False->
+               
+               DynamicBox[FEPrivate`FrontEndResource[
+                "FEBitmaps", "InformationHelpIcon"],
+                ImageSizeCache->{13., {4., 9.}}], True->
+               
+               DynamicBox[FEPrivate`FrontEndResource[
+                "FEBitmaps", "InformationHelpIconHot"],
+                ImageSizeCache->{13., {4., 9.}}]}, Dynamic[
+                CurrentValue["MouseOver"]]],
+              Appearance->None,
+              BaseStyle->"Link",
+              ButtonData->"paclet:X/ref/DiscB",
+              ButtonNote->"paclet:X/ref/DiscB"],
+             "\"paclet:X/ref/DiscB\""],
+            FrameMargins->{{0, 4}, {0, 2}}],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False]},
+         {
+          ItemBox[
+           PaneBox[
+            
+            StyleBox["\<\"\\!\\(DiscB[\\*StyleBox[\\\"s\\\", \
+\\\"TI\\\"],\\*SubscriptBox[\\(\\*StyleBox[\\\"m\\\",\\\"TI\\\"]\\),0],\\*\
+SubscriptBox[\\(\\*StyleBox[\\\"m\\\",\\\"TI\\\"]\\),1]]\\) gives the part of \
+the \\!\\(\\\"Passarino\[Hyphen]Veltman\\\"\\) \
+\\*SubscriptBox[\\(\\*StyleBox[\\\"B\\\",\\\"TI\\\"]\\),0] function \
+containing the \\*StyleBox[\\\"s\\\",\\\"TI\\\"]\[Hyphen]plane branch cut, \
+\\*StyleBox[\\\"\[CapitalLambda]\\\",\\\"TI\\\"](\\*StyleBox[\\\"s\\\",\\\"TI\
+\\\"]; \\*SubscriptBox[\\(\\*StyleBox[\\\"m\\\",\\\"TI\\\"]\\),0], \
+\\*SubscriptBox[\\(\\*StyleBox[\\\"m\\\",\\\"TI\\\"]\\),1]).\"\>", 
+             "InformationUsageText",
+             StripOnInput->False,
+             LineSpacing->{1.5, 1.5, 3.}],
+            FrameMargins->{{10, 10}, {8, 10}}],
+           BaseStyle->"InformationUsageSubtitleBackground",
+           StripOnInput->False], 
+          ItemBox["\<\"\"\>",
+           BaseStyle->"InformationUsageSubtitleBackground",
+           StripOnInput->False]},
+         {
+          ItemBox[
+           TagBox[
+            ButtonBox[
+             PaneSelectorBox[{False->
+              
+              DynamicBox[FEPrivate`FrontEndResource[
+               "FEBitmaps", "DownPointerOpener"],
+               ImageSizeCache->{10., {2., 8.}}], True->
+              
+              DynamicBox[FEPrivate`FrontEndResource[
+               "FEBitmaps", "DownPointerOpenerHot"],
+               ImageSizeCache->{10., {2., 8.}}]}, Dynamic[
+              System`InformationDump`mouseOver$$]],
+             Alignment->Left,
+             Appearance->{"Default" -> None},
+             
+             ButtonFunction:>FEPrivate`Set[
+              System`InformationDump`open$$, True],
+             Evaluator->Automatic,
+             FrameMargins->{{9, 0}, {0, 0}},
+             ImageMargins->0,
+             ImageSize->Full,
+             Method->"Preemptive"],
+            
+            EventHandlerTag[{
+             "MouseEntered" :> 
+              FEPrivate`Set[System`InformationDump`mouseOver$$, True], 
+              "MouseExited" :> 
+              FEPrivate`Set[System`InformationDump`mouseOver$$, False], 
+              Method -> "Preemptive", PassEventsDown -> Automatic, 
+              PassEventsUp -> True}]],
+           BaseStyle->"InformationTitleBackground",
+           StripOnInput->False], "\[SpanFromLeft]"}
+        },
+        AutoDelete->False,
+        FrameStyle->Directive[
+          GrayLevel[0.8], 
+          Thickness[Tiny]],
+        GridBoxAlignment->{"Columns" -> {Left, Right}, "Rows" -> {{Center}}},
+        GridBoxDividers->{
+         "Columns" -> {{None}}, "Rows" -> {False, {True}, False}},
+        GridBoxItemSize->{
+         "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+       "Grid"]}, Dynamic[System`InformationDump`open$$],
+      BaselinePosition->Baseline,
+      FrameMargins->0,
+      ImageSize->Automatic],
+     DynamicModuleValues:>{}],
+    BaseStyle->"InformationGridFrame",
+    StripOnInput->False], "InformationGridPlain",
+   StripOnInput->False],
+  InformationData[
+   Association[
+   "ObjectType" -> "Symbol", "Usage" -> 
+    "\!\(DiscB[\*StyleBox[\"s\", \
+\"TI\"],\*SubscriptBox[\(\*StyleBox[\"m\",\"TI\"]\),0],\*SubscriptBox[\(\*\
+StyleBox[\"m\",\"TI\"]\),1]]\) gives the part of the \
+\!\(\"Passarino\[Hyphen]Veltman\"\) \*SubscriptBox[\(\*StyleBox[\"B\",\"TI\"]\
+\),0] function containing the \*StyleBox[\"s\",\"TI\"]\[Hyphen]plane branch \
+cut, \*StyleBox[\"\[CapitalLambda]\",\"TI\"](\*StyleBox[\"s\",\"TI\"]; \
+\*SubscriptBox[\(\*StyleBox[\"m\",\"TI\"]\),0], \
+\*SubscriptBox[\(\*StyleBox[\"m\",\"TI\"]\),1]).", "Documentation" -> 
+    Association["Local" -> "paclet:X/ref/DiscB"], "OwnValues" -> None, 
+    "UpValues" -> None, "DownValues" -> None, "SubValues" -> None, 
+    "DefaultValues" -> 
+    Information`InformationValueForm[
+     DefaultValues, X`DiscB, {
+      SyntaxInformation[X`DiscB] -> {"ArgumentsPattern" -> {
+           Blank[], 
+           Blank[], 
+           Blank[]}}}], "NValues" -> None, "FormatValues" -> None, "Options" -> 
+    None, "Attributes" -> {Locked, NumericFunction, Protected, ReadProtected},
+     "FullName" -> "X`DiscB"], False]]], "Output",
+ CellChangeTimes->{3.9168296579811277`*^9},
+ CellLabel->"Out[75]=",ExpressionUUID->"a33df6c4-ceae-4f83-9f4d-7d3797002f6d"]
+}, Open  ]],
+
+Cell[BoxData[
+ RowBox[{"(*", 
+  RowBox[{
+   RowBox[{"TODO", ":", " ", 
+    RowBox[{
+    "we", " ", "have", " ", "to", " ", "be", " ", "sure", " ", "of", " ", 
+     "the", " ", "definitions", " ", "p1"}]}], ",", 
+   RowBox[{"p2", " ", "are", " ", 
+    RowBox[{"massive", "?"}]}]}], "*)"}]], "Input",
+ CellChangeTimes->{{3.9168297335405817`*^9, 
+  3.916829749314423*^9}},ExpressionUUID->"f632ccf5-deb1-4618-83f0-\
+27d311fd384a"]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{808, 671},
+WindowMargins->{{-2463, Automatic}, {Automatic, -36}},
+FrontEndVersion->"12.3 for Mac OS X ARM (64-bit) (July 9, 2021)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"32ef9242-4220-4c29-847d-b1f9337582b0"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 153, 2, 67, "Section",ExpressionUUID->"3ba5c6ee-2a8a-4824-b961-b5e2ae50b04c"],
+Cell[CellGroupData[{
+Cell[758, 28, 125, 2, 30, "Input",ExpressionUUID->"b395ac23-2e21-4e2b-9fa9-dc2ad2a4e9d7"],
+Cell[CellGroupData[{
+Cell[908, 34, 217, 4, 24, "Print",ExpressionUUID->"d00831c3-2ed3-413f-a7b3-1cd6ae4a7033"],
+Cell[1128, 40, 402, 7, 26, "Print",ExpressionUUID->"79c4ada5-bc3a-42ef-87f3-d34d162ae3f0"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1579, 53, 130, 2, 30, "Input",ExpressionUUID->"21854082-b9c6-4a3b-aab1-570f75ccf66e"],
+Cell[1712, 57, 220, 4, 24, "Print",ExpressionUUID->"cb2f0de6-5c13-4b88-b71b-cfeb7e806f70"],
+Cell[1935, 63, 156, 2, 34, "Output",ExpressionUUID->"48a30139-d34b-4507-8c6b-1b5f1059b755"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2128, 70, 203, 4, 54, "Subsection",ExpressionUUID->"3d160f31-ccb9-4594-a228-e889da6071dc"],
+Cell[CellGroupData[{
+Cell[2356, 78, 459, 9, 30, "Input",ExpressionUUID->"dc6eec09-875f-4879-bdb5-b0a96d4d7393"],
+Cell[2818, 89, 568, 15, 57, "Output",ExpressionUUID->"3c619272-b3b5-4ace-ad8e-5dfc630958d0"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3423, 109, 817, 23, 52, "Input",ExpressionUUID->"bf9a7be9-32d6-4bc4-a7ba-1b7e511cc2ee"],
+Cell[4243, 134, 423, 10, 34, "Output",ExpressionUUID->"a6af916e-9b02-49fe-8c78-f91073125213"],
+Cell[4669, 146, 1344, 42, 70, "Output",ExpressionUUID->"92db06d9-7abf-489a-946c-14c792e24d03"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6050, 193, 193, 3, 30, "Input",ExpressionUUID->"96d8feb9-32ec-4150-a6f0-dd575134d7e3"],
+Cell[6246, 198, 14136, 336, 119, "Output",ExpressionUUID->"a33df6c4-ceae-4f83-9f4d-7d3797002f6d"]
+}, Open  ]],
+Cell[20397, 537, 426, 11, 30, "Input",ExpressionUUID->"f632ccf5-deb1-4618-83f0-27d311fd384a"]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

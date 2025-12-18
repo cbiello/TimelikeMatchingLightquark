@@ -1,0 +1,441 @@
+%Esercizi String Theory
+\documentclass{article}
+
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+
+\usepackage[margin=3cm]{geometry}
+
+\usepackage{graphicx}
+\graphicspath{{./images/}}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{cases}
+\usepackage{physics}
+%\usepackage{bbold} %caratteri speciali come matrice identità
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage{subfig}
+\usepackage{array} %per centrare tabelle
+\usepackage{array}
+\usepackage{tabularx} 
+\usepackage{longtable}
+\usepackage{sidecap}
+\usepackage{tikz}	%diagrammi di Feymann
+\usepackage[compat=1.1.0]{tikz-feynman}
+\usepackage{marginnote}
+\usepackage[export]{adjustbox}
+\usepackage{booktabs,siunitx}
+\usepackage{adjustbox}
+\usepackage{float}
+\usepackage{afterpage}
+\usepackage{csquotes}
+\usepackage{multicol}
+\usepackage[hidelinks,colorlinks]{hyperref}
+\usepackage{caption}
+\usepackage{hhline}
+\usepackage{makecell}
+\usepackage{dsfont}
+\usepackage[titletoc]{appendix}
+\usepackage{enumitem}
+\setenumerate[1]{label=\arabic*.}
+\newcounter{ResumeEnumerate}
+\usepackage{amsthm} %per le dimostrazioni
+% Uncomment the following line to allow the usage of graphics (.png, .jpg)
+%\usepackage{graphicx}
+\usepackage{tensor} %per maneggiare l'allineamento degli indici tensoriali
+
+\newtheorem*{lem}{Lemma}
+\newtheorem*{theorem}{Teorema}
+\newtheorem*{mydef}{Definizione}
+
+\hypersetup{
+	colorlinks=true,
+	linkcolor=teal,
+	filecolor=teal,      
+	urlcolor=teal,
+	citecolor=teal,
+}
+
+\renewcommand\thefootnote{\textcolor{teal}{\arabic{footnote}}}
+\hypersetup{
+	colorlinks=true,
+	linkcolor=teal,
+	filecolor=teal,      
+	urlcolor=teal,
+	citecolor=teal,
+}
+
+\usepackage{xcolor}
+\colorlet{eqlink}{teal}
+\newcommand*{\SavedEqref}{}
+\let\SavedEqref\eqref
+\renewcommand*{\eqref}[1]{%
+	\begingroup
+	\hypersetup{
+		linkcolor=eqlink,
+		linkbordercolor=eqlink,
+	}%
+	\SavedEqref{#1}%
+	\endgroup
+}
+
+\newenvironment{textex}{\vspace{0.2cm}\itshape }{\vspace{0.6cm}\\}
+\newcommand{\quantities}[1]{%
+	\begin{tabular}{@{}c@{}}\strut#1\strut\end{tabular}%	\\per andare a capo nelle tabelle
+}
+
+\newenvironment{result}{\begin{flushright}
+		\vspace{-0.3cm}\small[}{] \end{flushright}}
+	
+\newcommand\numthis{\addtocounter{equation}{1}\tag{\theequation}}
+	\numberwithin{equation}{section}
+	
+	\newcommand{\Ie}{\textit{i.e. }}
+	\newcommand{\eg}{e.g. }
+	\newcommand{\NB}{\textit{N.B.:}}
+	\newcommand{\R}{\mathbb{R}}
+	\newcommand{\Z}{\mathbb{Z}}
+	\newcommand{\N}{\mathbb{N}}
+	\newcommand{\C}{\mathbb{C}}
+	\newcommand{\wrt}{w.r.t. }
+	\newcommand{\rhs}{r.h.s. }
+	\newcommand{\MT}{\texttt{MT}~}
+	\newcommand{\tabitem}{~~\llap{\textbullet}~~}
+	
+	\usepackage{afterpage}
+	\newcommand\blankpage{%
+		\null
+		\thispagestyle{empty}%
+		\addtocounter{page}{-1}%
+		\newpage
+	}
+
+\pagestyle{myheadings}
+%\markboth{C. Biello, \textit{Homework Assignment (Introduction to String Theory)}}{C. Biello, \textit{Homework Assignment (Introduction to String Theory)}}
+
+\begin{document}
+\renewcommand{\abstractname}{\vspace{-\baselineskip}}
+\newpage
+\newgeometry{margin=2.7cm}
+\begin{center}
+	\textbf{\LARGE Crossing thresholds}\\\vspace{0.1cm}
+	(Dated: \today)
+	\\\vspace{0.1cm}
+	Christian Biello\footnote{\href{mailto:biello@mpp.mpg.de}{biello@mpp.mpg.de}}, Leonardo Bonino\footnote{\href{mailto:leonardo.bonino@physik.uzh.ch}{leonardo.bonino@physik.uzh.ch}}, Matteo Cacciari
+\end{center}
+\thispagestyle{empty}
+\numberwithin{equation}{section}
+\section{Introduction}
+As done at NLO, in order to perform the matching conditions at NNLO for the parton fragmentation functions, we consider a light-hadron $H$ inclusive production in $e^+e^-$ collider,
+$$
+	e^+e^-\rightarrow H+X
+$$
+with a center of mass energy $Q$ such that $m/Q$ is negligible but $\alpha \log(m/Q)\ll 1$.\\
+We know that the cross-section for the production of $H$ is given by
+\begin{align}
+	&\sigma_H(x,Q^2)=\sigma_\mathcal{Q}(x,Q^2) \otimes D^{np} +\mathcal{O}((\Lambda_{QCD}/Q)^p)\\
+	&\sigma_\mathcal{Q}(x,Q^2)=\sigma_a \otimes D^p_{a/\mathcal{Q}}+\mathcal{O}(m/Q).
+\end{align}
+where $D^p_{a/\mathcal{Q}}(z,\mu)$ is the perturbative fragmentation function of the massless parton $a$ into the heavy quark $\mathcal{Q}$. While $D^{np}$ are non-perturbative contributions that comes by fitting the perturbative part with a phenomenological input function with the data, the perturbative part is process-independent (i.e. it does not depend on the hadron $H$) and it can be written as initial conditions evolved with a DGLAP kernel. Since the initial conditions can be expanded perturbatively, we can described the  perturbative fragmentation function as
+\begin{equation}
+	D_{a/\mathcal{Q}}(x,\mu)=\delta_{a\mathcal{Q}}+\sum_{j=1}^k\alpha^k_s(\mu^2) d^{[k]}_{a/\mathcal{Q}}(x,\mu)+\mathcal{O}(\alpha_s^{k+1}(\mu)). \label{pertexp}
+\end{equation}
+We want to study the hadron production $H$ via $\mathcal{Q}$, then we will describe the cross-sections in terms of a general fragmentation function $D_i(x,\mu)$ which contains the non perturbative $\mathcal{Q}\rightarrow H$ part and the perturbative contribution $i\rightarrow \mathcal{Q}$. Thanks to (\ref{pertexp}), we can consider a perturbative expansion of the fragmentation function:
+$$
+       D_i(x,\mu)=\sum_{j=1}^k\alpha^k_s(\mu^2) D^{[k]}_{i}(x,\mu)+\mathcal{O}(\alpha_s^{k+1}(\mu)).
+$$
+\section{NNLO matching of $D_i$}
+\noindent In the decoupling scheme,
+$$
+	\frac{\dd \sigma}{\dd p_T}=\int \dd z \dd \hat p_T \sum_{i=\mathbb{I}_{n_L}} D_i^{(n_L)} (z,\mu) \frac{\dd \hat \sigma_i^{(n_L)}(\mu)}{\dd \hat p_T} \delta(p_T-z\hat p_T)
+$$
+where $\mathbb{I}_{n_L}$ is the set of all light partons, gluon included. Much above the heavy-quark threshold, a similar equation holds
+$$
+	\frac{\dd \sigma}{\dd p_T}=\int \dd z \dd \hat p_T \sum_{i=\mathbb{I}_{n}} D_i^{(n)}(z,\mu) \frac{\dd \hat \sigma_i^{(n)}(\mu)}{\dd \hat p_T} \delta(p_T-z\hat p_T)
+$$
+where $\mathbb{I}_n=\mathbb{I}_{n_L}\cup {h,\bar h}$ and $D_i^{(n)}$ obey Altarelli-Parisi equations for $n$ flavours and $\overline{\text{MS}}$ is used for all flavours. For a heavy enough quark, we can compute the relation between $D_i^{(n_L)}$ and $D_i^{(n)}$ at NNLO.\\
+
+\noindent In the decoupling scheme, the light hadron can be produced by the fragmentation of a light parton via $D_i$ in different ways. In addition to the contributions involving only the light quarks\\
+\begin{figure}[H]
+\begin{center}
+  	\includegraphics[width=0.68\textwidth]{diagr1}
+\end{center}
+\end{figure}
+\vspace{-1.5cm}
+\begin{equation}
+	\sum_{i=\mathbb{I}_{n_L}} D_i^{(n_L)} (\tfrac{x}{y},\mu) \frac{\dd \hat \sigma_i^{(n_L)}(y,\mu)}{\dd \hat p_T}  \label{dec1}
+\end{equation}
+we also have terms due to the generation of the light parton after the production of the heavy quark:
+\begin{figure}[H]
+\begin{center}
+  	\includegraphics[width=0.68\textwidth]{diagr2}
+\end{center}
+\end{figure}
+\vspace{-1cm}
+\begin{equation}
+	D_g^{(n_L)}(\tfrac{x}{y},\mu)\frac{\dd \sigma_{h\bar h g}(y,\mu)}{\dd y}+\sum_q D_q^{(n_L)}(\tfrac{x}{y},\mu)\frac{\dd \sigma_{h\bar h q \bar q}(y)}{dy} \label{dec2}
+\end{equation}
+where the elementary cross sections are computed considering as resolved parton respectively a gluon or a light quark ($q/\bar{q}$). \\
+The sum of equations (\ref{dec1}) and (\ref{dec2}) gives the full contribution in the decoupling schemes in which we used the fragmentation functions $D^{(n_L)}_i$ and we treated perturbatively the effects from the quark $h/\bar h$. We have to match this prediction with the full $\overline{\text{MS}}$ computation with all flavours treated as light using $D_i^{(n)}$ as the set for fragmentation functions:
+$$
+	\frac{\dd \sigma}{\dd x}=\int_x^1 \frac{\\d y}{y} \left\{ \sum_{i\in \mathbb{I}_{n}} D_i^{(n)}(\tfrac{x}{y},\mu)\frac{\dd \hat \sigma_i^{(n)}(y,\mu)}{\dd y}\right\}.
+$$
+We use the following convention: $\dd \hat \sigma_i$ represents the cross-section treating massless the heavy quark $h$ while $\dd \sigma_i$ is the cross-section of the identified parton $i$ in the process in which the heavy quark is massive.\\
+The difference between the two schemes is
+\begin{align}
+	&\int_x^1 \frac{\dd y}{y} \left\{ D_g^{(n)}(\tfrac{x}{y},\mu)\frac{\dd \hat \sigma^{(n)}_g}{\dd y} - D_g^{(n_L)}(\tfrac{x}{y},\mu)\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y} + \right. \label{primo} \\
+	&\left. \sum_{i\in \mathbb{I}_{n_L}-\{g\}} \left[ D_i^{(n)}(\tfrac{x}{y},\mu)\frac{\dd \hat \sigma_i^{(n)}(y,\mu)}{\dd y} - D_i^{(n_L)}(\tfrac{x}{y},\mu)\frac{\dd \hat \sigma_i^{(n_L)}(y,\mu)}{\dd y} \right] + \right.  \label{seconterm}\\
+	&\left. \sum_{j=h,\bar{h}}  D_j^{(n)}(\tfrac{x}{y},\mu)\frac{\dd \hat \sigma^{}_j}{\dd y}- D_g^{(n_L)}(\tfrac{x}{y},\mu)\frac{\dd  \sigma^{}_{h\bar{h}g}}{\dd y}-\sum_{i\in \mathbb{I}_{n_L}-\{g\}}D_i^{(n_L)}(\tfrac{x}{y},\mu)\frac{\dd  \sigma^{}_{h\bar{h}i\bar{i}}}{\dd y}\right\}=0 \label{terzo}
+\end{align}
+Let us start focusing on the second term (\ref{seconterm}), a difference between the two differential cross-sections appears at NNLO
+$$
+	\frac{\dd \hat \sigma_i^{(n)}}{\dd y}=\frac{\dd \hat \sigma_i^{(n_L)}}{\dd y}(1+\mathcal{O}(\alpha_s^2))
+$$
+and comes at level of squared amplitudes from the following diagrams that involve the heavy quark treated as excitation of a massless field in the full $\overline{\text{MS}}$ scheme:
+\begin{figure}[H]
+\begin{center}
+  	\includegraphics[width=0.78\textwidth]{diagr3}
+\end{center}
+\end{figure}
+\vspace{-1cm}
+\noindent Then we can express the difference in terms of these double virtual and double real corrections
+$$
+	\frac{\dd \hat \sigma_i^{(n)}}{\dd y}=\frac{\dd \hat \sigma_i^{(n_L)}}{\dd y}+{\color{blue} \frac{\dd \hat \sigma^{VV_h}_{i\bar i}}{\dd y}}+{\color{orange}\frac{\dd \hat \sigma_{h\bar h i \bar i}}{dy}},
+$$
+where $VV_h$ is the double virtual correction with a loop of massless quark $h$ and the second additional contribution represents the massless $\overline{\text{MS}}$ subtracted cross-section for an identified $i$ light quark in association with a production of a (nominally) heavy $h\bar{h}$ pair.\\
+Inserting it in (\ref{seconterm}), we obtain
+$$
+	\left(D_i^{(n)}-D_i^{(n_L)}\right)\frac{\dd \hat \sigma_i^{(n_L)}}{\dd y}+D_i^{(n)}\left[ \frac{\dd \hat \sigma^{VV_h}_{i\bar i}}{\dd y}+\frac{\dd \hat \sigma_{h\bar h i \bar i}}{dy} \right].
+$$
+Since the difference between $D_i^{(n)}$ and $D_i^{(n_L)}$ starts at NNLO and the double virtual and double real contributions are at $\mathcal{O}(\alpha_s^2)$, we can substitute the fragmentation function in the second term:
+$$
+	\left(D_i^{(n)}-D_i^{(n_L)}\right)\frac{\dd \hat \sigma_i^{(n_L)}}{\dd y}+D_i^{(n_L)}\left[ \frac{\dd \hat \sigma^{VV_h}_{i\bar i}}{\dd y}+\frac{\dd \hat \sigma_{h\bar h i \bar i}}{dy} \right].
+$$
+The  $h\bar h i \bar i$ contribution depends on two different electric charges ($Q_i$ and $Q_h$, since $h$ could also be produced by the photon decay). Then we can organise the contribution in three different terms: $\frac{\dd \hat \sigma_{h\bar h i \bar i}}{dy} =Q_i^2(...)+ Q_i Q_h(...)+ Q_h^2(...)$. Thanks to Furry theorem, the term proportional to $Q_i Q_h$ vanishes, then we remain with two terms:
+$$
+	\frac{\dd \hat \sigma_{h\bar h i \bar i}}{dy} =\frac{\dd \hat \sigma^{Q_i}_{h\bar h i \bar i}}{dy} +\frac{\dd \hat \sigma^{Q_h}_{h\bar h i \bar i}}{dy} , \,\hspace{1cm} \frac{\dd \hat \sigma^{Q_i}_{h\bar h i \bar i}}{dy} \sim Q_i^2, \frac{\dd \hat \sigma^{Q_h}_{h\bar h i \bar i}}{dy} \sim Q_h^2
+$$
+Only the first term which depends on $Q_i$ enters in the matching condition for $D_i$ while the term proportional to $Q_h^2$ will have an effect in the determination of $D_h$.\\
+Since we are discussing the double real contributions of two quark pairs, let us underline that in principle we could also have additional contributions. Indeed we only considered the corrections
+$$
+	D_i \frac{\dd \sigma^{Q_h}_{h\bar{h}i \bar{i}^{id}}}{\dd y}, \,\,D_i\frac{\dd \sigma^{Q_i}_{h\bar{h}i \bar{i}^{id}}}{\dd y}
+$$
+with an identified light quark. The term $\frac{\dd \hat \sigma_h}{\dd y}$ in front of the heavy quark fragmentation function in (\ref{terzo}) can produce at NNLO the following real corrections,
+$$
+	D_h \frac{\dd \sigma^{Q_h}_{h\bar{h}i \bar{i}^{id}}}{\dd y}, \,\,D_h\frac{\dd \sigma^{Q_i}_{h\bar{h}i \bar{i}^{id}}}{\dd y}.
+$$
+In principle the last term ($\propto Q_i$) can enter in the matching condition for $D_i$ as we will soon observe isolating the $Q_i$ terms. Likely these double real corrections don't affect the NNLO matching because $D_h$ starts at $\alpha_s$.\\
+
+\noindent Since the matching equation (\ref{primo}-\ref{terzo}) must hold for arbitrary electric charges of each quark flavour, we can isolate the terms related to $D_i$ and ask for their vanishing behaviour,
+$$
+	\int_x^1 \frac{dy}{y}\left(D_i^{(n)}-D_i^{(n_L)}\right)\frac{\dd \hat \sigma_i^{(n_L)}}{\dd y}+D_i^{(n_L)}\left[ \frac{\dd \hat \sigma^{VV_h}_{i\bar i}}{\dd y}+\frac{\dd \hat \sigma_{h\bar h i \bar i}^{Q_i}}{dy}-\frac{\dd \sigma_{h\bar h i \bar i}^{Q_i}}{dy}  \right]=0,
+$$
+where we indicated with $Q_i$ the real contributions with a dependency on $Q_i$ in which we resolve a parton $i$ and we integrate over the unresolved massless quark $h$ (for $\hat \sigma$) or massive heavy-quark (for $\sigma$).\\
+Since the difference between $D_i^{(n)}$ and $D_i^{(n_L)}$ is of order $\alpha_s^2$, we only need the Born in the first term,
+$$
+	\frac{\dd \hat \sigma_i^{(n_L)}}{\dd y}=\sigma_{i\bar{i}}\delta(1-y)+ \mathcal{O}(\alpha_s),
+$$
+it follows immediately that
+\begin{equation}
+	D_i^{(n)}=D_i^{(n_L)}+\frac{1}{\sigma_{i\bar{i}}}\int_{x}^1 \frac{dy}{y}\left[ \frac{\dd \hat \sigma^{VV_h}_{i\bar i}}{\dd y}+\frac{\dd \hat \sigma_{h\bar h i \bar i}^{Q_i}}{dy}-\frac{\dd \sigma_{h\bar h i \bar i}^{Q_i}}{dy} \right] D_i^{(n_L)}(\tfrac{x}{y},\mu). \label{Di_NNLO}
+\end{equation}
+\section{NNLO matching of $D_h$}
+Let us focus on the remainder part, in particular on the term which contains the gluon fragmentation functions. Since we want the NNLO accuracy, we cannot substitute in (\ref{primo}) $D_g^{(n)}$ with $D_g^{(n_L)}$, but it is enough to substitute the expression of $D_g$ derived for the NLO matching since it is multiplied for an $O(\alpha_s)$ cross-section,
+$$
+	D_g^{(n)}(z,\mu)=D_g^{(n_L)}(z,\mu)\left(1-\frac{T_F \alpha_s}{3\pi} \log\frac{\mu^2}{m^2} \right)+\mathcal{O}(\alpha_s^2).
+$$
+Then we have
+\begin{align}
+	&\int_x^1 \frac{\dd y}{y} \left\{ D_g^{(n_L)}(\tfrac{x}{y},\mu) \left[\left(1-\frac{T_F \alpha_s}{3\pi} \log\frac{\mu^2}{m^2} \right)\frac{\dd \hat \sigma^{(n)}_g}{\dd y} -\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y} - \frac{\dd  \sigma^{}_{h\bar{h}g}}{\dd y}\right]+ \right. \label{Dgpart}\\
+	&\left. +D_i^{(n_L)}(\tfrac{x}{y},\mu) \left[\frac{\dd \hat \sigma_{h\bar h i \bar i}^{Q_h}}{dy}-\frac{\dd \sigma_{h\bar h i \bar i}^{Q_h}}{dy}\right] + \sum_{j=h,\bar{h}}  D_j^{(n)}(\tfrac{x}{y},\mu)\frac{\dd \hat \sigma^{}_j}{\dd y}\right\}=0.
+\end{align}
+Let us focus on (\ref{Dgpart}) in order to understand what the factor attached to $D_g$ represents. If we expand the differential cross-sections,
+\begin{align*}
+	&\frac{\dd \hat \sigma^{(n)}_g}{\dd y}=\alpha_s^{(n)}\left[\frac{\dd \hat \sigma^{(n)}_g}{\dd y}\right]_1+(\alpha_s^{(n)})^2\left[\frac{\dd \hat \sigma^{(n)}_g}{\dd y}\right]_2+\mathcal{O}(\alpha_s^3)\\
+	&\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}=\alpha_s^{(n_L)}\left[\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}\right]_1+(\alpha_s^{(n_L)})^2\left[\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}\right]_2+\mathcal{O}(\alpha_s^3)\
+\end{align*}
+As observed in the NLO matching,
+\begin{align*}
+	\frac{\dd \hat \sigma^{(n)}_g}{\dd y}-\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}&=\alpha_s^{(n)}\left[\frac{\dd \hat \sigma^{(n)}_g}{\dd y}\right]_1-\alpha_s^{(n_L)}\left[\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}\right]_1+\mathcal{O}(\alpha_s^2)\\
+	&=\alpha_s^{(n_L)}\left\{\left[\frac{\dd \hat \sigma^{(n)}_g}{\dd y}\right]_1-\left[\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}\right]_1\right\}+\mathcal{O}(\alpha_s^2)\\
+        &=\alpha_s^{(n_L)}\left[\frac{\dd \hat \sigma^{}_{h\bar{h}g}}{\dd y}\right]_1+\mathcal{O}(\alpha_s^2)=\frac{\dd \hat \sigma^{}_{h\bar{h}g}}{\dd y}+\mathcal{O}(\alpha_s^2)
+ \end{align*}
+ At NNLO, we have to carefully take into account the difference in the coupling constants. Luckily this effect is compensated by the $T_R$ factor that came from the gluon fragmentation function, indeed we are interested only in the following combination,
+ \begin{align*}
+ 	\left(1-\frac{T_F \alpha_s}{3\pi} \log\frac{\mu^2}{m^2} \right)\frac{\dd \hat \sigma^{(n)}_g}{\dd y}-\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}=&\left(1-\frac{T_F \alpha_s}{3\pi} \log\frac{\mu^2}{m^2} \right) \left\{\alpha_s^{(n)}\left[\frac{\dd \hat \sigma^{(n)}_g}{\dd y}\right]_1+\alpha_s^2\left[\frac{\dd \hat \sigma^{(n)}_g}{\dd y}\right]_2\right\}\\
+	&-\alpha_s^{(n_L)}\left[\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}\right]_1+\alpha_s^2\left[\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}\right]_2+\mathcal{O}(\alpha_s^3)\\
+	&=\alpha_s^{(n_L)}\left[\frac{\dd \hat \sigma^{(n_L)}_{h\bar{h}g}}{\dd y}\right]_1+\alpha_s^{2}\left\{\left[\frac{\dd \hat \sigma^{(n)}_g}{\dd y}\right]_2-\left[\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}\right]_2\right\}+\mathcal{O}(\alpha_s^3)
+ \end{align*}
+ where we used the fact that $\alpha_s^{(n)}=\left(1+\frac{T_F \alpha_s}{3\pi} \log\frac{\mu^2}{m^2} \right)\alpha_s^{(n_L)}+\mathcal{O}(\alpha_s^3)$ and we didn't indicated the scheme in the couplings for which the difference does not produce effects at NNLO. Since we isolated the coupling, now we can try to understand diagramatically the meaning of this expression and what remains in the difference. At the second order, we have virtual corrections $\mathcal{A}_{1L}(\gamma^*;gq\bar{q})\mathcal{A}^\dagger_{tree}(\gamma^*;gq\bar{q})$ and real contributions $\mathcal{A}_{1L}(\gamma^*;ggq\bar{q})\mathcal{A}^\dagger_{tree}(\gamma^*;ggq\bar{q})$.
+\begin{figure}[H]
+\begin{center}
+  	\includegraphics[width=0.78\textwidth]{diagr4}
+\end{center}
+\end{figure}
+\noindent Since there are no quark loops in the virtual corrections and in the real contribution we cannot consider quark in addition to $q\bar{q}$ because we need to resolve a gluon, the difference in the two schemes is simply
+ $$
+ 	\left[\frac{\dd \hat \sigma^{(n)}_g}{\dd y}\right]_2-\left[\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}\right]_2=\left[\frac{\dd \hat \sigma^{(n_L)}_{h\bar{h}g}}{\dd y}\right]_2.
+ $$
+We showed that
+$$
+ \frac{\dd \hat \sigma^{(n)}_g}{\dd y}-\frac{\dd \hat \sigma^{(n_L)}_g}{\dd y}=\frac{\dd \hat \sigma^{}_{h\bar{h}g}}{\dd y}+\mathcal{O}(\alpha_s^3).
+ $$
+ The matching condition becomes
+ \begin{align*}
+ 	\int_x^1 \frac{\dd y}{y} &\left(D_h^{(n)}(\tfrac{x}{y},\mu)+D_{\bar{h}}^{(n)}(\tfrac{x}{y},\mu)\right)\frac{\dd \hat \sigma^{}_h}{\dd y} =\\
+	& \int_x^1 \frac{\dd y}{y}\left\{ D_g^{(n_L)}(\tfrac{x}{y},\mu) \left[\frac{\dd  \hat \sigma^{}_{h\bar{h}g}}{\dd y} - \frac{\dd  \sigma^{}_{h\bar{h}g}}{\dd y}\right]+D_i^{(n_L)}(\tfrac{x}{y},\mu) \left[\frac{\dd \hat \sigma_{h\bar h i \bar i}^{Q_h}}{dy}-\frac{\dd \sigma_{h\bar h i \bar i}^{Q_h}}{dy}\right] \right\}.
+ \end{align*}
+ Now $D_h$ are of order $\alpha_s$. If we are interested in NLO matching we can simply consider the leading order of $\frac{\dd \hat \sigma^{}_h}{\dd y}$ recovering the matching condition already found in [hep-ph/0504192]. But if we want to obtain the NNLO, we have to consider the second order for the cross-section which is not proportional to $\delta(1-y)$. Then the isolation of $D_h$ is not trivial and we think we have to move in Mellin space. We define the Mellin transform of $D_h^{(n)}$,
+ \begin{align*}
+ 	D_h^{(n)}(N,\mu)=\mathcal{M}[D_{h}^{(n)}(x,\mu)]=\int_0^1 \dd x \, x^{N-1} D_{h}^{(n)}(x,\mu),
+ \end{align*}
+ and we use the factorisation property of the Mellin convolution
+ \begin{align*}
+ 	\mathcal{M}[f\otimes g]&=\int_0^1 \dd x \, x^{N-1} \int_x^1 \frac{\dd y}{y} f(\tfrac{x}{y}) g(y) =\int_0^1 \dd x \int_x^1 \dd y \left(\frac{x}{y}\right)^{N-1} y^{N-2} f(\tfrac{x}{y}) g(y)=\\
+	&=\int_0^1 \dd y \int_0^y \dd x  \left(\frac{x}{y}\right)^{N-1} y^{N-2} f(\tfrac{x}{y}) g(y) =\int_0^1 \dd y y^{N-1} g(y) \int_0^1 \dd \tilde x\, \tilde x^{N-1} f(\tilde x)=\mathcal{M}[f]\mathcal{M}[g].
+ \end{align*}
+ The matching condition in Mellin space becomes
+ \begin{align*}
+ 	\left(D_h^{(n)}(N,\mu)+D_{\bar{h}}^{(n)}(N,\mu)\right)\mathcal{M}\left[\frac{\dd \hat \sigma^{}_h}{\dd y}\right]=&
+	D_g^{(n_L)}(N,\mu)\mathcal{M}\left[\frac{\dd  \hat \sigma^{}_{h\bar{h}g}}{\dd y} - \frac{\dd  \sigma^{}_{h\bar{h}g}}{\dd y}\right]\\
+	&+\sum_{i\in \mathbb{I}_{n_L}-g}D_i^{(n_L)}(N,\mu)\mathcal{M}\left[\frac{\dd \hat \sigma_{h\bar h i \bar i}^{Q_h}}{dy}-\frac{\dd \sigma_{h\bar h i \bar i}^{Q_h}}{dy}\right].
+ \end{align*}
+Since the differential cross-section for the $h$ production is [JHEP10(2005)034]
+$$
+	\frac{\dd \hat \sigma^{}_h}{\dd y}=\sigma_{h\bar{h}}\left[\delta(1-y)+\frac{\alpha_s^{(n)}}{2\pi}C_F \left(c_{T,q}(y,\tfrac{\mu}{Q})+c_{L,q}(y,\tfrac{\mu}{Q})\right) +\mathcal{O}(\alpha_s^2)\right]
+$$
+with $c_{T,q}$ and $c_{L,q}$ from eq.(2.16) of [Nucl. Phys. B 421 (1994) 473-517], we can perform the Mellin transformation of the sum using the package \MT once all plus prescriptions are written in the general form
+\begin{equation*}
+\left(\frac{\log^k(1-y)}{1-y}\right)_{+} \quad \text{for} \quad k=0,1,2,\ldots\,  .
+\end{equation*}
+This is achieved by extracting the numerator from the last plus prescription
+\begin{equation*}
+\left(\frac{1+y^2}{1-y}\right)_{+}=(1+y^2) \left(\frac{1}{1-y}\right)_{+}+\frac{3}{2}\delta(1-y) \, .
+\end{equation*}
+The result of the Mellin transform is
+\begin{align}
+\mathcal{M}[c_{T,q}+c_{L,q}](N)=&-\log \left(\frac{\mu ^2}{Q^2}\right) \left(-S_1(N-1)-S_1(N+1)+\frac{3}{2}\right)+\frac{3}{2} S_1(N-1) \nonumber \\
+&+2 \left(S_2(N-1)+S_2(N+1)-\frac{\pi ^2}{3}\right)+S_{1,1}(N-1)+S_{1,1}(N+1) \nonumber \\
+&+\frac{3}{2} \left(\frac{1}{N}-\frac{1}{N+1}\right)+\frac{1}{N}+\frac{2 \pi ^2}{3}-\frac{9}{2} \, ,
+\end{align}
+with $S_{\vec{a}}(x)$ harmonics sums (also) defined in [1307.6925].\\
+In conclusion, using the symmetry $D_h^{(n)}(N,\mu)=D_{\bar{h}}^{(n)}(N,\mu)$, we have (up to corrections of order $\alpha_s^3$)
+\begin{align} 
+	D_h^{(n)}(N,\mu)=&\frac{1}{\sigma_{h\bar{h}}}\left(1-\frac{\alpha_s^{}}{2\pi}C_F \mathcal{M}[c_{T,q}+c_{L,q}](N)\right)\left( D_g^{(n_L)}(N,\mu)\mathcal{M}\left[\frac{\dd  \hat \sigma^{}_{h\bar{h}g}}{\dd y} - \frac{\dd  \sigma^{}_{h\bar{h}g}}{\dd y}\right]+\right. \nonumber\\
+	&\left.\sum_{i\in \mathbb{I}_{n_L}-g}D_i^{(n_L)}(N,\mu)\mathcal{M}\left[\frac{\dd \hat \sigma_{h\bar h i \bar i}^{Q_h}}{dy}-\frac{\dd \sigma_{h\bar h i \bar i}^{Q_h}}{dy}\right]\right)
+\end{align}
+where in the first factor the scheme for $\alpha_s$ doesn't matter because it represents an higher correction while the differential cross-sections in the second factor are computed using the coupling for $n_L$ flavours.
+\section{NNLO matching of $D_g$}
+In order to determine the  matching condition for the gluon fragmentation function, we can consider a super-heavy quark production following the same method used at NLO trying to extend it at NNLO accuracy. In the super-heavy quark production we have to study if there are effects in the different schemes. The only difference in the treatment of this factorised contribution at NLO is the coupling constant $\alpha_s$ in the two different schemes.
+\begin{figure}[H]
+\begin{center}
+  	\includegraphics[width=0.5\textwidth]{gA}
+\end{center}
+\end{figure}
+\noindent But in order to achieve the NNLO accuracy, we have to consider the heavy quark $h$ loop corrections which are treated differently in the two schemes. The following picture shows a contribution that appears at this level and it is responsible to the difference between the two cross-sections
+$$
+	\sigma_{t\bar{t}g}^{(n)}-\sigma_{t\bar{t}g}^{(n_L)}=\sigma_{t\bar{t}g}^{VV}=\mathcal{O}(\alpha_s^3)
+$$
+\begin{figure}[H]
+\begin{center}
+  	\includegraphics[width=0.6\textwidth]{gA2}
+\end{center}
+\end{figure}
+\noindent Now we can focus on the on-shell gluon produced via the super-heavy quark emission. The gluon produces a light hadron by fragmentation according to the following graph which is present in both schemes with their couplings and fragmentation functions.
+\begin{figure}[H]
+\begin{center}
+  	\includegraphics[width=0.5\textwidth]{gB}
+\end{center}
+\end{figure}
+\noindent Now we have to identify all the radiative corrections that are differently treated in the two schemes. The light quark productions are described by the same diagrams but the coupling constant is different due to the different number of flavours: NNLO is the first level of accuracy in which the light quark fragmentation functions enters in the gluon matching.
+\begin{figure}[H]
+\begin{center}
+  	\includegraphics[width=0.5\textwidth]{gC}
+\end{center}
+\end{figure}
+\noindent Similarly, we have to consider the process $g\rightarrow h\bar{h}$ followed by the fragmentation of the heavy quark: this contribution is present only in the $n$-scheme and it's not negligible at this order.
+\begin{figure}[H]
+\begin{center}
+  	\includegraphics[width=0.5\textwidth]{gD}
+\end{center}
+\end{figure}
+We obviously have the heavy-quark loop corrections to the gluon self-energy which are differently treated in the two schemes. In the following graphs there are some representatives including the renormalisation counterterms.
+\begin{figure}[H]
+\begin{center}
+         \begin{minipage}{0.47\textwidth}
+  	\includegraphics[width=\textwidth]{gE}
+	\end{minipage}
+	\begin{minipage}{0.47\textwidth}
+  	\includegraphics[width=\textwidth]{gF}
+	\end{minipage}
+\end{center}
+\end{figure}
+Defining the contribution from the heavy-quark loops,
+\begin{align*}
+	\Pi^{(n/n_L)}=\alpha_s^{(n/n_L)}\Pi_1^{(n/n_L)}+\left(\alpha_s^{(n/n_L)}\right)^2\Pi_2^{(n/n_L)},\\
+	C_r^{(n/n_L)}=\alpha_s^{(n/n_L)}C_{r1}^{(n/n_L)}+\left(\alpha_s^{(n/n_L)}\right)^2 C_{r2}^{(n/n_L)},
+\end{align*}
+from the definition of the decoupling scheme we observe that
+$$
+	\Pi^{(n_L)}+C_r^{(n_L)}=0
+$$
+which was already used for NLO matching and (we think) it remains true for any order due to the subtraction of the loop at zero momentum, exactly in the on-shell configuration we're studying. For the $n$-scheme, we can follow the results in [Buza, Matiounine, Smith, Migneron, van Neerven] since the needed ingredients are already used for NNLO PDF matching. From eq. (3.51-3.52) of the paper\footnote{Note the different conventions for the spacetime dimension, here we use $D=4-2\epsilon$.}, the $\overline{MS}$-subtracted gluon self-energy at zero momentum is
+\begin{align}
+   \Pi^{(n)}+C_r^{(n)}=S_\epsilon \left(\frac{m_h^2}{\mu}\right)^{-\epsilon}\left\{ \frac{1}{\epsilon} \frac{T_f \alpha_s^{(n)}}{3 \pi}+S_\epsilon \left(\frac{m_h^2}{\mu}\right)^{-\epsilon} \frac{\left(\alpha_s^{(n)}\right)^2}{16 \pi^2}\left[\frac{2}{\epsilon}+15\right]\right\},
+\end{align}
+with the standard $\overline{MS}$ prefactor $S_\epsilon=\exp\{-\epsilon(\gamma_E-\ln4\pi)\}$. The first term agrees with eq.(18) of [0504192].\\
+The last contribution comes from the collinear subtraction.
+\begin{figure}[H]
+\begin{center}
+  	\includegraphics[width=0.5\textwidth]{gG}
+\end{center}
+\end{figure}
+\noindent For the derivation of collinear subtraction terms, we want to follow the same procedure done for NNLO PDFs. Then we achieve the subtraction of C-divergences by performing mass factorisation. As already observed at NLO,
+\begin{equation}
+	\mathcal{P}^{(n)}-\mathcal{P}^{(n_L)}:=\Pi^{(n)}+C_r^{(n)}+C^{(n)}-\left(\Pi^{(n_L)}+C_r^{(n_L)}+C^{(n_L)}\right)=\mathcal{O}(\alpha_s^2)	\label{eq:diffP}
+\end{equation}
+which is the manifestation of the vanishing behavior of quark one-loop bubble integral in dimensional regularisation.\\
+We have to compute explicitly the first non-trivial order of this difference, then we need the $\alpha_s^2$ correction to $C^{(n)}$, which will involve the AP splitting functions $P_0\otimes P_0$ and $P_1$.\\
+The difference between the two schemes is
+\begin{align}
+	&\int_x^1 \frac{\dd y}{y} \left\{ D_g^{(n)} \frac{\dd \sigma_{t\bar{t}g}^{(n)}}{\dd y}\left(1+\mathcal{P}^{(n)}\right)- D_g^{(n_L)} \frac{\dd \sigma_{t\bar{t}g}^{(n_L)}}{\dd y} \left(1+\mathcal{P}^{(n_L)}\right) \right\}+ \label{eq:Dg_ingluon}\\
+	&+ \int_x^1 \frac{\dd y}{y} \sum_{i\in \mathbb{I}_{n_L}-\{g\}}\left\{ \left( D_i^{(n)}(\tfrac{x}{y},\mu)-D_i^{(n_L)}(\tfrac{x}{y},\mu) \right) \frac{\dd \hat \sigma_{t \bar{t} i\bar i g}}{\dd y} \right\}+  \label{eq:Dlight_ingluon} \\
+	&+ \int_x^1 \frac{\dd y}{y} D_h^{(n)}(\tfrac{x}{y},\mu)  \frac{\dd \hat \sigma_{t \bar{t} h\bar h g}}{\dd y} =0.
+\end{align}
+In order to obtain the matching condition for $D_g^{(n)}$ at NNLO, we have to consider all the terms in the last equation up to $\alpha_s^3$. The contribution (\ref{eq:Dlight_ingluon}) is an higher order term and can be neglected, indeed the difference between the light quark fragmentation functions is of order $\alpha_s^2$ (\ref{Di_NNLO}) and the cross-section starts at $\mathcal{O}(\alpha_s^2)$. While we have to consider the contribution from the heavy quark fragmentation function extracting the leading order of the differential cross-section for on-shell gluon
+$$
+	 \frac{\dd \hat \sigma_{t \bar{t} h\bar h g}}{\dd y} = \sigma^{(n)}(\gamma^*\rightarrow t\bar t g) \hat \sigma(g\rightarrow h\bar{h})\delta(1-y)=\left(\alpha_s^{(n)}\right)^2\sigma_0 \bar \sigma(g\rightarrow h\bar{h})\delta(1-y).
+$$
+where we extracted the coupling constants. Then $\sigma_0$ is the Born for the production of the super-heavy quark pair and the gluon without the couplings, i.e. it's the LO contribution shared by the two schemes.\\
+Let us move to the Mellin space and expand the perturbative contributions as follow,\footnote{As already observed, the cross-sections are the same in the two schemes at NLO, only the term proportional to $\alpha_s^3$ is different. The same behavior is observed for the self-energy corrections (\ref{eq:diffP}).}
+\begin{align*}
+	&\mathcal{M}\left[ \frac{\dd \sigma_{t\bar{t}g}^{(n)}}{\dd y} \right]=\alpha_s^{(n)}\sigma_0+\left(\alpha_s^{(n)}\right)^2 \mathcal{M}\left[ \frac{\dd \sigma_{t\bar{t}g}^{}}{\dd y}  \right]_1+\left(\alpha_s^{(n)}\right)^3 \mathcal{M}\left[ \frac{\dd \sigma_{t\bar{t}g}^{(n)}}{\dd y}  \right]_2\\
+	&\mathcal{M}\left[ \frac{\dd \sigma_{t\bar{t}g}^{(n_L)}}{\dd y} \right]=\alpha_s^{(n_L)}\sigma_0+\left(\alpha_s^{(n_L)}\right)^2 \mathcal{M}\left[ \frac{\dd \sigma_{t\bar{t}g}^{}}{\dd y}  \right]_1+\left(\alpha_s^{(n_L)}\right)^3 \mathcal{M}\left[ \frac{\dd \sigma_{t\bar{t}g}^{(n_L)}}{\dd y}  \right]_2\\
+	&\mathcal{M}\left[\mathcal{P}^{(n)}\right]=\alpha_s^{(n)}\mathcal{M}\left[\mathcal{P}^{}\right]_1+\left(\alpha_s^{(n)}\right)^2\mathcal{M}\left[\mathcal{P}^{(n)}\right]_2\\
+	&\mathcal{M}\left[\mathcal{P}^{(n_L)}\right]=\alpha_s^{(n_L)}\mathcal{M}\left[\mathcal{P}^{}\right]_1+\left(\alpha_s^{(n_L)}\right)^2\mathcal{M}\left[\mathcal{P}^{(n_L)}\right]_2
+\end{align*}
+\begin{align*}
+ &\alpha_s^{(n)}=\alpha_s^{(n_L)}+\left(\alpha_s^{(n_L)}\right)^2\frac{T_F}{3\pi}\log\frac{\mu^2}{m_h^2}+\\
+	&\hspace{1cm}+\left(\alpha_s^{(n_L)}\right)^3\frac{1}{\pi^2}\left[\frac{T_F^2}{9}\log^2\frac{\mu^2}{m_h^2}+\frac{5C_A T_F-3 C_F T_F}{12}\log\frac{\mu^2}{m_h^2}+\frac{13}{48}T_F C_F -\frac{2}{9} T_F C_A\right]
+\end{align*}
+neglecting higher orders.\\
+We also need the NLO matching condition for the heavy quark fragmentation function,
+\begin{align*}
+\mathcal{M}\left[D_h^{n}\right]=&\alpha_s^{(n)}\, H(N) D_g(N) +\mathcal{O}(\alpha_s^2) , \\
+&\text{where }H(N)=\frac{C_F}{2\pi} \left[\frac{2+N+N^2}{N(N^2-1)}\left(\log\frac{\mu^2}{m_h^2}-1\right)+\frac{4}{(N-1)^2}-\frac{4}{N^2}+\frac{2}{(N+1)^2}\right].
+\end{align*}
+Performing the substitutions in \texttt{Mathematica} and isolating the gluon fragmentation function, we obtain the following condition,
+\begin{align*}
+	D_g^{(n)}=&D_g^{(n_L)}\left\{1-\alpha_s^{(n_L)}\frac{T_F}{3\pi}\log\frac{\mu^2}{m_h^2}-\alpha_s^2\left[T_F\frac{4 C_A(15 \log\frac{\mu^2}{m_h^2}-8)-36 C_F \log\frac{\mu^2}{m_h^2} + 39 C_F}{144\pi^2} \right.\right.\\
+	&\left.\left.+ H(N)  \bar \sigma(g\rightarrow h\bar{h}) + \mathcal{M}\left(\left[\mathcal{P}^{(n)}\right]_2-\left[\mathcal{P}^{(n_L)}\right]_2\right) +\frac{1}{\sigma_0} \mathcal{M}\left( \left[ \frac{\dd \sigma_{t\bar{t}g}^{(n)}}{\dd y}  \right]_2 - \left[ \frac{\dd \sigma_{t\bar{t}g}^{(n_L)}}{\dd y}  \right]_2 \right) \right. \right.\\
+	&\left. \left.+\frac{T_F}{3\pi}\log\frac{\mu^2}{m_h^2} \left(\mathcal{M}\left[\mathcal{P}^{}\right]_1+\frac{1}{\sigma_0}\mathcal{M}\left[ \frac{\dd \sigma_{t\bar{t}g}^{}}{\dd y}  \right]_1\right) \right]\right\}+\mathcal{O}(\alpha_s^3). \numthis
+\end{align*}
+The first NNLO contribution comes from the NNLO correction to the strong coupling $\alpha_s$: we underline the presence of a non-log term proportional to $\frac{13}{48}T_F C_F -\frac{2}{9} T_F C_A$. This was already observed in the PDFs matching: the discontinuity that appears in the coupling constant at NNLO is reflected on the behavior of the non-perturbative function around the threshold $\mu=m_h$.\\
+The second contribution proportional to $H(N)$ comes from the NLO contribution of the heavy-quark fragmentation function due to the possible splitting of the gluon in the heavy quark pair.\\
+The third contribution represents the difference between the gluon self-energy in the two schemes.\\
+The forth contribution comes to the different treatment of the super-heavy quark production in the two schemes, for example the double virtual contribution due to the (nominally) heavy quark loop.\\
+The strangest one is the last term: this is due to the product of some NLO corrections and it contains the light-quark contribution to the gluon self-energy and the NLO cross-section to the super-heavy quark production. These terms are absent in the NLO matching conditions because in both the schemes we have the same contribution, while it seems we need explicitly them for the NNLO matching procedure due to the running of the strong coupling. 
+\end{document}

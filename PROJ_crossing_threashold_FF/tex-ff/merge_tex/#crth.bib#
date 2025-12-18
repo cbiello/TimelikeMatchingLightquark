@@ -1,0 +1,838 @@
+@article{MELE1991626,
+title = {The fragmentation function for heavy quarks in QCD},
+journal = {Nuclear Physics B},
+volume = {361},
+number = {3},
+pages = {626-644},
+year = {1991},
+issn = {0550-3213},
+doi = {https://doi.org/10.1016/0550-3213(91)90597-Q},
+url = {https://www.sciencedirect.com/science/article/pii/055032139190597Q},
+author = {B. Mele and P. Nason},
+abstract = {We present the results of a next-to-leading order QCD calculation of the fragmentation function for heavy quarks. Our formalism can be used to obtain the next-to-leading order inclusive heavy quark production cross section in any hard collisions, in the limit when the transverse momentum of the heavy quark is much larger than its mass. We apply our results to the inclusive production of heavy quarks in e+e− collisions, and present detailed formulas for the moments of the heavy quark fragmentation function in e+e− production processes.}
+}
+
+@article{MELE2017841,
+title = {Corrigendum to “The fragmentation function for heavy quarks in QCD” [Nucl. Phys. B 361 (1991) 626–644]},
+journal = {Nuclear Physics B},
+volume = {921},
+pages = {841-842},
+year = {2017},
+issn = {0550-3213},
+doi = {https://doi.org/10.1016/j.nuclphysb.2017.05.005},
+url = {https://www.sciencedirect.com/science/article/pii/S0550321317301694},
+author = {B. Mele and P. Nason}
+}
+
+@article{2001,
+   title={Soft-gluon resummation for the fragmentation of light and heavy quarks at large x},
+   volume={617},
+   ISSN={0550-3213},
+   url={http://dx.doi.org/10.1016/S0550-3213(01)00469-2},
+   DOI={10.1016/s0550-3213(01)00469-2},
+   number={1–3},
+   journal={Nuclear Physics B},
+   publisher={Elsevier BV},
+   author={Cacciari, Matteo and Catani, Stefano},
+   year={2001},
+   month=Dec,
+   pages={253–290} 
+}
+
+@article{1998,
+   title={On the fragmentation function for heavy quarks in e+e− collisions},
+   volume={418},
+   ISSN={0370-2693},
+   url={http://dx.doi.org/10.1016/S0370-2693(97)01414-7},
+   DOI={10.1016/s0370-2693(97)01414-7},
+   number={1–2},
+   journal={Physics Letters B},
+   publisher={Elsevier BV},
+   author={Nason, Paolo and Oleari, Carlo},
+   year={1998},
+   month=Jan,
+   pages={199–208}
+}
+
+@article{2020,
+   title={A fragmentation-based study of heavy quark production},
+   volume={2020},
+   ISSN={1029-8479},
+   url={http://dx.doi.org/10.1007/JHEP01(2020)196},
+   DOI={10.1007/jhep01(2020)196},
+   number={1},
+   journal={Journal of High Energy Physics},
+   publisher={Springer Science and Business Media LLC},
+   author={Ridolfi, Giovanni and Ubiali, Maria and Zaro, Marco},
+   year={2020},
+   month=Jan
+   }
+
+@article{2015,
+   title={Reference results for time-like evolution up to $\mathcal{O}\left({\alpha}_s^3\right)$},
+   volume={2015},
+   ISSN={1029-8479},
+   url={http://dx.doi.org/10.1007/JHEP03(2015)046},
+   DOI={10.1007/jhep03(2015)046},
+   number={3},
+   journal={Journal of High Energy Physics},
+   publisher={Springer Science and Business Media LLC},
+   author={Bertone, Valerio and Carrazza, Stefano and Nocera, Emanuele R.},
+   year={2015},
+   month=Mar
+   }
+   
+@article{2006,
+   title={timelike Wilson coefficients for parton–fragmentation functions in Mellin space},
+   volume={749},
+   ISSN={0550-3213},
+   url={http://dx.doi.org/10.1016/j.nuclphysb.2006.04.032},
+   DOI={10.1016/j.nuclphysb.2006.04.032},
+   number={1–3},
+   journal={Nuclear Physics B},
+   publisher={Elsevier BV},
+   author={Blümlein, Johannes and Ravindran, Vajravelu},
+   year={2006},
+   month=Aug,
+   pages={1–24}
+   }
+
+@book{Peskin:1995ev,
+    author = "Peskin, Michael E. and Schroeder, Daniel V.",
+    title = "{An Introduction to quantum field theory}",
+    isbn = "978-0-201-50397-5",
+    publisher = "Addison-Wesley",
+    address = "Reading, USA",
+    year = "1995"
+}
+   
+@article{CORCELLA2005363,
+title = {Fragmentation in H→bb¯ processes},
+journal = {Nuclear Physics B},
+volume = {705},
+number = {1},
+pages = {363-383},
+year = {2005},
+issn = {0550-3213},
+doi = {https://doi.org/10.1016/j.nuclphysb.2004.11.011},
+url = {https://www.sciencedirect.com/science/article/pii/S0550321304008909},
+author = {G. Corcella},
+abstract = {I study bottom quark fragmentation in the Standard Model Higgs decay H→bb¯, within the framework of perturbative fragmentation functions. I resum large collinear logarithms ln(mH2/mb2) in the next-to-leading logarithmic (NLL) approximation, using the DGLAP evolution equations. Soft contributions to the MS¯ coefficient function and to the initial condition of the perturbative fragmentation function are resummed to NLL accuracy as well. The implementation of collinear and soft resummation has a relevant impact on the b energy spectrum, which exhibits a milder dependence on factorization and renormalization scales and on the Higgs mass. I present some predictions on the energy distribution of b-flavoured hadrons in Higgs decay, making use of data from LEP and SLD experiments to fit a few hadronization models. I also compare the phenomenological results yielded by a few processes recently provided with NLL collinear and soft resummations.}
+}
+
+@article{DREES1990455,
+title = {Note on QCD corrections to hadronic Higgs decay},
+journal = {Physics Letters B},
+volume = {240},
+number = {3},
+pages = {455-464},
+year = {1990},
+issn = {0370-2693},
+doi = {https://doi.org/10.1016/0370-2693(90)91130-4},
+%url = {https://www.sciencedirect.com/science/article/pii/0370269390911304},
+author = {Manuel Drees and Ken-ichi Hikasa},
+abstract = {The O(αs) QCD correction to the hadronic decay of a scalar Higgs boson, for which contradicting results have been reported, is calculated. Our result is in agreement with that of Braaten and Leveille but disagrees with that of Janot. The possible origin of the discrepancy is discussed. The total hadronic decay rate and the differential rate to qq¯g of a pseudoscalar Higgs boson are also presented.}
+}
+
+@article{Altarelli:1977zs,
+    author = "Altarelli, Guido and Parisi, G.",
+    title = "{Asymptotic Freedom in Parton Language}",
+    reportNumber = "LPTENS-77-6",
+    doi = "10.1016/0550-3213(77)90384-4",
+    journal = "Nucl. Phys. B",
+    volume = "126",
+    pages = "298--318",
+    year = "1977"
+}
+
+@article{Catani:1989ne,
+    author = "Catani, S. and Trentadue, L.",
+    title = "{Resummation of the QCD Perturbative Series for Hard Processes}",
+    reportNumber = "DFF-93/3/89",
+    doi = "10.1016/0550-3213(89)90273-3",
+    journal = "Nucl. Phys. B",
+    volume = "327",
+    pages = "323--352",
+    year = "1989"
+}
+
+@article{Cacciari,
+    author = "Bracinık, J. and Cacciari, M. and Corradi, M. and Grindhammer, G.",
+    title = "{Heavy quark fragmentation}",
+    %reportNumber = "DFF-93/3/89",
+    %doi = "10.1016/0550-3213(89)90273-3",
+    journal = "{HERA and the LHC proceedings}",
+    %volume = "{CERN–2005–014/DESY–PROC–2005–001}",
+    %pages = "323--352",
+    year = "2005",
+    url = {https://www.desy.de/~heralhc/proceedings/wg3frag.pdf}
+}
+
+@article{Aglietti_2007,
+	doi = {10.1016/j.nuclphysb.2007.04.014},
+  
+	url = {https://doi.org/10.1016%2Fj.nuclphysb.2007.04.014},
+  
+	year = 2007,
+	month = {7},
+  
+	publisher = {Elsevier {BV}
+},
+  
+	volume = {775},
+  
+	number = {1-2},
+  
+	pages = {162--201},
+  
+	author = {Ugo Aglietti and Gennaro Corcella and Giancarlo Ferrera},
+  
+	title = {Modelling non-perturbative corrections to bottom-quark fragmentation},
+  
+	journal = {Nuclear Physics B}
+}
+
+@article{Buehler_2013,
+	doi = {10.1007/jhep10(2013)096},
+  
+	url = {https://doi.org/10.1007%2Fjhep10%282013%29096},
+  
+	year = 2013,
+	month = {10},
+  
+	publisher = {Springer Science and Business Media {LLC}
+},
+  
+	volume = {2013},
+  
+	number = {10},
+  
+	author = {Stephan Buehler and Achilleas Lazopoulos},
+  
+	title = {Scale dependence and collinear subtraction terms for Higgs production in gluon fusion at N3LO},
+  
+	journal = {Journal of High Energy Physics}
+}
+
+@article{Catani_2003,
+	doi = {10.1088/1126-6708/2003/07/028},
+  
+	url = {https://doi.org/10.1088%2F1126-6708%2F2003%2F07%2F028},
+  
+	year = 2003,
+	month = {7},
+  
+	publisher = {Springer Science and Business Media {LLC}
+},
+  
+	volume = {2003},
+  
+	number = {07},
+  
+	pages = {028--028},
+  
+	author = {Stefano Catani and Daniel de Florian and Massimiliano Grazzini and Paolo Nason},
+  
+	title = {Soft-gluon resummation for Higgs boson production at hadron colliders},
+  
+	journal = {Journal of High Energy Physics}
+}
+
+@article{MOCH2009239,
+title = {Higher-order threshold resummation for semi-inclusive e+e− annihilation},
+journal = {Physics Letters B},
+volume = {680},
+number = {3},
+pages = {239-246},
+year = {2009},
+issn = {0370-2693},
+doi = {https://doi.org/10.1016/j.physletb.2009.09.001},
+url = {https://www.sciencedirect.com/science/article/pii/S0370269309010478},
+author = {S. Moch and A. Vogt},
+abstract = {The complete soft-enhanced and virtual-gluon contributions are derived for the quark coefficient functions in semi-inclusive e+e− annihilation to the third order in massless perturbative QCD. These terms enable us to extend the soft-gluon resummation for the fragmentation functions by two orders to the next-to-next-to-next-to-leading logarithmic (N3LL) accuracy. The resummation exponent is found to be the same as for the structure functions in inclusive deep-inelastic scattering. This finding, together with known results on the higher-order quark form factor, facilitates the determination of all soft and virtual contributions of the fourth-order difference of the coefficient functions for these two processes. Unlike the previous (N2LL) order in the exponentiation, the numerical effect of the N3LL contributions turns out to be negligible at LEP energies.}
+}
+
+@article{PhysRevD.70.034027,
+  title = {Perturbative heavy quark fragmentation function through $\mathcal{O}({\ensuremath{\alpha}}_{s}^{2})$},
+  author = {Melnikov, Kirill and Mitov, Alexander},
+  journal = {Phys. Rev. D},
+  volume = {70},
+  issue = {3},
+  pages = {034027},
+  numpages = {12},
+  year = {2004},
+  month = {8},
+  publisher = {American Physical Society},
+  doi = {10.1103/PhysRevD.70.034027},
+  url = {https://link.aps.org/doi/10.1103/PhysRevD.70.034027}
+}
+
+@article{Mitov_2006,
+	doi = {10.1016/j.nuclphysb.2006.05.018},
+  
+	url = {https://doi.org/10.1016%2Fj.nuclphysb.2006.05.018},
+  
+	year = 2006,
+	month = {09},
+  
+	publisher = {Elsevier {BV}
+},
+  
+	volume = {751},
+  
+	number = {1-2},
+  
+	pages = {18--52},
+  
+	author = {A. Mitov and S. Moch},
+  
+	title = {{QCD} corrections to semi-inclusive hadron production in electron{\textendash}positron annihilation at two loops},
+  
+	journal = {Nuclear Physics B}
+}
+
+@article{Bluemlein_2006,
+	doi = {10.1016/j.nuclphysb.2006.04.032},
+  
+	url = {https://doi.org/10.1016%2Fj.nuclphysb.2006.04.032},
+  
+	year = 2006,
+	month = {08},
+  
+	publisher = {Elsevier {BV}
+},
+  
+	volume = {749},
+  
+	number = {1-3},
+  
+	pages = {1--24},
+  
+	author = {Johannes Blümlein and Vajravelu Ravindran},
+  
+	title = {timelike Wilson coefficients for parton{\textendash}fragmentation functions in Mellin space},
+  
+	journal = {Nuclear Physics B}
+}
+
+@article{PhysRevD.92.114017,
+  title = {Fragmentation functions at next-to-next-to-leading order accuracy},
+  author = {Anderle, Daniele P. and Stratmann, Marco and Ringer, Felix},
+  journal = {Phys. Rev. D},
+  volume = {92},
+  issue = {11},
+  pages = {114017},
+  numpages = {15},
+  year = {2015},
+  month = {12},
+  publisher = {American Physical Society},
+  doi = {10.1103/PhysRevD.92.114017},
+  url = {https://link.aps.org/doi/10.1103/PhysRevD.92.114017}
+}
+
+@article{Shtabovenko_2020,
+	doi = {10.1016/j.cpc.2020.107478},
+	url = {https://doi.org/10.1016%2Fj.cpc.2020.107478},
+	year = 2020,
+	month = {11},
+	publisher = {Elsevier {BV}
+},
+	volume = {256},
+	pages = {107478},
+	author = {Vladyslav Shtabovenko and Rolf Mertig and Frederik Orellana},
+	title = {{FeynCalc} 9.3: New features and improvements},
+	journal = {Computer Physics Communications}
+}
+@article{Rijken_1997,
+	doi = {10.1016/s0550-3213(96)00669-4},
+	url = {https://doi.org/10.1016%2Fs0550-3213%2896%2900669-4},
+	year = 1997,
+	month = {03},
+	publisher = {Elsevier {BV}
+},
+	volume = {487},
+	number = {1-2},
+	pages = {233--282},
+	author = {P.J. Rijken and W.L. van Neerven},
+	title = {Higher order {QCD} corrections to the transverse and longitudinal fragmentation functions in electron-positron annihilation}, 
+	journal = {Nuclear Physics B}
+}
+
+@article{Cacciari_2006,
+	doi = {10.1088/1126-6708/2006/04/006},
+	url = {https://doi.org/10.1088/1126-6708/2006/04/006},
+	year = 2006,
+	month = {05},
+	publisher = {Springer Science and Business Media {LLC}},
+	volume = {2006},
+	number = {04},
+	pages = {006--006},
+	author = {Matteo Cacciari and Paolo Nason and Carlo Oleari},
+	title = {A study of heavy flavoured meson fragmentation functions in $e^+e^-$ annihilation},
+	journal = {Journal of High Energy Physics},
+	abstract = {We compare QCD theoretical predictions for heavy flavoured mesons fragmentation spectra in e+e− annihilation with data from CLEO, BELLE and LEP. We include several effects in our calculation: next-to-leading order initial conditions, evolution and coefficient functions. Soft-gluon effects are resummed at next-to-leading-log accuracy. A matching condition for the crossing of the bottom threshold in evolution is also implemented at next-to-leading order accuracy. Important initial-state electromagnetic radiation effects in the CLEO and BELLE data are accounted for. We find that, with reasonably simple choices of a non-perturbative correction to the fixed-order initial condition for the evolution, the data from CLEO and BELLE can be fitted with remarkable accuracy. The fitted fragmentation function, when evolved to LEP energies, does not however represent fairly the D* fragmentation spectrum measured by ALEPH. Large non-perturbative corrections to the coefficient functions of the meson spectrum are needed in order to reconcile CLEO/BELLE and ALEPH results. Non-perturbative parameters extracted from the fits to e+e− fragmentation data for D/D* and B mesons are tabulated. They can be employed in the theoretical predictions for the production of charmed and bottomed mesons in hadron-hadron, photon-hadron and photon-photon collisions.}
+}
+
+@article{Bertone_2020,
+	doi = {10.1007/jhep03(2020)135},
+	url = {https://doi.org/10.1007%2Fjhep03%282020%29135},
+	year = 2020,
+	month = {03},
+	publisher = {Springer Science and Business Media {LLC}
+},
+	volume = {2020},
+	number = {3},
+	author = {V. Bertone and M. Cacciari and S. Frixione and G. Stagnitto},
+	title = {The partonic structure of the electron at the next-to-leading logarithmic accuracy in {QED}},
+	journal = {Journal of High Energy Physics}
+}
+
+@article{Bl_mlein_2000,
+	doi = {10.1016/s0010-4655(00)00156-9},  
+	url = {https://doi.org/10.1016%2Fs0010-4655%2800%2900156-9},  
+	year = 2000,
+	month = {12},  
+	publisher = {Elsevier {BV}
+},  
+	volume = {133}, 
+	number = {1},  
+	pages = {76--104},  
+	author = {Johannes Blümlein}, 
+	title = {Analytic continuation of Mellin transforms up to two-loop order},
+	journal = {Computer Physics Communications}
+}
+
+@article{Maltoni:2022bpy,
+    author = "Maltoni, Fabio and Ridolfi, Giovanni and Ubiali, Maria and Zaro, Marco",
+    title = "{Resummation effects in the bottom-quark fragmentation function}",
+    eprint = "2207.10038",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    reportNumber = "TIF-UNIMI-2022-11",
+    month = "7",
+    year = "2022"
+}
+
+
+
+@article{Cacciari_2005,
+	doi = {10.1088/1126-6708/2005/10/034},
+  
+	url = {https://doi.org/10.1088%2F1126-6708%2F2005%2F10%2F034},
+  
+	year = 2005,
+	month = {10},
+  
+	publisher = {Springer Science and Business Media {LLC}
+},
+  
+	volume = {2005},
+  
+	number = {10},
+  
+	pages = {034--034},
+  
+	author = {Matteo Cacciari and Paolo Nason and Carlo Oleari},
+  
+	title = {Crossing heavy-flavour thresholds in fragmentation functions},
+  
+	journal = {Journal of High Energy Physics}
+}
+
+@misc{https://doi.org/10.48550/arxiv.2210.06078,
+  doi = {10.48550/ARXIV.2210.06078},
+  
+  url = {https://arxiv.org/abs/2210.06078},
+  
+  author = {Czakon, Michał and Generet, Terry and Mitov, Alexander and Poncelet, Rene},
+  
+  keywords = {High Energy Physics - Phenomenology (hep-ph), High Energy Physics - Experiment (hep-ex), FOS: Physical sciences, FOS: Physical sciences},
+  
+  title = {NNLO B-fragmentation fits and their application to $t\bar t$ production and decay at the LHC},
+  
+  publisher = {arXiv},
+  
+  year = {2022},
+  
+  copyright = {Creative Commons Attribution 4.0 International}
+}
+
+
+@article{xFitterDevelopersTeam:2017fzy,
+    author = "Bertone, V. and others",
+    collaboration = "xFitter Developers Team",
+    title = "{Impact of the heavy quark matching scales in PDF fits}",
+    eprint = "1707.05343",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    reportNumber = "DESY-17-101",
+    doi = "10.1140/epjc/s10052-017-5407-3",
+    journal = "Eur. Phys. J. C",
+    volume = "77",
+    number = "12",
+    pages = "837",
+    year = "2017"
+}
+
+@article{Bernreuther:2004ih,
+    author = "Bernreuther, W. and Bonciani, R. and Gehrmann, T. and Heinesch, R. and Leineweber, T. and Mastrolia, P. and Remiddi, E.",
+    title = "{Two-loop QCD corrections to the heavy quark form-factors: The Vector contributions}",
+    eprint = "hep-ph/0406046",
+    archivePrefix = "arXiv",
+    reportNumber = "PITHA-04-09, FREIBURG-THEP-04-08, ZU-TH-09-04, NSF-KITP-04-59, UCLA-04-TEP-22",
+    doi = "10.1016/j.nuclphysb.2004.10.059",
+    journal = "Nucl. Phys. B",
+    volume = "706",
+    pages = "245--324",
+    year = "2005"
+}
+
+@article{Collins:1986mp,
+    author = "Collins, John C. and Tung, Wu-Ki",
+    editor = "Loken, S. C.",
+    title = "{Calculating Heavy Quark Distributions}",
+    reportNumber = "FERMILAB-PUB-86-039-T",
+    doi = "10.1016/0550-3213(86)90425-6",
+    journal = "Nucl. Phys. B",
+    volume = "278",
+    pages = "934",
+    year = "1986"
+}
+
+@article{Nason:1993xx,
+    author = "Nason, P. and Webber, B. R.",
+    title = "{Scaling violation in e+ e- fragmentation functions: QCD evolution, hadronization and heavy quark mass effects}",
+    reportNumber = "CERN-TH-7018-93",
+    doi = "10.1016/0550-3213(94)90513-4",
+    journal = "Nucl. Phys. B",
+    volume = "421",
+    pages = "473--517",
+    year = "1994",
+    note = "[Erratum: Nucl.Phys.B 480, 755 (1996)]"
+}
+
+@article{Mertig:1990an,
+    author = "Mertig, R. and Bohm, M. and Denner, Ansgar",
+    title = "{FEYN CALC: Computer algebraic calculation of Feynman amplitudes}",
+    reportNumber = "PRINT-90-0639 (WURZBURG)",
+    doi = "10.1016/0010-4655(91)90130-D",
+    journal = "Comput. Phys. Commun.",
+    volume = "64",
+    pages = "345--359",
+    year = "1991"
+}
+
+@article{Hoschele:2013pvt,
+    author = {H\"oschele, Maik and Hoff, Jens and Pak, Alexey and Steinhauser, Matthias and Ueda, Takahiro},
+    title = "{MT: A Mathematica package to compute convolutions}",
+    eprint = "1307.6925",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    reportNumber = "SFB-CPP-13-50, TTP13-27, LPN13-052",
+    doi = "10.1016/j.cpc.2013.10.007",
+    journal = "Comput. Phys. Commun.",
+    volume = "185",
+    pages = "528--539",
+    year = "2014"
+}
+
+
+
+@article{Anastasiou_2004,
+	doi = {10.1103/physrevd.69.076010},
+  
+	url = {https://doi.org/10.1103%2Fphysrevd.69.076010},
+  
+	year = 2004,
+	month = {apr},
+  
+	publisher = {American Physical Society ({APS})},
+  
+	volume = {69},
+  
+	number = {7},
+  
+	author = {Charalampos Anastasiou and Kirill Melnikov and Frank Petriello},
+  
+	title = {A new method for real radiation at next-to-next-to-leading order},
+  
+	journal = {Physical Review D}
+}
+
+@article{Gehrmann_De_Ridder_2004,
+	doi = {10.1016/j.nuclphysb.2004.01.023},
+  
+	url = {https://doi.org/10.1016%2Fj.nuclphysb.2004.01.023},
+  
+	year = 2004,
+	month = {mar},
+  
+	publisher = {Elsevier {BV}
+},
+  
+	volume = {682},
+  
+	number = {1-2},
+  
+	pages = {265--288},
+  
+	author = {A. Gehrmann-De Ridder and T. Gehrmann and G. Heinrich},
+  
+	title = {Four-particle phase space integrals in massless {QCD}},
+  
+	journal = {Nuclear Physics B}
+}
+
+@article{Asatrian_2012,
+	doi = {10.1103/physrevd.86.114023},
+  
+	url = {https://doi.org/10.1103%2Fphysrevd.86.114023},
+  
+	year = 2012,
+	month = {dec},
+  
+	publisher = {American Physical Society ({APS})},
+  
+	volume = {86},
+  
+	number = {11},
+  
+	author = {H. M. Asatrian and A. Hovhannisyan and A. Yeghiazaryan},
+  
+	title = {Phase space analysis for three and four massive particles in final states},
+  
+	journal = {Physical Review D}
+}
+
+@article{Gehrmann:2022pzd,
+    author = "Gehrmann, Thomas and Stagnitto, Giovanni",
+    title = "{Antenna subtraction at NNLO with identified hadrons}",
+    eprint = "2208.02650",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    reportNumber = "ZU-TH 39/22",
+    doi = "10.1007/JHEP10(2022)136",
+    journal = "JHEP",
+    volume = "10",
+    pages = "136",
+    year = "2022"
+}
+
+@article{Gehrmann:2005pd,
+    author = "Gehrmann, T. and Huber, T. and Maitre, D.",
+    title = "{Two-loop quark and gluon form-factors in dimensional regularisation}",
+    eprint = "hep-ph/0507061",
+    archivePrefix = "arXiv",
+    doi = "10.1016/j.physletb.2005.07.019",
+    journal = "Phys. Lett. B",
+    volume = "622",
+    pages = "295--302",
+    year = "2005"
+}
+
+@article{Abelof:2012rv,
+    author = "Abelof, Gabriel and Gehrmann-De Ridder, Aude",
+    title = "{Double real radiation corrections to $t\bar{t}$ production at the LHC: the $gg\rightarrow t\bar{t}q\bar{q}$ channel}",
+    eprint = "1207.6546",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    doi = "10.1007/JHEP11(2012)074",
+    journal = "JHEP",
+    volume = "11",
+    pages = "074",
+    year = "2012"
+}
+
+@article{Bernreuther:2013uma,
+    author = "Bernreuther, Werner and Bogner, Christian and Dekkers, Oliver",
+    title = "{The real radiation antenna functions for $S\rightarrow Q\bar{Q}gg$ at NNLO QCD}",
+    eprint = "1309.6887",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    reportNumber = "TTK-13-21",
+    doi = "10.1007/JHEP10(2013)161",
+    journal = "JHEP",
+    volume = "10",
+    pages = "161",
+    year = "2013"
+}
+
+@article{Bernreuther:2011jt,
+    author = "Bernreuther, Werner and Bogner, Christian and Dekkers, Oliver",
+    title = "{The real radiation antenna function for $S \to Q {\bar Q} q {\bar q}$ at NNLO QCD}",
+    eprint = "1105.0530",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    reportNumber = "TTK-11-13",
+    doi = "10.1007/JHEP06(2011)032",
+    journal = "JHEP",
+    volume = "06",
+    pages = "032",
+    year = "2011"
+}
+
+@article{Dekkers:2014hna,
+    author = "Dekkers, Oliver and Bernreuther, Werner",
+    title = "{The real-virtual antenna functions for $S \to Q\bar{Q} X$ at NNLO QCD}",
+    eprint = "1409.3124",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    reportNumber = "MITP-14-066, TTK-14-14",
+    doi = "10.1016/j.physletb.2014.09.060",
+    journal = "Phys. Lett. B",
+    volume = "738",
+    pages = "325--333",
+    year = "2014"
+}
+
+@article{Chen:2016zbz,
+    author = "Chen, Long and Dekkers, Oliver and Heisler, Dennis and Bernreuther, Werner and Si, Zong-Guo",
+    title = "{Top-quark pair production at next-to-next-to-leading order QCD in electron positron collisions}",
+    eprint = "1610.07897",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    reportNumber = "TTK-16-41, MITP-16-111",
+    doi = "10.1007/JHEP12(2016)098",
+    journal = "JHEP",
+    volume = "12",
+    pages = "098",
+    year = "2016"
+}
+
+@article{Buza:1995ie,
+    author = "Buza, M. and Matiounine, Y. and Smith, J. and Migneron, R. and van Neerven, W. L.",
+    title = "{Heavy quark coefficient functions at asymptotic values Q**2 \ensuremath{>}\ensuremath{>} m**2}",
+    eprint = "hep-ph/9601302",
+    archivePrefix = "arXiv",
+    reportNumber = "NIKHEF-95-070, ITP-SB-95-59, INLO-PUB-22-95",
+    doi = "10.1016/0550-3213(96)00228-3",
+    journal = "Nucl. Phys. B",
+    volume = "472",
+    pages = "611--658",
+    year = "1996"
+}
+
+@article{Buza:1996wv,
+    author = "Buza, M. and Matiounine, Y. and Smith, J. and van Neerven, W. L.",
+    title = "{Charm electroproduction viewed in the variable flavor number scheme versus fixed order perturbation theory}",
+    eprint = "hep-ph/9612398",
+    archivePrefix = "arXiv",
+    reportNumber = "NIKHEF-96-027, ITP-SB-96-66, DESY-96-258, INLO-PUB-22-96",
+    doi = "10.1007/BF01245820",
+    journal = "Eur. Phys. J. C",
+    volume = "1",
+    pages = "301--320",
+    year = "1998"
+}
+
+@article{Mitov:2006ic,
+    author = "Mitov, A. and Moch, S. and Vogt, A.",
+    title = "{Next-to-Next-to-Leading Order Evolution of Non-Singlet Fragmentation Functions}",
+    eprint = "hep-ph/0604053",
+    archivePrefix = "arXiv",
+    reportNumber = "DESY-06-036, DCPT-06-40, IPPP-06-20",
+    doi = "10.1016/j.physletb.2006.05.005",
+    journal = "Phys. Lett. B",
+    volume = "638",
+    pages = "61--67",
+    year = "2006"
+}
+
+@article{Melnikov:2004bm,
+    author = "Melnikov, Kirill and Mitov, Alexander",
+    title = "{Perturbative heavy quark fragmentation function through $\mathcal{O}(\alpha^2_s)$}",
+    eprint = "hep-ph/0404143",
+    archivePrefix = "arXiv",
+    reportNumber = "UH-511-1048-04",
+    doi = "10.1103/PhysRevD.70.034027",
+    journal = "Phys. Rev. D",
+    volume = "70",
+    pages = "034027",
+    year = "2004"
+}
+
+@article{Mitov:2004du,
+    author = "Mitov, Alexander",
+    title = "{Perturbative heavy quark fragmentation function through $\mathcal{O}(\alpha^2_s)$: Gluon initiated contribution}",
+    eprint = "hep-ph/0410205",
+    archivePrefix = "arXiv",
+    reportNumber = "UH-511-1059-2004",
+    doi = "10.1103/PhysRevD.71.054021",
+    journal = "Phys. Rev. D",
+    volume = "71",
+    pages = "054021",
+    year = "2005"
+}
+
+@article{Nason:1997nu,
+    author = "Nason, Paolo and Oleari, Carlo",
+    title = "{On the fragmentation function for heavy quarks in e+ e- collisions}",
+    eprint = "hep-ph/9709358",
+    archivePrefix = "arXiv",
+    reportNumber = "CERN-TH-97-209, IFUM-588-FT",
+    doi = "10.1016/S0370-2693(97)01414-7",
+    journal = "Phys. Lett. B",
+    volume = "418",
+    pages = "199--208",
+    year = "1998"
+}
+
+@article{Nason:1997nw,
+    author = "Nason, Paolo and Oleari, Carlo",
+    title = "{Next-to-leading order corrections to the production of heavy flavor jets in e+ e- collisions}",
+    eprint = "hep-ph/9709360",
+    archivePrefix = "arXiv",
+    reportNumber = "CERN-TH-97-219, IFUM-589-FT",
+    doi = "10.1016/S0550-3213(98)00125-4",
+    journal = "Nucl. Phys. B",
+    volume = "521",
+    pages = "237--273",
+    year = "1998"
+}
+
+@article{Gehrmann-DeRidder:2009lyc,
+    author = "Gehrmann-De Ridder, A. and Ritzmann, M.",
+    title = "{NLO Antenna Subtraction with Massive Fermions}",
+    eprint = "0904.3297",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    doi = "10.1088/1126-6708/2009/07/041",
+    journal = "JHEP",
+    volume = "07",
+    pages = "041",
+    year = "2009"
+}
+
+@article{PhysRevD.24.2724,
+  title = {Effect of massive quarks on the vacuum polarization of chiral currents},
+  author = {Wetzel, Werner and Bernreuther, Werner},
+  journal = {Phys. Rev. D},
+  volume = {24},
+  issue = {10},
+  pages = {2724--2729},
+  numpages = {0},
+  year = {1981},
+  month = {Nov},
+  publisher = {American Physical Society},
+  doi = {10.1103/PhysRevD.24.2724},
+  url = {https://link.aps.org/doi/10.1103/PhysRevD.24.2724}
+}
+
+@article{BALLESTRERO1994265,
+title = {Heavy quarks and leptons at e+e− colliders},
+journal = {Nuclear Physics B},
+volume = {415},
+number = {2},
+pages = {265-292},
+year = {1994},
+issn = {0550-3213},
+doi = {https://doi.org/10.1016/0550-3213(94)90112-0},
+url = {https://www.sciencedirect.com/science/article/pii/0550321394901120},
+author = {Alessandro Ballestrero and Ezio Maina and Stefano Moretti},
+abstract = {The production of massive quarks and leptons in e+e− collisions is studied using exact helicity amplitudes. Total cross sections as a function of ycut, in both the JADE and the kT algorithms, are presented and compared with massless results. Some invariant-mass distributions are examined in relation to Higgs detection. Compact expressions for the helicity amplitudes are given.}
+}
+
+
+
+
+

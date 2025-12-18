@@ -1,0 +1,287 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 12.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[      9170,        277]
+NotebookOptionsPosition[      8377,        255]
+NotebookOutlinePosition[      8769,        271]
+CellTagsIndexPosition[      8726,        268]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"asn", "^", "2"}], "*", "sigma0"}], "+", 
+      RowBox[{
+       RowBox[{"asn", "^", "3"}], "*", "sigma1n"}]}], ")"}], "*", "Dgn"}], 
+   "-", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"asnL", "^", "2"}], "*", "sigma0"}], "+", 
+      RowBox[{
+       RowBox[{"asnL", "^", "3"}], "*", "sigma1nL"}]}], ")"}], "*", 
+    "DgnL"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"%", "/.", 
+   RowBox[{"asn", ":>", 
+    RowBox[{"asnL", "+", 
+     RowBox[{
+      RowBox[{"asnL", "^", "2"}], "*", 
+      RowBox[{
+       RowBox[{"Tf", "/", "3"}], "/", "Pi"}], "*", "L"}], "+", 
+     RowBox[{
+      RowBox[{"asnL", "^", "3"}], "*", "Error"}]}]}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Series", "[", 
+   RowBox[{"%", ",", 
+    RowBox[{"{", 
+     RowBox[{"asnL", ",", "0", ",", "3"}], "}"}]}], "]"}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Solve", "[", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"Normal", "[", "%", "]"}], "==", "0"}], ",", "Dgn"}], "]"}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"solution", "=", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"%", "[", 
+      RowBox[{"[", "1", "]"}], "]"}], "[", 
+     RowBox[{"[", "1", "]"}], "]"}], "/.", " ", 
+    RowBox[{"Rule", "->", 
+     RowBox[{"(", 
+      RowBox[{"#2", "&"}], ")"}]}]}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Series", "[", 
+   RowBox[{
+    RowBox[{"solution", "//", "Expand"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"asnL", ",", "0", ",", "2"}], "}"}]}], "]"}], "//", 
+  "Simplify"}], "\[IndentingNewLine]", 
+ RowBox[{"%", "/.", 
+  RowBox[{"sigma1n", ":>", 
+   RowBox[{"sigma1nL", "-", 
+    RowBox[{"L", " ", 
+     RowBox[{"Tf", " ", "/", 
+      RowBox[{"(", 
+       RowBox[{"3", " ", "Pi"}], ")"}]}], " ", "sigma0"}]}]}]}]}], "Input",
+ CellChangeTimes->{{3.902465143447679*^9, 3.9024652919414263`*^9}, {
+  3.902465413003298*^9, 3.902465472633226*^9}},
+ CellLabel->
+  "In[303]:=",ExpressionUUID->"e671e908-9819-4849-bd5d-272908cdcd71"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"DgnL", "+", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      FractionBox[
+       RowBox[{"DgnL", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "sigma1n"}], "+", "sigma1nL"}], ")"}]}], "sigma0"], 
+      "-", 
+      FractionBox[
+       RowBox[{"2", " ", "DgnL", " ", "L", " ", "Tf"}], 
+       RowBox[{"3", " ", "\[Pi]"}]]}], ")"}], " ", "asnL"}], "+", 
+   FractionBox[
+    RowBox[{"DgnL", " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"3", " ", "\[Pi]", " ", "sigma1n"}], "+", 
+       RowBox[{"2", " ", "L", " ", "sigma0", " ", "Tf"}]}], ")"}], " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"3", " ", "\[Pi]", " ", 
+        RowBox[{"(", 
+         RowBox[{"sigma1n", "-", "sigma1nL"}], ")"}]}], "+", 
+       RowBox[{"2", " ", "L", " ", "sigma0", " ", "Tf"}]}], ")"}], " ", 
+     SuperscriptBox["asnL", "2"]}], 
+    RowBox[{"9", " ", 
+     SuperscriptBox["\[Pi]", "2"], " ", 
+     SuperscriptBox["sigma0", "2"]}]], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "asnL", "]"}], "3"],
+    SeriesData[$CellContext`asnL, 0, {}, 0, 3, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`asnL, 
+   0, {$CellContext`DgnL, $CellContext`DgnL $CellContext`sigma0^(-1) \
+(-$CellContext`sigma1n + $CellContext`sigma1nL) + 
+    Rational[-2, 3] $CellContext`DgnL $CellContext`L Pi^(-1) $CellContext`Tf, 
+    Rational[1, 9] $CellContext`DgnL 
+    Pi^(-2) $CellContext`sigma0^(-2) (3 Pi $CellContext`sigma1n + 
+     2 $CellContext`L $CellContext`sigma0 $CellContext`Tf) (
+     3 Pi ($CellContext`sigma1n - $CellContext`sigma1nL) + 
+     2 $CellContext`L $CellContext`sigma0 $CellContext`Tf)}, 0, 3, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{
+  3.9024651839789553`*^9, {3.902465218122411*^9, 3.902465292476048*^9}, {
+   3.902465453224758*^9, 3.9024654728866587`*^9}},
+ CellLabel->
+  "Out[308]=",ExpressionUUID->"6ffc0db0-3ac4-40ea-81d1-be89beb6ec93"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"DgnL", "-", 
+   FractionBox[
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"DgnL", " ", "L", " ", "Tf"}], ")"}], " ", "asnL"}], 
+    RowBox[{"3", " ", "\[Pi]"}]], "+", 
+   FractionBox[
+    RowBox[{"DgnL", " ", "L", " ", "Tf", " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"2", " ", "L", " ", "sigma0", " ", "Tf"}], "+", 
+       RowBox[{"3", " ", "\[Pi]", " ", 
+        RowBox[{"(", 
+         RowBox[{"sigma1nL", "-", 
+          FractionBox[
+           RowBox[{"L", " ", "sigma0", " ", "Tf"}], 
+           RowBox[{"3", " ", "\[Pi]"}]]}], ")"}]}]}], ")"}], " ", 
+     SuperscriptBox["asnL", "2"]}], 
+    RowBox[{"9", " ", 
+     SuperscriptBox["\[Pi]", "2"], " ", "sigma0"}]], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "asnL", "]"}], "3"],
+    SeriesData[$CellContext`asnL, 0, {}, 0, 3, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`asnL, 
+   0, {$CellContext`DgnL, Rational[-1, 3] $CellContext`DgnL $CellContext`L 
+    Pi^(-1) $CellContext`Tf, Rational[1, 9] $CellContext`DgnL $CellContext`L 
+    Pi^(-2) $CellContext`sigma0^(-1) $CellContext`Tf (
+     2 $CellContext`L $CellContext`sigma0 $CellContext`Tf + 
+     3 Pi ($CellContext`sigma1nL + 
+       Rational[-1, 3] $CellContext`L 
+        Pi^(-1) $CellContext`sigma0 $CellContext`Tf))}, 0, 3, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{
+  3.9024651839789553`*^9, {3.902465218122411*^9, 3.902465292476048*^9}, {
+   3.902465453224758*^9, 3.9024654728886843`*^9}},
+ CellLabel->
+  "Out[309]=",ExpressionUUID->"8dc30ac1-b252-4236-91ee-eb20b1ba6c75"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{
+    RowBox[{"asn", "^", "2"}], "*", "Dgn"}], "-", 
+   RowBox[{
+    RowBox[{"asnL", "^", "2"}], "*", "DgnL"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"%", "/.", 
+   RowBox[{"asn", ":>", 
+    RowBox[{"asnL", "+", 
+     RowBox[{
+      RowBox[{"asnL", "^", "2"}], "*", 
+      RowBox[{
+       RowBox[{"Tf", "/", "3"}], "/", "Pi"}], "*", "L"}], "+", 
+     RowBox[{
+      RowBox[{"asnL", "^", "3"}], "*", "Error"}]}]}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{"Series", "[", 
+  RowBox[{"%", ",", 
+   RowBox[{"{", 
+    RowBox[{"asnL", ",", "0", ",", "4"}], "}"}]}], 
+  "]"}], "\[IndentingNewLine]"}], "Input",
+ CellChangeTimes->{{3.902465351705657*^9, 3.902465379002355*^9}},
+ CellLabel->
+  "In[286]:=",ExpressionUUID->"36adbd79-beac-48c4-94e1-c336c075b81b"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"Dgn", "-", "DgnL"}], ")"}], " ", 
+    SuperscriptBox["asnL", "2"]}], "+", 
+   FractionBox[
+    RowBox[{"2", " ", "Dgn", " ", "L", " ", "Tf", " ", 
+     SuperscriptBox["asnL", "3"]}], 
+    RowBox[{"3", " ", "\[Pi]"}]], "+", 
+   RowBox[{"Dgn", " ", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"2", " ", "Error"}], "+", 
+      FractionBox[
+       RowBox[{
+        SuperscriptBox["L", "2"], " ", 
+        SuperscriptBox["Tf", "2"]}], 
+       RowBox[{"9", " ", 
+        SuperscriptBox["\[Pi]", "2"]}]]}], ")"}], " ", 
+    SuperscriptBox["asnL", "4"]}], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "asnL", "]"}], "5"],
+    SeriesData[$CellContext`asnL, 0, {}, 2, 5, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`asnL, 
+   0, {$CellContext`Dgn - $CellContext`DgnL, 
+    Rational[2, 3] $CellContext`Dgn $CellContext`L 
+    Pi^(-1) $CellContext`Tf, $CellContext`Dgn (2 $CellContext`Error + 
+     Rational[1, 9] $CellContext`L^2 Pi^(-2) $CellContext`Tf^2)}, 2, 5, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{{3.9024653721143208`*^9, 3.902465380080819*^9}},
+ CellLabel->
+  "Out[288]=",ExpressionUUID->"9440691b-5fdf-4680-92da-a2bedbfc1f93"]
+}, Open  ]]
+},
+WindowSize->{808, 673},
+WindowMargins->{{12, Automatic}, {Automatic, 24}},
+FrontEndVersion->"12.3 for Mac OS X ARM (64-bit) (July 9, 2021)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"6f33f042-6082-4460-a076-8c3c4af7c73e"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 2100, 69, 157, "Input",ExpressionUUID->"e671e908-9819-4849-bd5d-272908cdcd71"],
+Cell[2683, 93, 1955, 50, 100, "Output",ExpressionUUID->"6ffc0db0-3ac4-40ea-81d1-be89beb6ec93"],
+Cell[4641, 145, 1597, 40, 64, "Output",ExpressionUUID->"8dc30ac1-b252-4236-91ee-eb20b1ba6c75"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6275, 190, 817, 25, 94, "Input",ExpressionUUID->"36adbd79-beac-48c4-94e1-c336c075b81b"],
+Cell[7095, 217, 1266, 35, 57, "Output",ExpressionUUID->"9440691b-5fdf-4680-92da-a2bedbfc1f93"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

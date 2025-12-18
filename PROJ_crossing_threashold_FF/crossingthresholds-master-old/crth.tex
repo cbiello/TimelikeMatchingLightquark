@@ -1,0 +1,250 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{xcolor}
+\usepackage[backend=biber,sorting=none]{biblatex}
+\usepackage[sorting=none]{biblatex}
+\usepackage[toc,page]{appendix}
+\usepackage{graphicx}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{mathtools}
+\usepackage{textalpha} 
+\usepackage{parskip}
+\usepackage{tikz-feynman}
+\tikzfeynmanset{compat=1.1.0}
+\addbibresource{crth.bib}
+\usepackage{slashed}
+\usepackage{dsfont}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cleveref}
+\usepackage{comment}
+\usepackage{geometry}
+\usepackage{epstopdf}
+ \geometry{
+ a4paper,
+ left=25mm,
+ right=25mm,
+ top=20mm,
+ bottom=20mm,
+ heightrounded,
+ }
+
+\DeclareUnicodeCharacter{2212}{-}
+% To install missing packages on TeXMaker https://tex.stackexchange.com/questions/580014/installing-sty-package-for-texstudio-on-ubuntu-20-04
+
+\DeclareMathOperator{\Tr}{Tr}
+
+\begin{document}
+
+%\input{titlepage}
+
+\newcommand{\mrd}{\mathrm{d}}
+\newcommand{\aS}{\alpha_S}
+\newcommand{\MELA}{\texttt{MELA}~}
+\newcommand{\cpp}{\texttt{C++}~}
+\newcommand{\FC}{\texttt{FeynCalc}~}
+\newcommand{\MT}{\texttt{MT}~}
+\newcommand{\MATH}{\texttt{Mathematica}~}
+\newcommand{\Fortran}{\texttt{Fortran}~}
+\newcommand{\Python}{\texttt{Python}~}
+\newcommand{\mcQ}{\mathcal{Q}}
+\newcommand{\mcO}{\mathcal{O}}
+\newcommand{\mcM}{\mathcal{M}}
+\newcommand{\mrGeV}{\mathrm{GeV}}
+\newcommand{\eq}{\text{eq.}~}
+\newcommand{\Eq}{\text{Eq.}~}
+\newcommand{\Fig}{\text{Fig.}~}
+
+\newpage
+\tableofcontents
+\newpage
+\numberwithin{equation}{section} 
+
+\section{Introduction}\label{intro}
+Useful papers:
+\begin{itemize}
+\item NLO matching conditions from Cacciari, Nason and Oleari \cite{Cacciari_2005}
+\item NLO crossing thresholds for PDF \cite{Collins:1986mp}
+\item NNLO matching for PDF (discontinuity due to finite term in $\alpha_S$ running at NNLO) \cite{xFitterDevelopersTeam:2017fzy} and massive NNLO CF for inclusive DIS \cite{Buza:1995ie} \cite{Buza:1996wv} (master formula VFNS)
+\item Two-loop QCD corrections to heavy quark form factors \cite{Bernreuther:2004ih}
+\item Extension of \eq (10) of CNO in \cite{Nason:1993xx}
+\item \FC \cite{Mertig:1990an}
+\item \MT package for Mellin transforms and convolutions \cite{Hoschele:2013pvt}
+\item For the parametrisation of 4-body PS, useful papers can be \cite{Anastasiou_2004, Gehrmann_De_Ridder_2004, Asatrian_2012}
+\item The double-virtual correction to $\gamma^*\to q\bar{q}$ massless is given in \cite{Gehrmann:2005pd}. We are interested in the piece proportional to $N_F$ only that contains the quark loop
+\item Massive un-integrated antenna functions are reported in \cite{Bernreuther:2013uma} \cite{Bernreuther:2011jt} \cite{Dekkers:2014hna} \cite{Chen:2016zbz}
+\item NNLO massless $e^+e^-$ CF (space-like$\to$time-like) \cite{Mitov:2006ic}
+\item NNLO intial conditions: quark \cite{Melnikov:2004bm} and gluon-initiated \cite{Mitov:2004du}
+\item Heavy quark semi-inclusive differential cross section: logarithmically enhanced terms \cite{Nason:1997nu} and double differential \cite{Nason:1997nw}
+\end{itemize}
+
+\section{Results in Mellin space}\label{MSres}	
+The extension of \eq (10) in \cite{Cacciari_2005} is 
+\begin{equation}
+\frac{\mrd \hat{\sigma}^{(n)}_{h/\bar{h}}(y,\mu)}{\mrd y}=\sigma_{h \bar{h}}\left(\delta(1-y)+\frac{\alpha_S}{2\pi}C_F \left(c_{T,q}(y,\mu/Q)+c_{L,q}(y,\mu/Q)\right)\right) \, ,
+\end{equation}
+with $c_{T,q}$ and $c_{L,q}$ from \eq (2.16) of  \cite{Nason:1993xx}\footnote{In the appendix of this work one can also find \eq (6) of \cite{Cacciari_2005} where terms power-suppressed by $m/Q$ are neglected. This can be achieved by taking the $\rho\to0$ limit in \eq (A.4).} The Mellin transform of the sum $c_{T,q}+c_{L,q}$ can be done with the package \MT \cite{Hoschele:2013pvt} once all plus prescriptions are written in the general form
+\begin{equation}
+\left(\frac{\log^k(1-y)}{1-y}\right)_{+} \quad \text{for} \quad k=0,1,2,\ldots\,  .
+\end{equation}
+This is achieved by extracting the numerator from the last plus prescription
+\begin{equation}
+\left(\frac{1+y^2}{1-y}\right)_{+}=(1+y^2) \left(\frac{1}{1-y}\right)_{+}+\frac{3}{2}\delta(1-y) \, .
+\end{equation}
+The result of the Mellin transform is
+\begin{align}
+M_N[c_{T,q}+c_{L,q}]=&-\log \left(\frac{\mu ^2}{Q^2}\right) \left(-S_1(N-1)-S_1(N+1)+\frac{3}{2}\right)+\frac{3}{2} S_1(N-1) \nonumber \\
+&+2 \left(S_2(N-1)+S_2(N+1)-\frac{\pi ^2}{3}\right)+S_{1,1}(N-1)+S_{1,1}(N+1) \nonumber \\
+&+\frac{3}{2} \left(\frac{1}{N}-\frac{1}{N+1}\right)+\frac{1}{N}+\frac{2 \pi ^2}{3}-\frac{9}{2} \, ,
+\end{align}
+with $S_{\vec{a}}(x)$ harmonics sums (also) defined in \cite{Hoschele:2013pvt}.
+
+\section{Ingredients from Antenna Subtraction}
+Some of the ingredients needed have been computed in the context of fragmentation in the antenna formalism for massless partons.  In the massless case, antennas have been integrated over the differential phase space \cite{Gehrmann:2022pzd}, providing us with the needed result. For the massive case some antennas exist but not integrated over the phase space with fragmentation kinematics. In the following we list some ingredients
+\begin{itemize}
+\item Massless tree-level final-final integrated antenna functions. The following integrated antennas are needed: 
+\begin{align*}
+& \mathcal{A}^{0,\mathrm{id.}g}_4\,  ,\, \mathcal{\tilde{A}}^{0,\mathrm{id.}g}_4 \rightarrow \frac{\mathrm{d}\hat{\sigma}_{q\bar{q}gg}^{H_g}}{\mathrm{d}z} \, ,\nonumber \\
+& \mathcal{B}^{0,\mathrm{id.}q}_4\,  ,\,\mathcal{\tilde{B}}^{0,\mathrm{id.}q^{\prime}}_4\,  , \, \mathcal{C}^{0,\mathrm{id.}\bar{q}}_4\, ,\,\mathcal{C}^{0,\mathrm{id.}q1}_4 \, , \, \mathcal{C}^{0,\mathrm{id.}q3}_4 \rightarrow  \frac{\mathrm{d}\hat{\sigma}_{h\bar{h}i\bar{i}}^{H_i}}{\mathrm{d}z}\, .
+\end{align*}
+Questions: the integrated antennas are not written in subtracted $\overline{\mathrm{MS}}$, how can we systematically convert them in subtracted $\overline{\mathrm{MS}}$ scheme? Are all $\mathcal{B}$ and $\mathcal{C}$-type antennas needed if we identify the quark coming from a gluon splitting?
+\item Massless one-loop virtual correction to $\gamma^*\to q\bar{q}g^{\mathrm{id.}}$. This exists as well in an integrated form:
+\begin{align*}
+\mathcal{A}^{1,\mathrm{id.}g}_3\, ,\, \mathcal{\tilde{A}}^{1,\mathrm{id.}g}_3\, , \,\mathcal{\hat{A}}^{1,\mathrm{id.}g}_3&\rightarrow \frac{\mathrm{d}\hat{\sigma}_{q\bar{q}g}^{1,H_g}}{\mathrm{d}z} \, .
+\end{align*}
+Questions: are all of the three above-listed needed? How to write this in subtracted $\overline{\mathrm{MS}}$?
+\item Massless two-loop virtual correction to $\gamma^*\to q^{\mathrm{id.}}\bar{q}$, also used in the context of antenna subtraction
+\begin{align*}
+\frac{\mathrm{d}\hat{\sigma}_{q\bar{q}}^{2,H_q}}{\mathrm{d}z}\propto \delta(1-z)F^{(2)}_{U,q} \, . 
+\end{align*}
+Questions: how can we write this in $\overline{\mathrm{MS}}$?
+\item Massive tree-level final-final antenna functions. The following antennas are needed and must be integrated over the differential phase space as done for the massless case:
+\begin{align*}
+& A^0_4(1_Q,3_g^{\mathrm{id.}},4_g,2_{\bar{Q}})\, , \, \tilde{A}^0_4(1_Q,3_g^{\mathrm{id.}},4_g,2_{\bar{Q}}) \rightarrow \frac{\mathrm{d}\sigma_{Q\bar{Q}gg}^{H_g}}{\mathrm{d}z} \, ,\nonumber \\
+& B^0_4(1_Q,3^{\mathrm{id.}}_{q^{\prime}},4_{\bar{q}^{\prime}},2_{\bar{Q}})\rightarrow \frac{\mathrm{d}\sigma_{Q\bar{Q}i\bar{i}}^{H_i}}{\mathrm{d}z}\, .
+\end{align*}
+The $B^0_4$ is given in appendix C of \cite{Abelof:2012rv}.
+Questions: where are the $A^0_4$ in the literature? How many $B^0_4$ and $C^0_4$ antennas are there in the massive case (a massive and a massless quark cannot have the same flavour)?
+\end{itemize}
+The above are all the ingredients needed.
+
+\section{Differential \texorpdfstring{$\overline{\text{MS}}$}{TEXT} Subtracted Cross Sections from massless Antennas}
+The massless ingredients needed for computing the crossing threshold conditions at NNLO are $\overline{\text{MS}}$ subtracted differential cross sections for some identified processes.  In the following we investigate how to obtain such objects from the antenna functions.  Starting at NLO for an identified gluon we have \cite{Cacciari_2005} 
+\begin{align}
+\frac{\mrd \hat{\sigma}_{h\bar{h}g^{\text{id.}}}(Q^2/\mu^2,y)}{\mrd y}=\hat{\sigma}_{h\bar{h}}\frac{\aS}{2\pi}C_F2\frac{1+(1-y)^2}{y}\left\{2\log y+\log(1-y)+\log \frac{Q^2}{\mu^2}\right\}\, , 
+\end{align}
+with born-level cross-section $\hat{\sigma}_{h\bar{h}}$.
+The corresponding integrated antenna function is \cite{Gehrmann:2022pzd}
+\begin{align}
+\mathcal{A}_3^{0,\text{id.}g}(Q^2,y)=(Q^2)^{-\epsilon}\left\{ -\frac{1}{\epsilon} p^{(0)}_{gq}(y) +\log y \left(\frac{4}{y}+2y-4\right)-\log(1-y) \left(-\frac{2}{z}-z+2 \right)\right\}+\mcO(\epsilon) \,  ,
+\end{align}
+with $p^{(0)}_{gq}(y)=2/y-2+y$.  The connection between the above two objects is given by the following expression
+\begin{align}
+\frac{\mrd \hat{\sigma}_{h\bar{h}g^{\text{id.}}}(Q^2/\mu^2,y)}{\mrd y}=\hat{\sigma}_{h\bar{h}} \frac{\aS}{2\pi}C_F \textcolor{red}{2} \left[\overline{C}(\epsilon) (\mu^2)^{-\epsilon} \mathcal{A}_3^{0,\text{id.}g}(Q^2,y) \right]_{\text{Sub.}} \,  ,
+\end{align}
+with $\overline{C}(\epsilon)=(4\pi e^{-\gamma_E})^{\epsilon}$, $2$ symmetry factor of the process and $[\quad]_{\text{Sub.}}$ means that we are performing $\overline{\text{MS}}$ subtraction.  The pre-factors function of $\epsilon$ are inferred from \eq (A.4) of  \cite{Gehrmann:2022pzd}.  The born cross-section factors out from the definition of the antenna function(s). More schematically we can also just write
+\begin{align}
+\frac{\mrd \hat{\sigma}_{h\bar{h}g^{\text{id.}}}(Q^2/\mu^2,y)}{\mrd y}=\hat{\sigma}_{h\bar{h}} \frac{\aS}{2\pi}C_F \textcolor{red}{2} \left[ (\mu^2)^{-\epsilon} \mathcal{A}_3^{0,\text{id.}g}(Q^2,y) \right]_{\epsilon^0} \,  ,
+\end{align}
+where $[\quad]_{\epsilon^0}$ means that we are taking the finite part only \footnote{Our final ingredients will all be $\overline{\text{MS}}$ subtracted and therefore finite, meaning we do not have to worry about pole cancellations in our final result.}.  In the following, we attempt to extend this procedure to NNLO antennas to find an expression for all ingredients needed. 
+\begin{itemize}
+\item At RR level with one identified gluon we have the real correction to $\mrd \hat{\sigma}_{h\bar{h}g^{\text{id.}}}/\mrd y$ and is denoted as $\mrd \hat{\sigma}_{h\bar{h}g^{\text{id.}}g}/\mrd y$.  From \eq (7.6) and \eq (A.6) of \cite{Gehrmann:2022pzd} we can say that 
+\begin{align}
+\frac{\mrd \hat{\sigma}_{h\bar{h}g^{\text{id.}}g}(Q^2/\mu^2,y)}{\mrd y}=\hat{\sigma}_{h\bar{h}}\left(\frac{\aS}{2\pi}\right)^2\textcolor{red}{2}\left[ (\mu^2)^{-2\epsilon} \left(N \mathcal{A}_4^{0,\text{id.}g}(Q^2,y)-\frac{1}{2N}\mathcal{\tilde{A}}_4^{0,\text{id.}g}(Q^2,y)\right)\right]_{\epsilon^0} \, .
+\end{align}
+\textcolor{red}{symmetry factors?}.
+\item At RV level with one identified gluon the one-loop correction to $\mrd \hat{\sigma}_{h\bar{h}g^{\text{id.}}}/\mrd y$  can be written from \eq (7.15)
+\begin{align}
+\frac{\mrd \hat{\sigma}^{1}_{h\bar{h}g^{\text{id.}}}(Q^2/\mu^2,y)}{\mrd y}=&\hat{\sigma}_{h\bar{h}} \left(\frac{\aS}{2\pi}\right)^2 \left[ (\mu^2)^{-2\epsilon} \left( N\left[\mathcal{A}_3^{1,\text{id.}g}(Q^2,y)+\mathcal{A}_2^1(s_{123})\mathcal{A}_3^{0,\text{id.}g}(Q^2,y)\right] \right.\right. \nonumber \\
+& \left.  \left.  -\frac{1}{N}\left[ \tilde{\mathcal{A}}_3^{1,\text{id.}g}(Q^2,y) + \mathcal{A}_2^1(s_{123})\mathcal{A}_3^{0,\text{id.}g}(Q^2,y) \right] +N_F \hat{\mathcal{A}}_3^{1,\text{id.}g}(Q^2,y)\right) \right]_{\epsilon^0} \,  . \label{dsigmahathhgid}
+\end{align}
+\item In the case of identified quarks at RR level we will have a pair of quarks $i\bar{i}$ (or $h\bar{h}$) produced from a gluon splitting, where the gluon is radiated from one of the quarks $h\bar{h}$ (or $i\bar{i}$) attached to the electromagnetic vertex (or vice-versa).  The quark $h$ is "nominally" heavy.  Eq. (7.4) in \cite{Gehrmann:2022pzd} is used if the quark identified is attached to the photon and (7.5) otherwise.  Therefore
+\begin{align}
+\frac{\mrd \hat{\sigma}^{Q_i}_{h\bar{h}i^{\text{id.}}\bar{i}}(Q^2/\mu^2,y)}{\mrd y}&=\hat{\sigma}_{h\bar{h}} \left(\frac{\aS}{2\pi}\right)^2 \left[  (\mu^2)^{-2\epsilon} N_{Fi} \mathcal{B}^{0,\text{id.}i}_4(Q^2,y) \right]_{\epsilon^0} \, ,  \nonumber \\
+\frac{\mrd \hat{\sigma}^{Q_h}_{h\bar{h}i^{\text{id.}}\bar{i}}(Q^2/\mu^2,y)}{\mrd y}&=\hat{\sigma}_{h\bar{h}}\left(\frac{\aS}{2\pi}\right)^2 \left[  (\mu^2)^{-2\epsilon} \mathcal{B}^{0,\text{id.}i^{\prime}}_4(Q^2,y) \right]_{\epsilon^0}\, , 
+\end{align}
+%\frac{\mrd \hat{\sigma}^{Q_h}_{h^{\text{id.}}\bar{h}i\bar{i}}(y,Q^2/\mu^2)}{\mrd y}&=\hat{\sigma}_{h\bar{h}}\left(\frac{\aS}{2\pi}\right)^2 \left[  (\mu^2)^{-2\epsilon}  N_{Fh}  \mathcal{B}^{0,\text{id.}h}_4(Q^2,y) \right]_{\epsilon^0} \, ,  \nonumber \\
+%\frac{\mrd \hat{\sigma}^{Q_i}_{h^{\text{id.}}\bar{h}i\bar{i}}(y,Q^2/\mu^2)}{\mrd y}&=\hat{\sigma}_{h\bar{h}}\left(\frac{\aS}{2\pi}\right)^2 \left[  (\mu^2)^{-2\epsilon} \mathcal{B}^{0,\text{id.}h^{\prime}}_4(Q^2,y) \right]_{\epsilon^0} \,  ,
+that differ from \eq (7.4) since we are requiring the quarks $h$ and $i$ to be of different flavour.  In the above the "prime" symbol indicates that the identified quark is connected to the photon via a gluon. The charge symbol $Q$ indicates which quark is attached to the photon. For the porpoises of this project, we only consider cases where the massless quark $i$ is identified.
+\item Finally, at VV level with a $h$ quark loop and $i\bar{i}$ external legs we have
+\begin{align}
+\frac{\mrd \hat{\sigma}^{2_h}_{i^{id.}\bar{i}}(Q^2/\mu^2,y)}{\mrd y}= \hat{\sigma}_{i\bar{i}}\left(\frac{\aS}{2\pi}\right)^2 \left[  (\mu^2)^{-2\epsilon}\delta(1-y)\left.V^{(2)}_i\right|_{N_F} \right]_{\epsilon^0} \,  ,
+\end{align}
+with
+\begin{align}
+V^{(2)}_i=\left(F^{(1)}_{U,i}\right)^2+2\mathfrak{R}[\Delta(Q^2,2)]F^{(2)}_{U,i} \quad , \quad  \Delta(Q^2,k)=(-\text{sgn}(Q^2)-i0)^{-k\epsilon}\, .
+\end{align}
+\end{itemize}
+For the massless case therefore all ingredients are available integrated in the required one-particle inclusive differential phase space.  For the massive case instead some extra steps are required. What needs to be done is discussed in the following section.
+
+\section{Differential \texorpdfstring{$\overline{\text{MS}}$}{TEXT} Subtracted Cross Sections from massive Antennas}
+In the massive case, many antenna functions have been computed and integrated over the inclusive phase space to build an antenna formalism for massive particles. To our knowledge, the same antennas integrated over the one-particle inclusive differential phase-space do not exist. The needed ingredients are the massive counter-parts of the massless ones described in the previous section and will be listed in the following. The symbol $\sigma$ without "hat" indicates a massive cross section.
+\begin{itemize}
+\item At RR level with one identified gluon we have the real correction to $\mrd \sigma_{h\bar{h}g^{\text{id.}}}/\mrd y$,  denoted as $\mrd \sigma_{h\bar{h}g^{\text{id.}}g}/\mrd y$.  Up to a symmetry factor \textcolor{red}{(?)} it can be written from equation (2.14) of \cite{Bernreuther:2013uma} as
+\begin{align}
+\frac{\mrd \sigma_{h\bar{h}g^{\text{id.}}g}(Q^2/m^2,y)}{\mrd y}=\sigma_{h\bar{h}}\left(\frac{\aS}{2\pi}\right)^2 \left[ \left(N\mathcal{A}_4^{0,\text{id.}g}(Q^2,m^2,y) -\frac{1}{2N} \mathcal{\tilde{A}}_4^{0,\text{id.}g}(Q^2,m^2,y)\right)\right]_{Q^2\gg m^2,\epsilon^0} \, , 
+\end{align}
+with $Q^2\gg m^2$ meaning that we should take the integrated antenna functions in such limit.  Wth respect to the previous section, the argument of the (integrated) antenna function(s) ($\mu^2$ or $m^2$) distinguishes between massive and massless case. The integrated antenna functions above have not yet been computed. They are defined as (same for $\tilde{A}$)
+\begin{align}
+\mathcal{A}_4^{0,\text{id.}g}(Q^2,m^2,y)=\frac{1}{C(\epsilon)}\int \mrd \Phi_3\frac{Q^2}{2\pi}y^{1-2\epsilon}A_4^0(k_j,k^{\text{id.}}_p,k_k,k_l) \,  ,
+\end{align}
+where the three particles phase-space measure is proportional to the integrated two-particle phase space $P_2$ defined in \eq (3.4) of \cite{Bernreuther:2013uma}.  The un-integrated antenna functions $A_4^0$ and $\tilde{A}_4^0$ in $4$-dimensions are given in \cite{Bernreuther:2013uma}, nevertheless the $d$-dimensional expressions are needed to perform the integration \textcolor{red}{(?)} as we are integrating over the phase space of one of the two gluons. To check symmetry factors and make sure the integration is understood, we should compare the LO production of one identified gluon with the known result
+\begin{align}
+\frac{\mrd \sigma_{h\bar{h}g^{\text{id.}}}(Q^2/m^2,y)}{\mrd y}=\sigma_{h\bar{h}} \frac{\aS}{2\pi}C_F \left[ \mathcal{A}_3^{0,\text{id.}g}(Q^2,m^2,y) \right]_{Q^2\gg m^2,\epsilon^0} \,  ,
+\end{align}
+where the LHS is given in \eq (6) of \cite{Cacciari_2005} and 
+\begin{align}
+\mathcal{A}_3^{0,\text{id.}g}(Q^2,m^2,y)=\frac{1}{C(\epsilon)}\int \mrd \Phi_2\frac{Q^2}{2\pi}y^{1-2\epsilon}A_3^0(k_j,k^{\text{id.}}_p,k_k) \,  ,
+\end{align}
+with $A_3^0$ in \eq (3.1) of \cite{Gehrmann-DeRidder:2009lyc} (since we are differential over the phase space of the final gluon we can perform this integration in $4$-dimensions)  \textcolor{red}{(?)}. \textcolor{red}{Questions:} do we have to expand in $Q^2\gg m^2$ before or after the integration? Does it make any difference?
+%
+\item At RV level we need to compute
+\begin{align}
+&\frac{\mrd \sigma^{1}_{h\bar{h}g^{\text{id.}}}(Q^2/m^2,y)}{\mrd y}=\sigma_{h\bar{h}} \left(\frac{\aS}{2\pi}\right)^2 \left[ \left( N\left[\mathcal{A}_3^{1,\text{id.}g}(Q^2,m^2,y)+\mathcal{A}_2^1(s_{123})\mathcal{A}_3^{0,\text{id.}g}(Q^2,m^2,y)\right] \right.\right. \nonumber \\
+& \left.  \left.  -\frac{1}{N}\left[ \tilde{\mathcal{A}}_3^{1,\text{id.}g}(Q^2,m^2,y) + \mathcal{A}_2^1(s_{123})\mathcal{A}_3^{0,\text{id.}g}(Q^2,m^2,y) \right] + \hat{\mathcal{A}}_{3,F}^{1,\text{id.}g}(Q^2,m^2,y)\right) \right]_{Q^2\gg m^2\epsilon^0} \,  , \label{dsigma1hhgid}
+\end{align}
+with integrated antenna function
+\begin{align}
+\mathcal{A}_3^{1,\text{id.}g}(Q^2,m^2,y)=\frac{1}{\left[C(\epsilon)\right]^2}\int \mrd \Phi_2\frac{Q^2}{2\pi}y^{1-2\epsilon}A_3^1(k_j,k^{\text{id.}}_p,k_l) \,  ,
+\end{align}
+and analogously for $\tilde{\mathcal{A}}_3^{1}$ and $\hat{\mathcal{A}}_3^{1}$.  The un-integrated antennas $A_3^1$, $\tilde{A}_3^1$ and $\hat{A}_3^1$ have been computed in \cite{Dekkers:2014hna} \textcolor{red}{but where are they written?}. As for $A_3^0$ these might be needed only in $4$-dimensions.  In \eq \eqref{dsigma1hhgid} the last term differs from \eq \eqref{dsigmahathhgid} since we are restricting ourself to the case there the heavy quark is attached to the photon.  In \eq (12) of \cite{Dekkers:2014hna} both terms $\hat{A}_{3,f}^1$ and $\hat{A}_{3,F}^1$ (closed quarks loops) are included to subtract all IR singularities.  $\hat{\mathcal{A}}_{3,F}^1$ can be written in terms of $\mathcal{A}_3^1$ and $\tilde{\mathcal{A}}_3^1$ as from \eq (22) in \cite{Dekkers:2014hna}. \textcolor{red}{Do $\mathcal{A}$ functions have a dependence on the renormalisation scale coming from the integration?}
+%
+\item For identified massless quarks at RR level we need the $B_4^0$ massive antenna function in $d$-dimensions to be integrated over the one-particle inclusive phase space.  When the massive quark is attached to the photon then we can write
+\begin{align}
+\frac{\mrd \sigma^{Q_h}_{h\bar{h}i^{\text{id.}}\bar{i}}(Q^2/m^2,y)}{\mrd y}=\sigma_{h\bar{h}}\left(\frac{\aS}{2\pi}\right)^2 \left[ \mathcal{B}^{0,\text{id.}i^{\prime}}_4(Q^2,m^2,y) \right]_{Q^2\gg m^2,\epsilon^0}\, , 
+\end{align}
+with 
+\begin{align}
+\mathcal{B}_4^{0,\text{id.}i}(Q^2,m^2,y)=\frac{1}{\left[C(\epsilon)\right]^2}\int \mrd \Phi_3\frac{Q^2}{2\pi}y^{1-2\epsilon}B_4^0(k_j,k^{\text{id.}}_p,k_k,k_l) \,  ,
+\end{align}
+The $4$-dimensional antenna function $B_4^0$ is given \eq (2.8) of \cite{Bernreuther:2011jt}. To perform the above integral, its $d$-dimensional expression is needed \textcolor{red}{(?)}. When the identified quark $i$ is directly attached to the photon, the result is finite since neither of the quarks $i$ can become unresolved.  In \cite{Bernreuther:2011jt} such contribution is indicated as $\left| \mathcal{M}^0_{ih\bar{h}\bar{i}}\right|^2$.  We therefore need the antenna function $\hat{B}_4^0$ defined as
+\begin{align}
+\bar{B}_4^{0}(1_h,3^{\text{id.}}_i,4_{\bar{i}},2_{\bar{h}})=\frac{\left| \mathcal{M}^0_{ih\bar{h}\bar{i}}\right|^2}{\left| \mathcal{M}^0_{h\bar{h}}\right|^2}\, .
+\end{align}
+The numerator, despite being mentioned to appear in \cite{PhysRevD.24.2724} and \cite{BALLESTRERO1994265}, \textcolor{red}{cannot be found}.  Given this ingredient, the differential cross-section reads
+\begin{align}
+\frac{\mrd \sigma^{Q_i}_{h\bar{h}i^{\text{id.}}\bar{i}}(Q^2/m^2,y)}{\mrd y}=\sigma_{h\bar{h}} \left(\frac{\aS}{2\pi}\right)^2 \left[ N_{Fi} \bar{\mathcal{B}}^{0,\text{id.}i}_4(Q^2,m^2,y) \right]_{Q^2\gg m^2,\epsilon^0} \, ,  
+\end{align}
+with
+\begin{align}
+\bar{\mathcal{B}}_4^{0,\text{id.}i}(Q^2,m^2,y)=\frac{1}{\left[C(\epsilon)\right]^2}\int \mrd \Phi_3\frac{Q^2}{2\pi}y^{1-2\epsilon}\bar{B}_4^0(k_j,k^{\text{id.}}_p,k_k,k_l) \,  ,
+\end{align}
+
+\end{itemize}
+In summary, the following antenna functions need to be integrated over the one-particle incluse phase space \textit{à la} Gehrmann-Stagnitto
+\begin{align}
+A_3^0\, ,\,  A_4^0 \, ,\, \tilde{A}_4^0 \, ,\, A_3^1 \, ,\, \tilde{A}_3^1 \, ,\, B_4^0 \, ,\, \bar{B}^{0}_4 \, ,\,
+\end{align}
+For the moment, we can read from the papers
+\begin{align}
+A_3^0\, ,\,  A_4^0 \, ,\, \tilde{A}_4^0 \, ,\, B_4^0 \, ,\, \bar{B}^{0}_4 \, ,\,  \text{in 4-dimensions}
+\end{align}
+but the $d$-dimensional expressions are needed. The renaming antennas cannot be found in the existing literature but have certainly been computed.
+
+\section*{Bibliography}
+\printbibliography
+% To print bibliography on TeXMaker do from terminal in folder $ biber main
+% prova 
+
+\end{document}
